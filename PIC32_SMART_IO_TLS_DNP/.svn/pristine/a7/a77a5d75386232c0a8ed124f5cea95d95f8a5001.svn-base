@@ -1,0 +1,32 @@
+~inc:header.inc~
+<div id=content>
+<div class=result ok style=display:~status_ok~>
+Settings have been saved.
+</div>
+
+<div class=result fail style=display:~status_fail~>
+ERROR: The processing, please wait a minute and then try again.
+</div>
+<h2>Modbus TCP Setup</h2>
+<hr>
+
+<p>The device acts as a Modbus TCP slave and supports Modbus Functions 1, 2, 3, 6, and 16. The maximum read/write length is 4.
+<br>
+<br>
+
+<form method=post action=/protect/mb.htm name=config>
+<div class=examplebox>
+Enable ModBus TCP &nbsp;&nbsp;<input type=checkbox name=enable ~mb~>
+
+<br>
+ModBus TCP Port: &nbsp;<input type=text name=port style=width:45px  maxlength=5 value=~mbport~>
+<br>
+<input type=submit value=Save Settings style=margin-top:5px;>
+</div>
+</form>
+
+</div>
+
+
+~inc:footer.inc~
+

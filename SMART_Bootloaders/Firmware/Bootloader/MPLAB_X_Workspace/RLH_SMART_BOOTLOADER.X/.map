@@ -1,0 +1,1609 @@
+Archive member included because of file (symbol)
+
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+                              build/default/production/_ext/590309052/ENCX24J600.o (__udivdi3)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(memcpy.o)
+                              build/default/production/_ext/1094924598/Framework.o (memcpy)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(strlen.o)
+                              build/default/production/_ext/590309052/UDP.o (strlen)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o (_general_exception_context)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o) (_general_exception_handler)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o (_bootstrap_exception_handler)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o (_on_reset)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o (_on_bootstrap)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-nmi-handler.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o (_nmi_handler)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+                              build/default/production/_ext/1787047461/BootLoader.o (ReadCoreTimer)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+                              build/default/production/_ext/1787047461/NVMem.o (WriteCoreTimer)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+                              build/default/production/_ext/590309052/ENCX24J600.o (SoftReset)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+                              build/default/production/_ext/1787047461/BootLoader.o (CheKseg0CacheOn)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+                              build/default/production/_ext/1787047461/BootLoader.o (INTDisableInterrupts)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+                              build/default/production/_ext/1787047461/BootLoader.o (INTRestoreInterrupts)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+                              build/default/production/_ext/1021585835/EthernetTasks.o (INTEnableSystemMultiVectoredInt)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+                              build/default/production/_ext/1787047461/BootLoader.o (PORTReadBits)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o) (PortRegTbl)
+c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+                              c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o) (INTEnableInterrupts)
+
+Allocating common symbols
+Common symbol       size              file
+
+activeUDPSocket     0x1               build/default/production/_ext/590309052/UDP.o
+UDPTxCount          0x2               build/default/production/_ext/590309052/UDP.o
+pressed             0x1               build/default/production/_ext/1787047461/BootLoader.o
+txData              0xc8              build/default/production/_ext/1021585835/EthernetTasks.o
+udpSkt              0x1               build/default/production/_ext/1021585835/EthernetTasks.o
+rxData              0x3e8             build/default/production/_ext/1021585835/EthernetTasks.o
+UDPSocketInfo       0xe0              build/default/production/_ext/590309052/UDP.o
+remoteNode          0xa               build/default/production/_ext/590309052/StackTsk.o
+UDPRxCount          0x2               build/default/production/_ext/590309052/UDP.o
+AppConfig           0x33              build/default/production/_ext/1021585835/EthernetTasks.o
+
+Microchip PIC32 Memory-Usage Report
+
+kseg0 Program-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.text                   0x9d000020         0x2be4       11236  App's exec code 
+.dinit                  0x9d002c04           0xf8         248   
+.text                   0x9d002cfc           0xf4         244  App's exec code 
+.text.general_exception 0x9d002df0           0xd0         208   
+.text                   0x9d002ec0           0x8c         140  App's exec code 
+.text.SoftReset         0x9d002f4c           0x78         120   
+.rodata.PortRegTbl      0x9d002fc4           0x54          84   
+.text                   0x9d003018           0x48          72  App's exec code 
+.text.INTEnableSystemMu 0x9d003060           0x34          52   
+.text.PORTReadBits      0x9d003094           0x28          40   
+.rodata                 0x9d0030bc           0x20          32  Read-only const 
+.text.INTRestoreInterru 0x9d0030dc           0x1c          28   
+.text                   0x9d0030f8           0x18          24  App's exec code 
+.text.CheKseg0CacheOn   0x9d003110           0x18          24   
+.text                   0x9d003128           0x10          16  App's exec code 
+.text._general_exceptio 0x9d003138            0xc          12   
+.text._bootstrap_except 0x9d003144            0xc          12   
+.text._on_reset         0x9d003150            0x8           8   
+.text._on_bootstrap     0x9d003158            0x8           8   
+.text.ReadCoreTimer     0x9d003160            0x8           8   
+.text.WriteCoreTimer    0x9d003168            0x8           8   
+.text.INTDisableInterru 0x9d003170            0x8           8   
+.text.INTEnableInterrup 0x9d003178            0x8           8   
+      Total kseg0_program_mem used  :      0x3160       12640  51.4% of 0x6000
+
+kseg0 Boot-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+         Total kseg0_boot_mem used  :           0           0  
+
+Exception-Memory Usage 
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.app_excpt              0x9fc01180           0x10          16  General-Exception 
+.vector_4               0x9fc01280            0x8           8  Interrupt Vector 4 
+          Total exception_mem used  :        0x18          24  0.6% of 0x1000
+
+kseg1 Boot-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.reset                  0xbfc00000          0x1b8         440  Reset handler 
+.bev_excpt              0xbfc00380           0x10          16  BEV-Exception 
+         Total kseg1_boot_mem used  :       0x1c8         456  39.0% of 0x490
+        --------------------------------------------------------------------------
+         Total Program Memory used  :      0x3340       13120  44.0% of 0x7490
+        --------------------------------------------------------------------------
+
+
+kseg1 Data-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.eh_frame               0xa0000000           0x28          40   
+.sdata                  0xa0000028            0x8           8  Small init data 
+.sbss                   0xa0000030           0x40          64  Small uninit data 
+.bss                    0xa0000070          0x5d0        1488  Uninitialized data 
+.bss                    0xa0000640          0x80c        2060  Uninitialized data 
+         Total kseg1_data_mem used  :       0xe4c        3660  2.8% of 0x20000
+        --------------------------------------------------------------------------
+            Total Data Memory used  :       0xe4c        3660  2.8% of 0x20000
+        --------------------------------------------------------------------------
+
+
+Dynamic Data-Memory Reservation
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+heap                    0xa0000e50         0x7530       30000  Reserved for heap 
+stack                   0xa0008398        0x17c58       97368  Reserved for stack 
+
+        --------------------------------------------------------------------------
+
+Discarded input sections
+
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+ .pdr           0x00000000       0xa0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+ .data          0x00000000        0x0 build/default/production/_ext/1094924598/Framework.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/1094924598/Framework.o
+ .pdr           0x00000000       0xe0 build/default/production/_ext/1094924598/Framework.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/ARP.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/ARP.o
+ .pdr           0x00000000       0xc0 build/default/production/_ext/590309052/ARP.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/Delay.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/Delay.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/Delay.o
+ .pdr           0x00000000       0x40 build/default/production/_ext/590309052/Delay.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/ENCX24J600.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/ENCX24J600.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/ENCX24J600.o
+ .pdr           0x00000000      0x4e0 build/default/production/_ext/590309052/ENCX24J600.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/Helpers.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/Helpers.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/Helpers.o
+ .pdr           0x00000000      0x1e0 build/default/production/_ext/590309052/Helpers.o
+ .text          0x00000000        0x0 build/default/production/_ext/590309052/ICMP.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/ICMP.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/ICMP.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/ICMP.o
+ .pdr           0x00000000        0x0 build/default/production/_ext/590309052/ICMP.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/IP.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/IP.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/IP.o
+ .pdr           0x00000000       0x80 build/default/production/_ext/590309052/IP.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/StackTsk.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/StackTsk.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/StackTsk.o
+ .pdr           0x00000000       0x60 build/default/production/_ext/590309052/StackTsk.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/Tick.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/Tick.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/Tick.o
+ .pdr           0x00000000      0x100 build/default/production/_ext/590309052/Tick.o
+ .data          0x00000000        0x0 build/default/production/_ext/590309052/UDP.o
+ .bss           0x00000000        0x0 build/default/production/_ext/590309052/UDP.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/590309052/UDP.o
+ .pdr           0x00000000      0x240 build/default/production/_ext/590309052/UDP.o
+ .data          0x00000000        0x0 build/default/production/_ext/1787047461/BootLoader.o
+ .bss           0x00000000        0x0 build/default/production/_ext/1787047461/BootLoader.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/1787047461/BootLoader.o
+ .pdr           0x00000000       0x80 build/default/production/_ext/1787047461/BootLoader.o
+ .data          0x00000000        0x0 build/default/production/_ext/1021585835/EthernetTasks.o
+ .bss           0x00000000        0x0 build/default/production/_ext/1021585835/EthernetTasks.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/1021585835/EthernetTasks.o
+ .pdr           0x00000000       0x80 build/default/production/_ext/1021585835/EthernetTasks.o
+ .data          0x00000000        0x0 build/default/production/_ext/1787047461/NVMem.o
+ .bss           0x00000000        0x0 build/default/production/_ext/1787047461/NVMem.o
+ .reginfo       0x00000000       0x18 build/default/production/_ext/1787047461/NVMem.o
+ .pdr           0x00000000       0xc0 build/default/production/_ext/1787047461/NVMem.o
+ .rodata        0x00000000        0x4 build/default/production/_ext/1787047461/NVMem.o
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/./proc/32MX795F512L\processor.o
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/./proc/32MX795F512L\processor.o
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/./proc/32MX795F512L\processor.o
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/./proc/32MX795F512L\processor.o
+ .pdr           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/./proc/32MX795F512L\processor.o
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(memcpy.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(memcpy.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(memcpy.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(memcpy.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(strlen.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(strlen.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(strlen.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(strlen.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-nmi-handler.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-nmi-handler.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-nmi-handler.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-nmi-handler.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .pdr           0x00000000       0x40 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .text.CheKseg0CacheOff
+                0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .pdr           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .text          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+ .data          0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+ .bss           0x00000000        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+ .reginfo       0x00000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+ .pdr           0x00000000       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+kseg0_program_mem 0x9d000000         0x00006000         xr
+kseg0_boot_mem   0x9fc00490         0x00000000
+exception_mem    0x9fc01000         0x00001000
+kseg1_boot_mem   0xbfc00000         0x00000490
+debug_exec_mem   0xbfc02000         0x00000ff0
+config3          0xbfc02ff0         0x00000004
+config2          0xbfc02ff4         0x00000004
+config1          0xbfc02ff8         0x00000004
+config0          0xbfc02ffc         0x00000004
+kseg1_data_mem   0xa0000000         0x00020000         w !x
+sfrs             0xbf800000         0x00100000
+configsfrs       0xbfc02ff0         0x00000010
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+LOAD build/default/production/_ext/1094924598/Framework.o
+LOAD build/default/production/_ext/590309052/ARP.o
+LOAD build/default/production/_ext/590309052/Delay.o
+LOAD build/default/production/_ext/590309052/ENCX24J600.o
+LOAD build/default/production/_ext/590309052/Helpers.o
+LOAD build/default/production/_ext/590309052/ICMP.o
+LOAD build/default/production/_ext/590309052/IP.o
+LOAD build/default/production/_ext/590309052/StackTsk.o
+LOAD build/default/production/_ext/590309052/Tick.o
+LOAD build/default/production/_ext/590309052/UDP.o
+LOAD build/default/production/_ext/1787047461/BootLoader.o
+LOAD build/default/production/_ext/1021585835/EthernetTasks.o
+LOAD build/default/production/_ext/1787047461/NVMem.o
+                0x00000001                __MPLAB_BUILD = 0x1
+                0x00000400                PROVIDE (_min_stack_size, 0x400)
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/./proc/32MX795F512L\processor.o
+                0x00000001                PROVIDE (_vector_spacing, 0x1)
+                0x9fc01000                _ebase_address = 0x9fc01000
+                0xbfc00000                _RESET_ADDR = 0xbfc00000
+                0xbfc00380                _BEV_EXCPT_ADDR = 0xbfc00380
+                0xbfc00480                _DBG_EXCPT_ADDR = 0xbfc00480
+                0xbfc02000                _DBG_CODE_ADDR = 0xbfc02000
+                0x00000ff0                _DBG_CODE_SIZE = 0xff0
+                0x9fc01180                _GEN_EXCPT_ADDR = (_ebase_address + 0x180)
+
+.config_BFC02FF0
+                0xbfc02ff0        0x4
+ *(.config_BFC02FF0)
+ .config_BFC02FF0
+                0xbfc02ff0        0x4 build/default/production/_ext/1787047461/BootLoader.o
+
+.config_BFC02FF4
+                0xbfc02ff4        0x4
+ *(.config_BFC02FF4)
+ .config_BFC02FF4
+                0xbfc02ff4        0x4 build/default/production/_ext/1787047461/BootLoader.o
+
+.config_BFC02FF8
+                0xbfc02ff8        0x4
+ *(.config_BFC02FF8)
+ .config_BFC02FF8
+                0xbfc02ff8        0x4 build/default/production/_ext/1787047461/BootLoader.o
+
+.config_BFC02FFC
+                0xbfc02ffc        0x4
+ *(.config_BFC02FFC)
+ .config_BFC02FFC
+                0xbfc02ffc        0x4 build/default/production/_ext/1787047461/BootLoader.o
+                0xbfc02000                PROVIDE (_DBG_CODE_ADDR, 0xbfc02000)
+                0x00000ff0                PROVIDE (_DBG_CODE_SIZE, 0xff0)
+
+.reset          0xbfc00000      0x1b8
+ *(.reset)
+ .reset         0xbfc00000       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+                0xbfc00000                _reset
+ *(.reset.startup)
+ .reset.startup
+                0xbfc00010      0x1a8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+
+.bev_excpt      0xbfc00380       0x10
+ *(.bev_handler)
+ .bev_handler   0xbfc00380       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+
+.dbg_excpt      0xbfc00480        0x0
+                0xbfc00480                . = (. + DEFINED (_DEBUGGER)?0x8:0x0)
+
+.dbg_code       0xbfc02000        0x0
+                0xbfc02000                . = (. + DEFINED (_DEBUGGER)?_DBG_CODE_SIZE:0x0)
+
+.app_excpt      0x9fc01180       0x10
+ *(.gen_handler)
+ .gen_handler   0x9fc01180       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+
+.vector_0       0x9fc01200        0x0
+ *(.vector_0)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_0) <= (_vector_spacing << 0x5))), function at exception vector 0 too large)
+
+.vector_1       0x9fc01220        0x0
+ *(.vector_1)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_1) <= (_vector_spacing << 0x5))), function at exception vector 1 too large)
+
+.vector_2       0x9fc01240        0x0
+ *(.vector_2)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_2) <= (_vector_spacing << 0x5))), function at exception vector 2 too large)
+
+.vector_3       0x9fc01260        0x0
+ *(.vector_3)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_3) <= (_vector_spacing << 0x5))), function at exception vector 3 too large)
+
+.vector_4       0x9fc01280        0x8
+ *(.vector_4)
+ .vector_4      0x9fc01280        0x8 build/default/production/_ext/590309052/Tick.o
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_4) <= (_vector_spacing << 0x5))), function at exception vector 4 too large)
+
+.vector_5       0x9fc012a0        0x0
+ *(.vector_5)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_5) <= (_vector_spacing << 0x5))), function at exception vector 5 too large)
+
+.vector_6       0x9fc012c0        0x0
+ *(.vector_6)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_6) <= (_vector_spacing << 0x5))), function at exception vector 6 too large)
+
+.vector_7       0x9fc012e0        0x0
+ *(.vector_7)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_7) <= (_vector_spacing << 0x5))), function at exception vector 7 too large)
+
+.vector_8       0x9fc01300        0x0
+ *(.vector_8)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_8) <= (_vector_spacing << 0x5))), function at exception vector 8 too large)
+
+.vector_9       0x9fc01320        0x0
+ *(.vector_9)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_9) <= (_vector_spacing << 0x5))), function at exception vector 9 too large)
+
+.vector_10      0x9fc01340        0x0
+ *(.vector_10)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_10) <= (_vector_spacing << 0x5))), function at exception vector 10 too large)
+
+.vector_11      0x9fc01360        0x0
+ *(.vector_11)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_11) <= (_vector_spacing << 0x5))), function at exception vector 11 too large)
+
+.vector_12      0x9fc01380        0x0
+ *(.vector_12)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_12) <= (_vector_spacing << 0x5))), function at exception vector 12 too large)
+
+.vector_13      0x9fc013a0        0x0
+ *(.vector_13)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_13) <= (_vector_spacing << 0x5))), function at exception vector 13 too large)
+
+.vector_14      0x9fc013c0        0x0
+ *(.vector_14)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_14) <= (_vector_spacing << 0x5))), function at exception vector 14 too large)
+
+.vector_15      0x9fc013e0        0x0
+ *(.vector_15)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_15) <= (_vector_spacing << 0x5))), function at exception vector 15 too large)
+
+.vector_16      0x9fc01400        0x0
+ *(.vector_16)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_16) <= (_vector_spacing << 0x5))), function at exception vector 16 too large)
+
+.vector_17      0x9fc01420        0x0
+ *(.vector_17)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_17) <= (_vector_spacing << 0x5))), function at exception vector 17 too large)
+
+.vector_18      0x9fc01440        0x0
+ *(.vector_18)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_18) <= (_vector_spacing << 0x5))), function at exception vector 18 too large)
+
+.vector_19      0x9fc01460        0x0
+ *(.vector_19)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_19) <= (_vector_spacing << 0x5))), function at exception vector 19 too large)
+
+.vector_20      0x9fc01480        0x0
+ *(.vector_20)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_20) <= (_vector_spacing << 0x5))), function at exception vector 20 too large)
+
+.vector_21      0x9fc014a0        0x0
+ *(.vector_21)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_21) <= (_vector_spacing << 0x5))), function at exception vector 21 too large)
+
+.vector_22      0x9fc014c0        0x0
+ *(.vector_22)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_22) <= (_vector_spacing << 0x5))), function at exception vector 22 too large)
+
+.vector_23      0x9fc014e0        0x0
+ *(.vector_23)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_23) <= (_vector_spacing << 0x5))), function at exception vector 23 too large)
+
+.vector_24      0x9fc01500        0x0
+ *(.vector_24)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_24) <= (_vector_spacing << 0x5))), function at exception vector 24 too large)
+
+.vector_25      0x9fc01520        0x0
+ *(.vector_25)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_25) <= (_vector_spacing << 0x5))), function at exception vector 25 too large)
+
+.vector_26      0x9fc01540        0x0
+ *(.vector_26)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_26) <= (_vector_spacing << 0x5))), function at exception vector 26 too large)
+
+.vector_27      0x9fc01560        0x0
+ *(.vector_27)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_27) <= (_vector_spacing << 0x5))), function at exception vector 27 too large)
+
+.vector_28      0x9fc01580        0x0
+ *(.vector_28)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_28) <= (_vector_spacing << 0x5))), function at exception vector 28 too large)
+
+.vector_29      0x9fc015a0        0x0
+ *(.vector_29)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_29) <= (_vector_spacing << 0x5))), function at exception vector 29 too large)
+
+.vector_30      0x9fc015c0        0x0
+ *(.vector_30)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_30) <= (_vector_spacing << 0x5))), function at exception vector 30 too large)
+
+.vector_31      0x9fc015e0        0x0
+ *(.vector_31)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_31) <= (_vector_spacing << 0x5))), function at exception vector 31 too large)
+
+.vector_32      0x9fc01600        0x0
+ *(.vector_32)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_32) <= (_vector_spacing << 0x5))), function at exception vector 32 too large)
+
+.vector_33      0x9fc01620        0x0
+ *(.vector_33)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_33) <= (_vector_spacing << 0x5))), function at exception vector 33 too large)
+
+.vector_34      0x9fc01640        0x0
+ *(.vector_34)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_34) <= (_vector_spacing << 0x5))), function at exception vector 34 too large)
+
+.vector_35      0x9fc01660        0x0
+ *(.vector_35)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_35) <= (_vector_spacing << 0x5))), function at exception vector 35 too large)
+
+.vector_36      0x9fc01680        0x0
+ *(.vector_36)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_36) <= (_vector_spacing << 0x5))), function at exception vector 36 too large)
+
+.vector_37      0x9fc016a0        0x0
+ *(.vector_37)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_37) <= (_vector_spacing << 0x5))), function at exception vector 37 too large)
+
+.vector_38      0x9fc016c0        0x0
+ *(.vector_38)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_38) <= (_vector_spacing << 0x5))), function at exception vector 38 too large)
+
+.vector_39      0x9fc016e0        0x0
+ *(.vector_39)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_39) <= (_vector_spacing << 0x5))), function at exception vector 39 too large)
+
+.vector_40      0x9fc01700        0x0
+ *(.vector_40)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_40) <= (_vector_spacing << 0x5))), function at exception vector 40 too large)
+
+.vector_41      0x9fc01720        0x0
+ *(.vector_41)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_41) <= (_vector_spacing << 0x5))), function at exception vector 41 too large)
+
+.vector_42      0x9fc01740        0x0
+ *(.vector_42)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_42) <= (_vector_spacing << 0x5))), function at exception vector 42 too large)
+
+.vector_43      0x9fc01760        0x0
+ *(.vector_43)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_43) <= (_vector_spacing << 0x5))), function at exception vector 43 too large)
+
+.vector_44      0x9fc01780        0x0
+ *(.vector_44)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_44) <= (_vector_spacing << 0x5))), function at exception vector 44 too large)
+
+.vector_45      0x9fc017a0        0x0
+ *(.vector_45)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_45) <= (_vector_spacing << 0x5))), function at exception vector 45 too large)
+
+.vector_46      0x9fc017c0        0x0
+ *(.vector_46)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_46) <= (_vector_spacing << 0x5))), function at exception vector 46 too large)
+
+.vector_47      0x9fc017e0        0x0
+ *(.vector_47)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_47) <= (_vector_spacing << 0x5))), function at exception vector 47 too large)
+
+.vector_48      0x9fc01800        0x0
+ *(.vector_48)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_48) <= (_vector_spacing << 0x5))), function at exception vector 48 too large)
+
+.vector_49      0x9fc01820        0x0
+ *(.vector_49)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_49) <= (_vector_spacing << 0x5))), function at exception vector 49 too large)
+
+.vector_50      0x9fc01840        0x0
+ *(.vector_50)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_50) <= (_vector_spacing << 0x5))), function at exception vector 50 too large)
+
+.vector_51      0x9fc01860        0x0
+ *(.vector_51)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_51) <= (_vector_spacing << 0x5))), function at exception vector 51 too large)
+
+.vector_52      0x9fc01880        0x0
+ *(.vector_52)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_52) <= (_vector_spacing << 0x5))), function at exception vector 52 too large)
+
+.vector_53      0x9fc018a0        0x0
+ *(.vector_53)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_53) <= (_vector_spacing << 0x5))), function at exception vector 53 too large)
+
+.vector_54      0x9fc018c0        0x0
+ *(.vector_54)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_54) <= (_vector_spacing << 0x5))), function at exception vector 54 too large)
+
+.vector_55      0x9fc018e0        0x0
+ *(.vector_55)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_55) <= (_vector_spacing << 0x5))), function at exception vector 55 too large)
+
+.vector_56      0x9fc01900        0x0
+ *(.vector_56)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_56) <= (_vector_spacing << 0x5))), function at exception vector 56 too large)
+
+.vector_57      0x9fc01920        0x0
+ *(.vector_57)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_57) <= (_vector_spacing << 0x5))), function at exception vector 57 too large)
+
+.vector_58      0x9fc01940        0x0
+ *(.vector_58)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_58) <= (_vector_spacing << 0x5))), function at exception vector 58 too large)
+
+.vector_59      0x9fc01960        0x0
+ *(.vector_59)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_59) <= (_vector_spacing << 0x5))), function at exception vector 59 too large)
+
+.vector_60      0x9fc01980        0x0
+ *(.vector_60)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_60) <= (_vector_spacing << 0x5))), function at exception vector 60 too large)
+
+.vector_61      0x9fc019a0        0x0
+ *(.vector_61)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_61) <= (_vector_spacing << 0x5))), function at exception vector 61 too large)
+
+.vector_62      0x9fc019c0        0x0
+ *(.vector_62)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_62) <= (_vector_spacing << 0x5))), function at exception vector 62 too large)
+
+.vector_63      0x9fc019e0        0x0
+ *(.vector_63)
+                0x00000001                ASSERT (((_vector_spacing == 0x0) || (SIZEOF (.vector_63) <= (_vector_spacing << 0x5))), function at exception vector 63 too large)
+
+.startup
+ *(.startup)
+
+.text           0x9d000000        0x0
+ *(.stub .gnu.linkonce.t.*)
+ *(.text.*personality*)
+ *(.mips16.fn.*)
+ *(.mips16.call.*)
+ *(.gnu.warning)
+                0x9d000000                . = ALIGN (0x4)
+
+.init           0x9d000000        0x0
+ *crti.o(.init)
+ *crtbegin.o(.init)
+ *(EXCLUDE_FILE(*crtn.o *crtend?.o *crtend.o) .init)
+ *crtend.o(.init)
+ *crtn.o(.init)
+                0x9d000000                . = ALIGN (0x4)
+
+.fini           0x9d000000        0x0
+ *(.fini)
+                0x9d000000                . = ALIGN (0x4)
+
+.preinit_array  0x9d000000        0x0
+                0x9d000000                PROVIDE (__preinit_array_start, .)
+ *(.preinit_array)
+                0x9d000000                PROVIDE (__preinit_array_end, .)
+                0x9d000000                . = ALIGN (0x4)
+
+.init_array     0x9d000000        0x0
+                0x9d000000                PROVIDE (__init_array_start, .)
+ *(SORT(.init_array.*))
+ *(.init_array)
+                0x9d000000                PROVIDE (__init_array_end, .)
+                0x9d000000                . = ALIGN (0x4)
+
+.fini_array     0x9d000000        0x0
+                0x9d000000                PROVIDE (__fini_array_start, .)
+ *(SORT(.fini_array.*))
+ *(.fini_array)
+                0x9d000000                PROVIDE (__fini_array_end, .)
+                0x9d000000                . = ALIGN (0x4)
+
+.ctors          0x9d000000        0x0
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+                0x9d000000                . = ALIGN (0x4)
+
+.dtors          0x9d000000        0x0
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+                0x9d000000                . = ALIGN (0x4)
+
+.rodata         0x9d000000        0x0
+ *(.gnu.linkonce.r.*)
+ *(.rodata1)
+                0x9d000000                . = ALIGN (0x4)
+
+.sdata2         0x9fc00490        0x0
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x9fc00490                . = ALIGN (0x4)
+
+.sbss2          0x9fc00490        0x0
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+                0x9fc00490                . = ALIGN (0x4)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+                0x9fc00490                . = ALIGN (0x4)
+
+.eh_frame
+ *(.eh_frame)
+                0x9fc00490                . = ALIGN (0x4)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+                0x9fc00490                . = ALIGN (0x4)
+
+.dbg_data       0xa0000000        0x0
+                0xa0000000                . = (. + DEFINED (_DEBUGGER)?0x200:0x0)
+
+.jcr            0xa0000000        0x0
+ *(.jcr)
+                0xa0000000                . = ALIGN (0x4)
+
+.eh_frame       0xa0000000       0x28
+ *(.eh_frame)
+ .eh_frame      0xa0000000       0x28 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+                0xa0000028                . = ALIGN (0x4)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+                0xa0000028                . = ALIGN (0x4)
+
+.persist        0xa0000028        0x0
+                0xa0000028                _persist_begin = .
+ *(.persist .persist.*)
+ *(.pbss .pbss.*)
+                0xa0000028                . = ALIGN (0x4)
+                0xa0000028                _persist_end = .
+
+.data           0xa0000028        0x0
+ *(.gnu.linkonce.d.*)
+ *(.data1)
+                0xa0000028                . = ALIGN (0x4)
+                0xa0000028                . = .
+                0xa0008020                _gp = (ALIGN (0x10) + 0x7ff0)
+
+.got            0xa0000028        0x0
+ *(.got.plt)
+ *(.got)
+                0xa0000028                . = ALIGN (0x4)
+
+.sdata          0xa0000028        0x8
+                0xa0000028                _sdata_begin = .
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0xa0000028        0x4 build/default/production/_ext/590309052/Helpers.o
+ .sdata         0xa000002c        0x2 build/default/production/_ext/590309052/UDP.o
+ .sdata         0xa000002e        0x2 build/default/production/_ext/1021585835/EthernetTasks.o
+                0xa000002e                serverPort
+                0xa0000030                . = ALIGN (0x4)
+                0xa0000030                _sdata_end = .
+
+.lit8
+ *(.lit8)
+
+.lit4
+ *(.lit4)
+                0xa0000030                . = ALIGN (0x4)
+                0xa0000030                _data_end = .
+                0xa0000030                _bss_begin = .
+
+.sbss           0xa0000030       0x40
+                0xa0000030                _sbss_begin = .
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss          0xa0000030        0xc build/default/production/_ext/1094924598/Framework.o
+ .sbss          0xa000003c        0x4 build/default/production/_ext/590309052/ARP.o
+ .sbss          0xa0000040        0xc build/default/production/_ext/590309052/ENCX24J600.o
+ .sbss          0xa000004c        0x4 build/default/production/_ext/590309052/IP.o
+ .sbss          0xa0000050        0x4 build/default/production/_ext/590309052/StackTsk.o
+ .sbss          0xa0000054        0xc build/default/production/_ext/590309052/Tick.o
+ .sbss          0xa0000060        0x8 build/default/production/_ext/590309052/UDP.o
+ *(.scommon)
+ .scommon       0xa0000068        0x6 build/default/production/_ext/590309052/UDP.o
+                0xa0000068                activeUDPSocket
+                0xa000006a                UDPTxCount
+                0xa000006c                UDPRxCount
+ .scommon       0xa000006e        0x1 build/default/production/_ext/1787047461/BootLoader.o
+                0xa000006e                pressed
+ .scommon       0xa000006f        0x1 build/default/production/_ext/1021585835/EthernetTasks.o
+                0xa000006f                udpSkt
+                0xa0000070                _sbss_end = .
+                0xa0000070                . = ALIGN (0x4)
+
+.bss            0xa0000070      0x5d0
+ *(.dynbss)
+ *(COMMON)
+ COMMON         0xa0000070        0xa build/default/production/_ext/590309052/StackTsk.o
+                0xa0000070                remoteNode
+ *fill*         0xa000007a        0x2 00
+ COMMON         0xa000007c       0xe0 build/default/production/_ext/590309052/UDP.o
+                0xa000007c                UDPSocketInfo
+ COMMON         0xa000015c      0x4e3 build/default/production/_ext/1021585835/EthernetTasks.o
+                0xa000015c                txData
+                0xa0000224                rxData
+                0xa000060c                AppConfig
+                0xa0000640                . = ALIGN ((. != 0x0)?0x4:0x1)
+ *fill*         0xa000063f        0x1 00
+                0xa0000640                . = ALIGN (0x4)
+                0xa0000640                _end = .
+                0xa0000640                _bss_end = .
+                0x00020000                _bmxdudba_address = 0x20000
+                0x00020000                _bmxdupba_address = 0x20000
+
+/DISCARD/
+ *(.pdr)
+ *(.rel.dyn)
+ *(.note.GNU-stack)
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+ *(.discard)
+
+.gptab.sdata
+ *(.gptab.data)
+ *(.gptab.sdata)
+
+.gptab.sbss
+ *(.gptab.bss)
+ *(.gptab.sbss)
+
+.mdebug.abi32   0xa0000640        0x0
+ *(.mdebug.abi32)
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/1094924598/Framework.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/ARP.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/Delay.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/ENCX24J600.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/Helpers.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/ICMP.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/IP.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/StackTsk.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/Tick.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/590309052/UDP.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/1787047461/BootLoader.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/1021585835/EthernetTasks.o
+ .mdebug.abi32  0xa0000640        0x0 build/default/production/_ext/1787047461/NVMem.o
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .mdebug.abi32  0xa0000640        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.mdebug.abiN32
+ *(.mdebug.abiN32)
+
+.mdebug.abi64
+ *(.mdebug.abi64)
+
+.mdebug.abiO64
+ *(.mdebug.abiO64)
+
+.mdebug.eabi32
+ *(.mdebug.eabi32)
+
+.mdebug.eabi64
+ *(.mdebug.eabi64)
+
+.gcc_compiled_long32
+ *(.gcc_compiled_long32)
+
+.gcc_compiled_long64
+ *(.gcc_compiled_long64)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0xa6
+ *(.comment)
+ .comment       0x00000000       0x51 build/default/production/_ext/1094924598/Framework.o
+                                 0x52 (size before relaxing)
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/ARP.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/Delay.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/ENCX24J600.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/Helpers.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/ICMP.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/IP.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/StackTsk.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/Tick.o
+ .comment       0x00000000       0x52 build/default/production/_ext/590309052/UDP.o
+ .comment       0x00000000       0x52 build/default/production/_ext/1787047461/BootLoader.o
+ .comment       0x00000000       0x52 build/default/production/_ext/1021585835/EthernetTasks.o
+ .comment       0x00000000       0x52 build/default/production/_ext/1787047461/NVMem.o
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .comment       0x00000051       0x55 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(strlen.o)
+                                 0x56 (size before relaxing)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .comment       0x00000000       0x52 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x348
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 build/default/production/_ext/1094924598/Framework.o
+ .debug_aranges
+                0x00000020       0x20 build/default/production/_ext/590309052/ARP.o
+ .debug_aranges
+                0x00000040       0x20 build/default/production/_ext/590309052/Delay.o
+ .debug_aranges
+                0x00000060       0x20 build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_aranges
+                0x00000080       0x20 build/default/production/_ext/590309052/Helpers.o
+ .debug_aranges
+                0x000000a0       0x20 build/default/production/_ext/590309052/IP.o
+ .debug_aranges
+                0x000000c0       0x20 build/default/production/_ext/590309052/StackTsk.o
+ .debug_aranges
+                0x000000e0       0x20 build/default/production/_ext/590309052/Tick.o
+ .debug_aranges
+                0x00000100       0x20 build/default/production/_ext/590309052/UDP.o
+ .debug_aranges
+                0x00000120       0x20 build/default/production/_ext/1787047461/BootLoader.o
+ .debug_aranges
+                0x00000140       0x20 build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_aranges
+                0x00000160       0x20 build/default/production/_ext/1787047461/NVMem.o
+ .debug_aranges
+                0x00000180       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x000001a0       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_aranges
+                0x000001c0       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_aranges
+                0x000001e0       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_aranges
+                0x00000200       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_aranges
+                0x00000220       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_aranges
+                0x00000240       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_aranges
+                0x00000260       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_aranges
+                0x00000280       0x28 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_aranges
+                0x000002a8       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_aranges
+                0x000002c8       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_aranges
+                0x000002e8       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_aranges
+                0x00000308       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_aranges
+                0x00000328       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug_pubnames
+                0x00000000      0xa2b
+ *(.debug_pubnames)
+ .debug_pubnames
+                0x00000000       0xa2 build/default/production/_ext/1094924598/Framework.o
+ .debug_pubnames
+                0x000000a2       0x60 build/default/production/_ext/590309052/ARP.o
+ .debug_pubnames
+                0x00000102       0x2c build/default/production/_ext/590309052/Delay.o
+ .debug_pubnames
+                0x0000012e      0x1cb build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_pubnames
+                0x000002f9       0xfc build/default/production/_ext/590309052/Helpers.o
+ .debug_pubnames
+                0x000003f5       0x44 build/default/production/_ext/590309052/IP.o
+ .debug_pubnames
+                0x00000439       0x53 build/default/production/_ext/590309052/StackTsk.o
+ .debug_pubnames
+                0x0000048c       0x7e build/default/production/_ext/590309052/Tick.o
+ .debug_pubnames
+                0x0000050a      0x155 build/default/production/_ext/590309052/UDP.o
+ .debug_pubnames
+                0x0000065f       0x5a build/default/production/_ext/1787047461/BootLoader.o
+ .debug_pubnames
+                0x000006b9       0x9a build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_pubnames
+                0x00000753       0x93 build/default/production/_ext/1787047461/NVMem.o
+ .debug_pubnames
+                0x000007e6       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .debug_pubnames
+                0x00000806       0x31 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_pubnames
+                0x00000837       0x33 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_pubnames
+                0x0000086a       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_pubnames
+                0x0000088a       0x24 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_pubnames
+                0x000008ae       0x24 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_pubnames
+                0x000008d2       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_pubnames
+                0x000008f7       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_pubnames
+                0x00000917       0x3b c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_pubnames
+                0x00000952       0x2b c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_pubnames
+                0x0000097d       0x2b c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_pubnames
+                0x000009a8       0x36 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_pubnames
+                0x000009de       0x23 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_pubnames
+                0x00000a01       0x2a c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug_info     0x00000000    0x189db
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000     0x1c60 build/default/production/_ext/1094924598/Framework.o
+ .debug_info    0x00001c60     0x1b04 build/default/production/_ext/590309052/ARP.o
+ .debug_info    0x00003764     0x1227 build/default/production/_ext/590309052/Delay.o
+ .debug_info    0x0000498b     0x3a0f build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_info    0x0000839a     0x23e7 build/default/production/_ext/590309052/Helpers.o
+ .debug_info    0x0000a781     0x1191 build/default/production/_ext/590309052/ICMP.o
+ .debug_info    0x0000b912     0x1b28 build/default/production/_ext/590309052/IP.o
+ .debug_info    0x0000d43a     0x1851 build/default/production/_ext/590309052/StackTsk.o
+ .debug_info    0x0000ec8b     0x1b16 build/default/production/_ext/590309052/Tick.o
+ .debug_info    0x000107a1     0x220b build/default/production/_ext/590309052/UDP.o
+ .debug_info    0x000129ac     0x184d build/default/production/_ext/1787047461/BootLoader.o
+ .debug_info    0x000141f9     0x1e78 build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_info    0x00016071     0x1532 build/default/production/_ext/1787047461/NVMem.o
+ .debug_info    0x000175a3      0x783 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .debug_info    0x00017d26      0x102 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_info    0x00017e28      0x106 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_info    0x00017f2e       0xe0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_info    0x0001800e       0xe8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_info    0x000180f6       0xf4 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_info    0x000181ea       0xf6 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_info    0x000182e0       0xfc c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_info    0x000183dc      0x109 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_info    0x000184e5      0x100 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_info    0x000185e5      0x100 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_info    0x000186e5      0x106 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_info    0x000187eb       0xf2 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_info    0x000188dd        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .debug_info    0x000188dd       0xfe c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug_abbrev   0x00000000     0x227c
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x2a5 build/default/production/_ext/1094924598/Framework.o
+ .debug_abbrev  0x000002a5      0x266 build/default/production/_ext/590309052/ARP.o
+ .debug_abbrev  0x0000050b      0x1aa build/default/production/_ext/590309052/Delay.o
+ .debug_abbrev  0x000006b5      0x336 build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_abbrev  0x000009eb      0x276 build/default/production/_ext/590309052/Helpers.o
+ .debug_abbrev  0x00000c61      0x166 build/default/production/_ext/590309052/ICMP.o
+ .debug_abbrev  0x00000dc7      0x24f build/default/production/_ext/590309052/IP.o
+ .debug_abbrev  0x00001016      0x211 build/default/production/_ext/590309052/StackTsk.o
+ .debug_abbrev  0x00001227      0x221 build/default/production/_ext/590309052/Tick.o
+ .debug_abbrev  0x00001448      0x357 build/default/production/_ext/590309052/UDP.o
+ .debug_abbrev  0x0000179f      0x2f4 build/default/production/_ext/1787047461/BootLoader.o
+ .debug_abbrev  0x00001a93      0x200 build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_abbrev  0x00001c93      0x2bb build/default/production/_ext/1787047461/NVMem.o
+ .debug_abbrev  0x00001f4e      0x13d c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x0000208b       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_abbrev  0x000020b0       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_abbrev  0x000020d5       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_abbrev  0x000020fa       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_abbrev  0x0000211f       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_abbrev  0x00002144       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_abbrev  0x00002169       0x34 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_abbrev  0x0000219d       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_abbrev  0x000021c2       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_abbrev  0x000021e7       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_abbrev  0x0000220c       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_abbrev  0x00002231       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_abbrev  0x00002256        0x1 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .debug_abbrev  0x00002257       0x25 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug_line     0x00000000     0x2818
+ *(.debug_line)
+ .debug_line    0x00000000      0x262 build/default/production/_ext/1094924598/Framework.o
+ .debug_line    0x00000262      0x21e build/default/production/_ext/590309052/ARP.o
+ .debug_line    0x00000480      0x184 build/default/production/_ext/590309052/Delay.o
+ .debug_line    0x00000604      0x50f build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_line    0x00000b13      0x346 build/default/production/_ext/590309052/Helpers.o
+ .debug_line    0x00000e59      0x13f build/default/production/_ext/590309052/ICMP.o
+ .debug_line    0x00000f98      0x1f3 build/default/production/_ext/590309052/IP.o
+ .debug_line    0x0000118b      0x1c4 build/default/production/_ext/590309052/StackTsk.o
+ .debug_line    0x0000134f      0x1c5 build/default/production/_ext/590309052/Tick.o
+ .debug_line    0x00001514      0x315 build/default/production/_ext/590309052/UDP.o
+ .debug_line    0x00001829      0x1ec build/default/production/_ext/1787047461/BootLoader.o
+ .debug_line    0x00001a15      0x1dd build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_line    0x00001bf2      0x25d build/default/production/_ext/1787047461/NVMem.o
+ .debug_line    0x00001e4f      0x112 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .debug_line    0x00001f61       0xa4 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_line    0x00002005       0xa6 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_line    0x000020ab       0x93 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_line    0x0000213e       0x97 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_line    0x000021d5       0xa3 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_line    0x00002278       0xa4 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_line    0x0000231c      0x129 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_line    0x00002445       0x97 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_line    0x000024dc       0xa8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_line    0x00002584       0xa8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_line    0x0000262c       0xa3 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_line    0x000026cf       0xa2 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_line    0x00002771        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .debug_line    0x00002771       0xa7 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug_frame    0x00000000      0xd54
+ *(.debug_frame)
+ .debug_frame   0x00000000       0xc0 build/default/production/_ext/1094924598/Framework.o
+ .debug_frame   0x000000c0       0x9c build/default/production/_ext/590309052/ARP.o
+ .debug_frame   0x0000015c       0x3c build/default/production/_ext/590309052/Delay.o
+ .debug_frame   0x00000198      0x3e8 build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_frame   0x00000580      0x138 build/default/production/_ext/590309052/Helpers.o
+ .debug_frame   0x000006b8       0x84 build/default/production/_ext/590309052/IP.o
+ .debug_frame   0x0000073c       0x50 build/default/production/_ext/590309052/StackTsk.o
+ .debug_frame   0x0000078c       0xb4 build/default/production/_ext/590309052/Tick.o
+ .debug_frame   0x00000840      0x1d8 build/default/production/_ext/590309052/UDP.o
+ .debug_frame   0x00000a18       0x6c build/default/production/_ext/1787047461/BootLoader.o
+ .debug_frame   0x00000a84       0x64 build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_frame   0x00000ae8       0xac build/default/production/_ext/1787047461/NVMem.o
+ .debug_frame   0x00000b94       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_frame   0x00000bb4       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_frame   0x00000bd4       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_frame   0x00000bf4       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_frame   0x00000c14       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_frame   0x00000c34       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_frame   0x00000c54       0x28 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_frame   0x00000c7c       0x30 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_frame   0x00000cac       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_frame   0x00000ccc       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_frame   0x00000cec       0x28 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_frame   0x00000d14       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_frame   0x00000d34       0x20 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug_str      0x00000000     0x1189
+ *(.debug_str)
+ .debug_str     0x00000000      0x138 build/default/production/_ext/1094924598/Framework.o
+ .debug_str     0x00000138      0x147 build/default/production/_ext/590309052/ARP.o
+ .debug_str     0x0000027f      0x12f build/default/production/_ext/590309052/Delay.o
+ .debug_str     0x000003ae      0x1ea build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_str     0x00000598      0x142 build/default/production/_ext/590309052/Helpers.o
+ .debug_str     0x000006da      0x12f build/default/production/_ext/590309052/ICMP.o
+ .debug_str     0x00000809      0x142 build/default/production/_ext/590309052/IP.o
+ .debug_str     0x0000094b      0x13a build/default/production/_ext/590309052/StackTsk.o
+ .debug_str     0x00000a85      0x14b build/default/production/_ext/590309052/Tick.o
+ .debug_str     0x00000bd0      0x1ae build/default/production/_ext/590309052/UDP.o
+ .debug_str     0x00000d7e      0x157 build/default/production/_ext/1787047461/BootLoader.o
+ .debug_str     0x00000ed5      0x14d build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_str     0x00001022      0x167 build/default/production/_ext/1787047461/NVMem.o
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .debug_str     0x00001189        0x0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.debug_loc      0x00000000     0x252c
+ *(.debug_loc)
+ .debug_loc     0x00000000      0x3a3 build/default/production/_ext/1094924598/Framework.o
+ .debug_loc     0x000003a3       0x80 build/default/production/_ext/590309052/ARP.o
+ .debug_loc     0x00000423       0x82 build/default/production/_ext/590309052/Delay.o
+ .debug_loc     0x000004a5      0x818 build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_loc     0x00000cbd      0x63f build/default/production/_ext/590309052/Helpers.o
+ .debug_loc     0x000012fc       0xd9 build/default/production/_ext/590309052/IP.o
+ .debug_loc     0x000013d5       0x5f build/default/production/_ext/590309052/StackTsk.o
+ .debug_loc     0x00001434       0x49 build/default/production/_ext/590309052/Tick.o
+ .debug_loc     0x0000147d      0x41b build/default/production/_ext/590309052/UDP.o
+ .debug_loc     0x00001898       0xa0 build/default/production/_ext/1787047461/BootLoader.o
+ .debug_loc     0x00001938       0x9c build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_loc     0x000019d4      0x111 build/default/production/_ext/1787047461/NVMem.o
+ .debug_loc     0x00001ae5      0xa47 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+                0x00000000     0x12f7
+ *(.debug_pubtypes)
+ .debug_pubtypes
+                0x00000000      0x19d build/default/production/_ext/1094924598/Framework.o
+ .debug_pubtypes
+                0x0000019d      0x187 build/default/production/_ext/590309052/ARP.o
+ .debug_pubtypes
+                0x00000324       0xfa build/default/production/_ext/590309052/Delay.o
+ .debug_pubtypes
+                0x0000041e      0x240 build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_pubtypes
+                0x0000065e      0x16a build/default/production/_ext/590309052/Helpers.o
+ .debug_pubtypes
+                0x000007c8       0xe7 build/default/production/_ext/590309052/ICMP.o
+ .debug_pubtypes
+                0x000008af      0x195 build/default/production/_ext/590309052/IP.o
+ .debug_pubtypes
+                0x00000a44      0x163 build/default/production/_ext/590309052/StackTsk.o
+ .debug_pubtypes
+                0x00000ba7      0x137 build/default/production/_ext/590309052/Tick.o
+ .debug_pubtypes
+                0x00000cde      0x1f4 build/default/production/_ext/590309052/UDP.o
+ .debug_pubtypes
+                0x00000ed2      0x138 build/default/production/_ext/1787047461/BootLoader.o
+ .debug_pubtypes
+                0x0000100a      0x196 build/default/production/_ext/1021585835/EthernetTasks.o
+ .debug_pubtypes
+                0x000011a0       0xfe build/default/production/_ext/1787047461/NVMem.o
+ .debug_pubtypes
+                0x0000129e       0x59 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+
+.debug_ranges   0x00000000      0x2a8
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0xb0 build/default/production/_ext/590309052/ENCX24J600.o
+ .debug_ranges  0x000000b0       0x18 build/default/production/_ext/590309052/Helpers.o
+ .debug_ranges  0x000000c8       0x18 build/default/production/_ext/590309052/Tick.o
+ .debug_ranges  0x000000e0       0x30 build/default/production/_ext/1787047461/NVMem.o
+ .debug_ranges  0x00000110       0xc0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .debug_ranges  0x000001d0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .debug_ranges  0x000001e0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .debug_ranges  0x000001f0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .debug_ranges  0x00000200       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .debug_ranges  0x00000210       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .debug_ranges  0x00000220       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .debug_ranges  0x00000230       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .debug_ranges  0x00000240       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .debug_ranges  0x00000258       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .debug_ranges  0x00000268       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .debug_ranges  0x00000278       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .debug_ranges  0x00000288       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .debug_ranges  0x00000298       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+
+.gnu.attributes
+                0x00000000       0x10
+ *(.gnu.attributes)
+ .gnu.attributes
+                0x00000000       0x10 build/default/production/_ext/1094924598/Framework.o
+ .gnu.attributes
+                0x00000010       0x10 build/default/production/_ext/590309052/ARP.o
+ .gnu.attributes
+                0x00000020       0x10 build/default/production/_ext/590309052/Delay.o
+ .gnu.attributes
+                0x00000030       0x10 build/default/production/_ext/590309052/ENCX24J600.o
+ .gnu.attributes
+                0x00000040       0x10 build/default/production/_ext/590309052/Helpers.o
+ .gnu.attributes
+                0x00000050       0x10 build/default/production/_ext/590309052/ICMP.o
+ .gnu.attributes
+                0x00000060       0x10 build/default/production/_ext/590309052/IP.o
+ .gnu.attributes
+                0x00000070       0x10 build/default/production/_ext/590309052/StackTsk.o
+ .gnu.attributes
+                0x00000080       0x10 build/default/production/_ext/590309052/Tick.o
+ .gnu.attributes
+                0x00000090       0x10 build/default/production/_ext/590309052/UDP.o
+ .gnu.attributes
+                0x000000a0       0x10 build/default/production/_ext/1787047461/BootLoader.o
+ .gnu.attributes
+                0x000000b0       0x10 build/default/production/_ext/1021585835/EthernetTasks.o
+ .gnu.attributes
+                0x000000c0       0x10 build/default/production/_ext/1787047461/NVMem.o
+ .gnu.attributes
+                0x000000d0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+ .gnu.attributes
+                0x000000e0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+ .gnu.attributes
+                0x000000f0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+ .gnu.attributes
+                0x00000100       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+ .gnu.attributes
+                0x00000110       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+ .gnu.attributes
+                0x00000120       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+ .gnu.attributes
+                0x00000130       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+ .gnu.attributes
+                0x00000140       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+ .gnu.attributes
+                0x00000150       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+ .gnu.attributes
+                0x00000160       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+ .gnu.attributes
+                0x00000170       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+ .gnu.attributes
+                0x00000180       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+ .gnu.attributes
+                0x00000190       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+ .gnu.attributes
+                0x000001a0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+ .gnu.attributes
+                0x000001b0       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+                0x00007530                _min_heap_size = 0x7530
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a
+START GROUP
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libdebug.a
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libm.a
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libe.a
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libdsp.a
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a
+END GROUP
+LOAD c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a
+OUTPUT(dist/default/production/RLH_SMART_BOOTLOADER.X.production.elf elf32-tradlittlemips)
+LOAD stack
+LOAD data_init
+
+.reginfo        0x9d000000       0x18
+ .reginfo       0x9d000000       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+
+.stack          0xa0008398      0x400
+ .stack         0xa0008398      0x400 stack
+
+.bss            0xa0000640      0x80c
+ .bss           0xa0000640      0x7f4 build/default/production/_ext/1094924598/Framework.o
+ .bss           0xa0000e34       0x18 build/default/production/_ext/590309052/ARP.o
+
+.text           0x9d000020     0x2be4
+ .text          0x9d000020      0xea0 build/default/production/_ext/590309052/ENCX24J600.o
+                0x9d000685                MACIsLinked
+                0x9d0006a1                MACIsTxReady
+                0x9d0006b5                MACDiscardRx
+                0x9d0006f9                MACGetFreeRxSize
+                0x9d00071d                MACGetHeader
+                0x9d00086d                MACPutHeader
+                0x9d0008b9                MACFlush
+                0x9d000925                MACSetReadPtrInRx
+                0x9d000949                MACSetWritePtr
+                0x9d000965                MACSetReadPtr
+                0x9d000981                MACCalcRxChecksum
+                0x9d000a01                CalcIPBufferChecksum
+                0x9d000a71                MACMemCopyAsync
+                0x9d000b01                MACIsMemCopyDone
+                0x9d000b31                MACGet
+                0x9d000b45                MACGetArray
+                0x9d000b79                MACPut
+                0x9d000b8d                MACPutArray
+                0x9d000b99                SetCLKOUT
+                0x9d000bcd                GetCLKOUT
+                0x9d000be1                ReadPHYReg
+                0x9d000c19                WritePHYReg
+                0x9d000c49                MACPowerUp
+                0x9d000ca1                MACEDPowerDown
+                0x9d000cb1                MACPowerDown
+                0x9d000d15                MACInit
+ .text          0x9d000ec0      0x5e8 build/default/production/_ext/590309052/UDP.o
+                0x9d000f5d                UDPOpenEx
+                0x9d000ffd                UDPTask
+                0x9d001085                UDPIsOpened
+                0x9d0010a1                UDPClose
+                0x9d0010c5                UDPInit
+                0x9d0010e9                UDPSetTxBuffer
+                0x9d001101                UDPSetRxBuffer
+                0x9d00111d                UDPIsPutReady
+                0x9d001159                UDPPut
+                0x9d001191                UDPPutArray
+                0x9d0011d1                UDPPutString
+                0x9d0011e9                UDPFlush
+                0x9d0012dd                UDPIsGetReady
+                0x9d00131d                UDPGet
+                0x9d001355                UDPGetArray
+                0x9d001399                UDPDiscard
+                0x9d0013c9                UDPProcess
+ .text          0x9d0014a8      0x448 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1\libgcc.a(_udivdi3.o)
+                0x9d0014a8                __udivdi3
+ .text          0x9d0018f0      0x410 build/default/production/_ext/590309052/Helpers.o
+                0x9d0018f1                LFSRRand
+                0x9d001919                LFSRSeedRand
+                0x9d00193d                GenerateRandomDWORD
+                0x9d001a7d                StringToIPAddress
+                0x9d001b21                uitoa
+                0x9d001b71                hexatob
+                0x9d001ba9                btohexa_high
+                0x9d001bbd                btohexa_low
+                0x9d001bd1                stricmppgm2ram
+                0x9d001c19                swaps
+                0x9d001c29                swapl
+                0x9d001c51                CalcIPChecksum
+                0x9d001c91                strupr
+                0x9d001cb1                FormatNetBIOSName
+                0x9d001ce5                strnchr
+ .text          0x9d001d00      0x390 build/default/production/_ext/1094924598/Framework.o
+                0x9d001d01                WriteHexRecord2Flash
+                0x9d001e19                CalculateCrc
+                0x9d001e5d                GetTransmitFrame
+                0x9d001ed1                BuildRxFrame
+                0x9d001f9d                HandleCommand
+                0x9d00206d                FrameWorkTask
+                0x9d002089                ExitFirmwareUpgradeMode
+ .text          0x9d002090      0x2a0 build/default/production/_ext/590309052/ARP.o
+                0x9d002091                ARPInit
+                0x9d0020ad                ARPIsResolved
+                0x9d00212d                SwapARPPacket
+                0x9d0021cd                ARPResolve
+                0x9d002259                ARPProcess
+ .text          0x9d002330      0x1c0 build/default/production/_ext/1787047461/NVMem.o
+                0x9d002331                delay_us
+                0x9d002360                NVMemOperation
+                0x9d00246d                NVMemErasePage
+                0x9d00248d                NVMemWriteWord
+                0x9d0024b5                NVMemWriteRow
+                0x9d0024e1                NVMemClearError
+ .text          0x9d0024f0      0x1a4 build/default/production/_ext/590309052/Tick.o
+                0x9d00254d                TickInit
+                0x9d0025a5                TickGet
+                0x9d0025b9                TickGetDiv256
+                0x9d0025e1                TickGetDiv64K
+                0x9d002609                TickConvertToMilliseconds
+                0x9d002624                _T1Interrupt
+ .text          0x9d002694      0x168 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(memcpy.o)
+                0x9d002694                memcpy
+ .text          0x9d0027fc      0x168 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(strlen.o)
+                0x9d0027fc                strlen
+ .text          0x9d002964      0x15c build/default/production/_ext/590309052/IP.o
+                0x9d002985                IPGetHeader
+                0x9d002a11                IPPutHeader
+                0x9d002aad                IPSetRxBuffer
+ .text          0x9d002ac0      0x144 build/default/production/_ext/1787047461/BootLoader.o
+                0x9d002ac1                CheckTrigger
+                0x9d002ad9                JumpToApp
+                0x9d002aed                ValidAppPresent
+                0x9d002b05                main
+
+.dinit          0x9d002c04       0xf8
+ .dinit         0x9d002c04       0xf8 data_init
+
+.text           0x9d002cfc       0xf4
+ .text          0x9d002cfc       0xf4 build/default/production/_ext/1021585835/EthernetTasks.o
+                0x9d002cfd                loadAppConfig
+                0x9d002d31                ethernetInit
+                0x9d002d61                ethernetTasks
+                0x9d002ddd                disableInterrupt
+
+.text.general_exception
+                0x9d002df0       0xd0
+ .text.general_exception
+                0x9d002df0       0xd0 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(general-exception.o)
+                0x9d002df0                _general_exception_context
+
+.text           0x9d002ec0       0x8c
+ .text          0x9d002ec0       0x8c build/default/production/_ext/590309052/StackTsk.o
+                0x9d002ec1                StackInit
+                0x9d002eed                StackTask
+                0x9d002f49                StackApplications
+
+.text.SoftReset
+                0x9d002f4c       0x78
+ .text.SoftReset
+                0x9d002f4c       0x78 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(soft_reset_lib.o)
+                0x9d002f4c                SoftReset
+
+.rodata.PortRegTbl
+                0x9d002fc4       0x54
+ .rodata.PortRegTbl
+                0x9d002fc4       0x54 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(_ports_tbl_libp.o)
+                0x9d002fc4                PortRegTbl
+
+.text           0x9d003018       0x48
+ .text          0x9d003018       0x48 build/default/production/_ext/590309052/Delay.o
+                0x9d003019                Delay10us
+                0x9d003039                DelayMs
+
+.text.INTEnableSystemMultiVectoredInt
+                0x9d003060       0x34
+ .text.INTEnableSystemMultiVectoredInt
+                0x9d003060       0x34 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_mv_int_lib.o)
+                0x9d003060                INTEnableSystemMultiVectoredInt
+
+.text.PORTReadBits
+                0x9d003094       0x28
+ .text.PORTReadBits
+                0x9d003094       0x28 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(port_read_bits_lib.o)
+                0x9d003094                PORTReadBits
+
+.rodata         0x9d0030bc       0x20
+ .rodata        0x9d0030bc       0x20 build/default/production/_ext/1094924598/Framework.o
+
+.text.INTRestoreInterrupts
+                0x9d0030dc       0x1c
+ .text.INTRestoreInterrupts
+                0x9d0030dc       0x1c c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_restore_interrupts_lib.o)
+                0x9d0030dc                INTRestoreInterrupts
+
+.text           0x9d0030f8       0x18
+ .text          0x9d0030f8       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-nmi-handler.o)
+                0x9d0030f8                _nmi_handler
+
+.text.CheKseg0CacheOn
+                0x9d003110       0x18
+ .text.CheKseg0CacheOn
+                0x9d003110       0x18 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(pcache.o)
+                0x9d003110                CheKseg0CacheOn
+
+.text           0x9d003128       0x10
+ .text          0x9d003128       0x10 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib/crt0.o
+                0x9d003130                __crt0_exit
+
+.text._general_exception_handler
+                0x9d003138        0xc
+ .text._general_exception_handler
+                0x9d003138        0xc c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-general-exception-handler.o)
+                0x9d003138                _general_exception_handler
+
+.text._bootstrap_exception_handler
+                0x9d003144        0xc
+ .text._bootstrap_exception_handler
+                0x9d003144        0xc c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-bootstrap-exception-handler.o)
+                0x9d003144                _bootstrap_exception_handler
+
+.text._on_reset
+                0x9d003150        0x8
+ .text._on_reset
+                0x9d003150        0x8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-reset.o)
+                0x9d003150                _on_reset
+
+.text._on_bootstrap
+                0x9d003158        0x8
+ .text._on_bootstrap
+                0x9d003158        0x8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libc.a(default-on-bootstrap.o)
+                0x9d003158                _on_bootstrap
+
+.text.ReadCoreTimer
+                0x9d003160        0x8
+ .text.ReadCoreTimer
+                0x9d003160        0x8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(read_core_timer_lib.o)
+                0x9d003160                ReadCoreTimer
+
+.text.WriteCoreTimer
+                0x9d003168        0x8
+ .text.WriteCoreTimer
+                0x9d003168        0x8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral.a(write_core_timer_lib.o)
+                0x9d003168                WriteCoreTimer
+
+.text.INTDisableInterrupts
+                0x9d003170        0x8
+ .text.INTDisableInterrupts
+                0x9d003170        0x8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_disable_interrupts_lib.o)
+                0x9d003170                INTDisableInterrupts
+
+.text.INTEnableInterrupts
+                0x9d003178        0x8
+ .text.INTEnableInterrupts
+                0x9d003178        0x8 c:/program files (x86)/microchip/mplabc32/v2.00/bin/../lib/gcc/pic32mx/4.5.1/../../../../pic32mx/lib\libmchp_peripheral_32MX795F512L.a(int_enable_interrupts_lib.o)
+                0x9d003178                INTEnableInterrupts

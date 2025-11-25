@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="62">
+  <logicalFolder name="root" displayName="root" projectFiles="true">
+    <logicalFolder name="HeaderFiles"
+                   displayName="Header Files"
+                   projectFiles="true">
+      <logicalFolder name="TCPIP_STACK" displayName="TCPIP_STACK" projectFiles="true">
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AES.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AES_CBC.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AES_CFB.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AES_CTR.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AES_ECB.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AES_ECB_PIC32.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AES_OFB.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ARCFOUR.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ARP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Announce.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/AutoIP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/BerkeleyAPI.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/BigInt.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/DHCP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/DNS.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Delay.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/DynDNS.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ENC28J60.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ENCX24J600.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ETH97J60.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ETHPIC32ExtPhy.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ETHPIC32ExtPhyDP83640.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ETHPIC32ExtPhyDP83848.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ETHPIC32ExtPhyRegs.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ETHPIC32ExtPhySMSC8700.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ETHPIC32ExtPhySMSC8720.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/FTP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/FileSystem.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/HTTP2.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Hashes.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Helpers.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ICMP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/IGMP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/IP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/LCDBlocking.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/MAC.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/MODBUSTCPServer.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/MPFS2.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/NBNS.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/NVMem.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/RSA.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Random.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Reboot.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SMTP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SNMP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SNMPv3.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SNTP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SPIFlash.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SPIRAM.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SSL.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/SSLClientSize.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/StackTsk.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/TCP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/TCPIP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/TCPPerformanceTest.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/TFTPc.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Telnet.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/Tick.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/UART.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/UART2TCPBridge.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/UDP.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/UDPPerformanceTest.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFApi.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFConsole.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFConsoleIfconfig.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFConsoleIwconfig.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFConsoleIwpriv.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFConsoleMsgHandler.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFConsoleMsgs.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFDebugStrings.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFDriverPrv.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFDriverPrv_24G.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFEasyConfig.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFMac.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFMgmtMsg.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFRaw.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WFRaw_24G.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/WF_pbkdf2.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/XEEPROM.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ZeroconfHelper.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ZeroconfLinkLocal.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/ZeroconfMulticastDNS.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/_HTTP2.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/aes_pic24f.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/dnpv3.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/eth_pic32_ext_phy_rtl8201FL.h</itemPath>
+        <itemPath>../../Microchip/Include/TCPIP_Stack/regdef.h</itemPath>
+      </logicalFolder>
+      <logicalFolder name="f1" displayName="wolfcrypt" projectFiles="true">
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/aes.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/arc4.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/asn.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/asn_public.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/blake2-impl.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/blake2-int.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/blake2.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/camellia.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/chacha.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/chacha20_poly1305.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/coding.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/compress.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/curve25519.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/des3.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/dh.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/dsa.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/ecc.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/ed25519.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/error-crypt.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/fe_operations.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/fips_test.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/ge_operations.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/hash.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/hc128.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/hmac.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/idea.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/include.am</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/integer.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/logging.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/md2.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/md4.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/md5.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/memory.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/misc.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/mpi_class.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/mpi_superclass.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/pkcs7.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/poly1305.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/pwdbased.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/rabbit.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/ripemd.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/settings.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/sha.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/sha256.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/sha512.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/srp.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/tfm.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/types.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/visibility.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/w_random.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/w_rsa.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/wc_encrypt.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/wolfcrypt/wc_port.h</itemPath>
+      </logicalFolder>
+      <logicalFolder name="f2" displayName="wolfssl" projectFiles="true">
+        <itemPath>../../wolfssl-3.7.0/wolfssl/callbacks.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/crl.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/error-ssl.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/internal.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/ocsp.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/options.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/ssl.h</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfssl/version.h</itemPath>
+      </logicalFolder>
+      <itemPath>../application.h</itemPath>
+      <itemPath>../HardwareProfile.h</itemPath>
+      <itemPath>../HTTPPrint.h</itemPath>
+      <itemPath>../Main.h</itemPath>
+      <itemPath>../mib.h</itemPath>
+      <itemPath>../smtpApp.h</itemPath>
+      <itemPath>../TCPIPConfig.h</itemPath>
+      <itemPath>../Configs/HWP EX16_ENC624 XC32.h</itemPath>
+      <itemPath>../Configs/TCPIP ENC624.h</itemPath>
+      <itemPath>../AESConfig.h</itemPath>
+      <itemPath>../../Microchip/Include/Compiler.h</itemPath>
+      <itemPath>../../Microchip/Include/GenericTypeDefs.h</itemPath>
+    </logicalFolder>
+    <logicalFolder name="LinkerScript"
+                   displayName="Linker Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="SourceFiles"
+                   displayName="Source Files"
+                   projectFiles="true">
+      <logicalFolder name="TCPIP_STACK" displayName="TCPIP_STACK" projectFiles="true">
+        <itemPath>../../Microchip/TCPIP_Stack/ARCFOUR.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/ARP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/Announce.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/AutoIP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/BerkeleyAPI.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/BigInt.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/BigInt_helper_PIC32.S</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/DHCP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/DHCPs.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/DNS.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/DNSs.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/Delay.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/DynDNS.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/ENCX24J600.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/FileSystem.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/HTTP2.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/Hashes.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/Helpers.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/ICMP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/IGMPV2.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/IP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/MODBUSTCPServer.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/MPFS2.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/NBNS.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/RSA.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/Random.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/Reboot.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/SMTP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/SNMP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/SNMPv3.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/SNMPv3USM.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/SNTP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/SPIEEPROM.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/SSL.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/StackTsk.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/TCP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/Tick.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/UDP.c</itemPath>
+        <itemPath>../../Microchip/TCPIP_Stack/dnpv3.c</itemPath>
+      </logicalFolder>
+      <logicalFolder name="f1" displayName="wolfcrypt" projectFiles="true">
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/aes.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/arc4.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/asm.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/asn.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/blake2b.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/camellia.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/chacha.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/chacha20_poly1305.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/coding.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/compress.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/curve25519.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/des3.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/dh.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/dsa.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/ecc.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/ecc_fp.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/ed25519.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/error.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/fe_low_mem.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/fe_operations.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/ge_low_mem.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/ge_operations.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/hash.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/hc128.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/hmac.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/idea.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/integer.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/logging.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/md2.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/md4.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/md5.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/memory.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/misc.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/pkcs7.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/poly1305.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/pwdbased.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/rabbit.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/ripemd.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/sha.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/sha256.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/sha512.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/srp.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/tfm.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/w_random.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/w_rsa.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/wc_encrypt.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/wolfcrypt/src/wc_port.c</itemPath>
+      </logicalFolder>
+      <logicalFolder name="f2" displayName="wolfssl" projectFiles="true">
+        <itemPath>../../wolfssl-3.7.0/src/crl.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/src/internal.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/src/io.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/src/keys.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/src/ocsp.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/src/tls.c</itemPath>
+        <itemPath>../../wolfssl-3.7.0/src/w_ssl.c</itemPath>
+      </logicalFolder>
+      <itemPath>../CustomHTTPApp.c</itemPath>
+      <itemPath>../CustomSNMPApp.c</itemPath>
+      <itemPath>../Main.c</itemPath>
+      <itemPath>../SMTPApp.c</itemPath>
+      <itemPath>../CustomSSLCert.c</itemPath>
+      <itemPath>../GenericTCPServer.c</itemPath>
+      <itemPath>../UDPMulticastServer.c</itemPath>
+      <itemPath>../BerkeleyTCPClient.c</itemPath>
+      <itemPath>../UDPMulticastClient.c</itemPath>
+    </logicalFolder>
+    <logicalFolder name="ExternalFiles"
+                   displayName="Important Files"
+                   projectFiles="false">
+      <itemPath>Makefile</itemPath>
+    </logicalFolder>
+  </logicalFolder>
+  <sourceRootList>
+    <Elem>..\..\..\PIC32_SMART_IO\Microchip\TCPIP_Stack</Elem>
+    <Elem>..\..\..\PIC32_SMART_IO\Microchip\Include</Elem>
+    <Elem>..\..\..\PIC32_SMART_IO\linker_scripts</Elem>
+    <Elem>..\..\..\PIC32_SMART_IO\Microchip\Include\TCPIP_Stack</Elem>
+    <Elem>E:/Smart_product/PIC32_SMART_IO_TLS</Elem>
+    <Elem>E:/Smart_product/PIC32_OUTPUT_4CH_LATCH_TLS/linker_scripts</Elem>
+    <Elem>E:/Smart_product/PIC32_SMART_IO_TLS_DNP/Microchip/TCPIP_Stack</Elem>
+    <Elem>E:/Smart_product/PIC32_SMART_IO_TLS_DNP/Microchip/Include/TCPIP_Stack</Elem>
+    <Elem>E:/Smart_product/PIC32_SMART_IO_TLS_DNP/linker_scripts</Elem>
+    <Elem>../../Microchip/Include</Elem>
+    <Elem>../../Microchip/TCPIP_Stack</Elem>
+    <Elem>../../wolfssl-3.7.0/wolfcrypt/src</Elem>
+    <Elem>../../wolfssl-3.7.0/src</Elem>
+    <Elem>../../wolfssl-3.7.0/wolfssl</Elem>
+    <Elem>../../linker_scripts</Elem>
+  </sourceRootList>
+  <projectmakefile>Makefile</projectmakefile>
+  <confs>
+    <conf name="default" type="2">
+      <toolsSet>
+        <developmentServer>localhost</developmentServer>
+        <targetDevice>PIC32MX795F512L</targetDevice>
+        <targetHeader></targetHeader>
+        <targetPluginBoard></targetPluginBoard>
+        <platformTool>ICD3PlatformTool</platformTool>
+        <languageToolchain>C32</languageToolchain>
+        <languageToolchainVersion>2.00</languageToolchainVersion>
+        <platform>3</platform>
+      </toolsSet>
+      <compileType>
+        <linkerTool>
+          <linkerLibItems>
+            <linkerLibFileItem>../../Microchip/TCPIP_Stack/AES_PIC32MX.a</linkerLibFileItem>
+            <linkerLibFileItem>../../Microchip/TCPIP_Stack/BigInt_helper_coff.a</linkerLibFileItem>
+            <linkerLibFileItem>../../Microchip/TCPIP_Stack/BigInt_helper_elf.a</linkerLibFileItem>
+          </linkerLibItems>
+        </linkerTool>
+        <archiverTool>
+        </archiverTool>
+        <loading>
+          <useAlternateLoadableFile>false</useAlternateLoadableFile>
+          <parseOnProdLoad>false</parseOnProdLoad>
+          <alternateLoadableFile></alternateLoadableFile>
+        </loading>
+      </compileType>
+      <makeCustomizationType>
+        <makeCustomizationPreStepEnabled>false</makeCustomizationPreStepEnabled>
+        <makeCustomizationPreStep></makeCustomizationPreStep>
+        <makeCustomizationPostStepEnabled>false</makeCustomizationPostStepEnabled>
+        <makeCustomizationPostStep></makeCustomizationPostStep>
+        <makeCustomizationPutChecksumInUserID>false</makeCustomizationPutChecksumInUserID>
+        <makeCustomizationEnableLongLines>false</makeCustomizationEnableLongLines>
+        <makeCustomizationNormalizeHexFile>false</makeCustomizationNormalizeHexFile>
+      </makeCustomizationType>
+      <item path="../../Microchip/TCPIP_Stack/dnpv3.c" ex="false" overriding="true">
+        <C32>
+          <property key="additional-warnings" value="false"/>
+          <property key="enable-app-io" value="false"/>
+          <property key="enable-omit-frame-pointer" value="false"/>
+          <property key="enable-symbols" value="true"/>
+          <property key="enable-unroll-loops" value="false"/>
+          <property key="exclude-floating-point" value="false"/>
+          <property key="extra-include-directories"
+                    value="..;../../../microchip/include;../../microchip/include;../Configs;../../../PIC32_SMART_IO/Microchip/Include/TCPIP_Stack;../../../PIC32_SMART_IO/Microchip/Include;.;../../wolfssl-3.7.0;../../wolfssl-3.7.0/src;../../wolfssl-3.7.0/wolfcrypt/src;../../wolfssl-3.7.0/wolfssl;../../wolfssl-3.7.0/wolfssl/wolfcrypt"/>
+          <property key="generate-16-bit-code" value="false"/>
+          <property key="isolate-each-function" value="false"/>
+          <property key="make-warnings-into-errors" value="false"/>
+          <property key="optimization-level" value=""/>
+          <property key="place-data-into-section" value="false"/>
+          <property key="post-instruction-scheduling" value="default"/>
+          <property key="pre-instruction-scheduling" value="default"/>
+          <property key="preprocessor-macros" value="CFG_INCLUDE_EX16_ENC624"/>
+          <property key="strict-ansi" value="false"/>
+          <property key="support-ansi" value="false"/>
+          <property key="use-indirect-calls" value="false"/>
+        </C32>
+        <C32-AS>
+        </C32-AS>
+        <C32-LD>
+        </C32-LD>
+        <C32Global>
+          <property key="legacy-libc" value="false"/>
+        </C32Global>
+      </item>
+      <item path="../SMTPApp.c" ex="false" overriding="true">
+        <C32>
+          <property key="additional-warnings" value="false"/>
+          <property key="enable-app-io" value="false"/>
+          <property key="enable-omit-frame-pointer" value="false"/>
+          <property key="enable-symbols" value="true"/>
+          <property key="enable-unroll-loops" value="false"/>
+          <property key="exclude-floating-point" value="false"/>
+          <property key="extra-include-directories"
+                    value="..;../../../microchip/include;../../microchip/include;../Configs;../../../PIC32_SMART_IO/Microchip/Include/TCPIP_Stack;../../../PIC32_SMART_IO/Microchip/Include;.;../../wolfssl-3.7.0;../../wolfssl-3.7.0/src;../../wolfssl-3.7.0/wolfcrypt/src;../../wolfssl-3.7.0/wolfssl;../../wolfssl-3.7.0/wolfssl/wolfcrypt"/>
+          <property key="generate-16-bit-code" value="false"/>
+          <property key="isolate-each-function" value="false"/>
+          <property key="make-warnings-into-errors" value="false"/>
+          <property key="optimization-level" value=""/>
+          <property key="place-data-into-section" value="false"/>
+          <property key="post-instruction-scheduling" value="default"/>
+          <property key="pre-instruction-scheduling" value="default"/>
+          <property key="preprocessor-macros" value="CFG_INCLUDE_EX16_ENC624"/>
+          <property key="strict-ansi" value="false"/>
+          <property key="support-ansi" value="false"/>
+          <property key="use-indirect-calls" value="false"/>
+        </C32>
+        <C32-AS>
+        </C32-AS>
+        <C32-LD>
+        </C32-LD>
+        <C32Global>
+          <property key="legacy-libc" value="false"/>
+        </C32Global>
+      </item>
+      <C32>
+        <property key="additional-warnings" value="false"/>
+        <property key="enable-app-io" value="false"/>
+        <property key="enable-omit-frame-pointer" value="false"/>
+        <property key="enable-symbols" value="true"/>
+        <property key="enable-unroll-loops" value="false"/>
+        <property key="exclude-floating-point" value="false"/>
+        <property key="extra-include-directories"
+                  value="..;../../../microchip/include;../../microchip/include;../Configs;../../../PIC32_SMART_IO/Microchip/Include/TCPIP_Stack;../../../PIC32_SMART_IO/Microchip/Include;.;../../wolfssl-3.7.0;../../wolfssl-3.7.0/src;../../wolfssl-3.7.0/wolfcrypt/src;../../wolfssl-3.7.0/wolfssl;../../wolfssl-3.7.0/wolfssl/wolfcrypt"/>
+        <property key="generate-16-bit-code" value="false"/>
+        <property key="isolate-each-function" value="false"/>
+        <property key="make-warnings-into-errors" value="false"/>
+        <property key="optimization-level" value="-O1"/>
+        <property key="place-data-into-section" value="false"/>
+        <property key="post-instruction-scheduling" value="default"/>
+        <property key="pre-instruction-scheduling" value="default"/>
+        <property key="preprocessor-macros" value="CFG_INCLUDE_EX16_ENC624"/>
+        <property key="strict-ansi" value="false"/>
+        <property key="support-ansi" value="false"/>
+        <property key="use-indirect-calls" value="false"/>
+      </C32>
+      <C32-AS>
+        <property key="assembler-symbols" value=""/>
+        <property key="enable-symbols" value="false"/>
+        <property key="exclude-floating-point-library" value="false"/>
+        <property key="expand-macros" value="false"/>
+        <property key="extra-include-directories-for-assembler" value="..;."/>
+        <property key="extra-include-directories-for-preprocessor"
+                  value="..;../../../microchip/include;../../microchip/include;../Configs;../../../PIC32_SMART_IO/Microchip/Include/TCPIP_Stack;../../../PIC32_SMART_IO/Microchip/Include;."/>
+        <property key="false-conditionals" value="false"/>
+        <property key="keep-locals" value="false"/>
+        <property key="list-assembly" value="false"/>
+        <property key="list-source" value="false"/>
+        <property key="list-symbols" value="false"/>
+        <property key="oXC32asm-list-to-file" value="false"/>
+        <property key="omit-debug-dirs" value="false"/>
+        <property key="omit-forms" value="false"/>
+        <property key="preprocessor-macros" value="CFG_INCLUDE_EX16_ENC624"/>
+        <property key="warning-level" value=""/>
+      </C32-AS>
+      <C32-LD>
+        <property key="enable-check-sections" value="true"/>
+        <property key="exclude-floating-point-library" value="false"/>
+        <property key="exclude-standard-libraries" value="false"/>
+        <property key="extra-lib-directories" value="..;."/>
+        <property key="generate-16-bit-code" value="false"/>
+        <property key="generate-cross-reference-file" value="false"/>
+        <property key="heap-size" value="92160"/>
+        <property key="input-libraries" value=""/>
+        <property key="linker-symbols" value=""/>
+        <property key="map-file"
+                  value="&quot;${DISTDIR}/PIC32_SMART_IO_TLS.X.${IMAGE_TYPE}.map&quot;"/>
+        <property key="no-startup-files" value="false"/>
+        <property key="optimization-level" value=""/>
+        <property key="preprocessor-macros" value=""/>
+        <property key="remove-unused-sections" value="true"/>
+        <property key="report-memory-usage" value="false"/>
+        <property key="stack-size" value="4096"/>
+        <property key="symbol-stripping" value=""/>
+        <property key="trace-symbols" value=""/>
+        <property key="warn-section-align" value="false"/>
+      </C32-LD>
+      <C32Global>
+        <property key="legacy-libc" value="false"/>
+      </C32Global>
+      <ICD3PlatformTool>
+        <property key="ADC 1" value="true"/>
+        <property key="AutoSelectMemRanges" value="auto"/>
+        <property key="CAN1" value="true"/>
+        <property key="CAN2" value="true"/>
+        <property key="CHANGE NOTICE" value="true"/>
+        <property key="COMPARATOR" value="true"/>
+        <property key="DMA" value="true"/>
+        <property key="ETHERNET CONTROLLER" value="true"/>
+        <property key="Freeze All Other Peripherals" value="true"/>
+        <property key="I2C1" value="true"/>
+        <property key="I2C2" value="true"/>
+        <property key="I2C3" value="true"/>
+        <property key="I2C4" value="true"/>
+        <property key="I2C5" value="true"/>
+        <property key="INPUT CAPTURE 1" value="true"/>
+        <property key="INPUT CAPTURE 2" value="true"/>
+        <property key="INPUT CAPTURE 3" value="true"/>
+        <property key="INPUT CAPTURE 4" value="true"/>
+        <property key="INPUT CAPTURE 5" value="true"/>
+        <property key="INTERRUPT CONTROL" value="true"/>
+        <property key="OUTPUT COMPARE 1" value="true"/>
+        <property key="OUTPUT COMPARE 2" value="true"/>
+        <property key="OUTPUT COMPARE 3" value="true"/>
+        <property key="OUTPUT COMPARE 4" value="true"/>
+        <property key="OUTPUT COMPARE 5" value="true"/>
+        <property key="PARALLEL MASTER/SLAVE PORT" value="true"/>
+        <property key="REAL TIME CLOCK" value="true"/>
+        <property key="SPI 1" value="true"/>
+        <property key="SPI 2" value="true"/>
+        <property key="SPI 3" value="true"/>
+        <property key="SPI 4" value="true"/>
+        <property key="SecureSegment.SegmentProgramming" value="FullChipProgramming"/>
+        <property key="TIMER1" value="true"/>
+        <property key="TIMER2" value="true"/>
+        <property key="TIMER3" value="true"/>
+        <property key="TIMER4" value="true"/>
+        <property key="TIMER5" value="true"/>
+        <property key="ToolFirmwareFilePath"
+                  value="Press to browse for a specific firmware version"/>
+        <property key="ToolFirmwareOption.UseLatestFirmware" value="true"/>
+        <property key="UART1" value="true"/>
+        <property key="UART2" value="true"/>
+        <property key="UART3" value="true"/>
+        <property key="UART4" value="true"/>
+        <property key="UART5" value="true"/>
+        <property key="UART6" value="true"/>
+        <property key="USB" value="true"/>
+        <property key="debugoptions.useswbreakpoints" value="false"/>
+        <property key="firmware.download.all" value="false"/>
+        <property key="hwtoolclock.frcindebug" value="false"/>
+        <property key="memories.aux" value="false"/>
+        <property key="memories.bootflash" value="false"/>
+        <property key="memories.configurationmemory" value="true"/>
+        <property key="memories.configurationmemory2" value="true"/>
+        <property key="memories.dataflash" value="true"/>
+        <property key="memories.eeprom" value="true"/>
+        <property key="memories.flashdata" value="true"/>
+        <property key="memories.id" value="true"/>
+        <property key="memories.programmemory" value="true"/>
+        <property key="memories.programmemory.end" value="0x1d07ffff"/>
+        <property key="memories.programmemory.partition2" value="true"/>
+        <property key="memories.programmemory.partition2.end"
+                  value="${memories.programmemory.partition2.end.value}"/>
+        <property key="memories.programmemory.partition2.start"
+                  value="${memories.programmemory.partition2.start.value}"/>
+        <property key="memories.programmemory.start" value="0x1d000000"/>
+        <property key="poweroptions.powerenable" value="false"/>
+        <property key="programoptions.donoteraseauxmem" value="false"/>
+        <property key="programoptions.eraseb4program" value="true"/>
+        <property key="programoptions.preservedataflash" value="false"/>
+        <property key="programoptions.preserveeeprom" value="false"/>
+        <property key="programoptions.preserveprogramrange" value="false"/>
+        <property key="programoptions.preserveprogramrange.end" value="0x1d07ffff"/>
+        <property key="programoptions.preserveprogramrange.start" value="0x1d000000"/>
+        <property key="programoptions.preserveuserid" value="false"/>
+        <property key="programoptions.programcalmem" value="false"/>
+        <property key="programoptions.programuserotp" value="false"/>
+        <property key="programoptions.testmodeentrymethod" value="VDDFirst"/>
+        <property key="programoptions.usehighvoltageonmclr" value="false"/>
+        <property key="programoptions.uselvpprogramming" value="false"/>
+        <property key="voltagevalue" value="3.25"/>
+      </ICD3PlatformTool>
+    </conf>
+  </confs>
+</configurationDescriptor>

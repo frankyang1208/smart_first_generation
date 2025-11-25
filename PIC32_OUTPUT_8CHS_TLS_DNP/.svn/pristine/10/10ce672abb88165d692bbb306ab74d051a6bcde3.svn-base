@@ -1,0 +1,879 @@
+         -- Request for Comments: Draft             RLH Industries, Inc.
+
+
+                                  -- RLH MIB*
+
+                           -- 5/2/2014 10:33AM
+
+
+                              -- RLH Industries, Inc.
+                                 -- 936 N main st
+                             -- Orange, CA  92867
+
+
+
+
+          -- 1. Introduction
+
+          -- This memo describes the variables that are implemented for
+          -- the RLH product.  set of products including the IP Contact, Smart Series Input, 
+          -- Smart Series Output.The document relies upon the Structure of
+          -- Management Information (SMI), RFC1155.  It is presented in
+          -- a format described in RFC1212, the Concise MIB document.
+          
+ --  Object Definitions
+    RLH-MIB { iso org(3) dod(6) internet(1) private(4) enterprises(1) 38714 }
+
+
+DEFINITIONS ::= BEGIN
+
+              IMPORTS
+                    enterprises, OBJECT-TYPE, NetworkAddress, IpAddress,
+                    Counter, Gauge, TimeTicks
+                    FROM RFC1155-SMI
+                    DisplayString,ifIndex, ipAdEntAddr, ipRouteDest, tcpConnLocalAddress,
+                    tcpConnLocalPort, tcpConnRemAddress, tcpConnRemPort
+                    FROM RFC1213-MIB;
+
+              RLH MODULE-IDENTITY
+                  LAST-UPDATED "201405010000Z"
+                  ORGANIZATION "RLH Industries, Inc"
+                  CONTACT-INFO
+                                "www.fiberopticlink.com; 
+                                Address: 936 N. Main St, CA 92867
+                                Phone:  Local (714)532-1672
+                                        Toll Free (800)877-1672
+                                Fax:    (714)532-1885"
+                                
+                  DESCRIPTION
+                      "RLH Industries, Inc, Designs, engineers, and manufactures fiber optic links and fiber optic products, 
+                       equipment, enclosures, cable and supplies for the telecommunications, networking, 
+                       power, automation and control, and general commercial industries."
+              
+              	REVISION 	"201405010000Z"
+              	DESCRIPTION
+                      "The MIB module for SMIv2."
+                ::= {  enterprises 38714 } 
+                
+               SMART-COMMON-CONFIG    OBJECT IDENTIFIER ::= { RLH 1 }   
+               SMART-OUTPUT           OBJECT IDENTIFIER ::= { RLH 4 }
+               
+               
+               
+          ----------------------------------------------------------------------------------------     
+          ---------------  The below is the management of the above devices ----------------------
+          ----------------------------------------------------------------------------------------
+               
+               Network                OBJECT IDENTIFIER ::=  { SMART-COMMON-CONFIG 1 }
+               SMTP-EMAIL             OBJECT IDENTIFIER ::=  { SMART-COMMON-CONFIG 2 }
+               Set-Date-Time          OBJECT IDENTIFIER ::=  { SMART-COMMON-CONFIG 3 }
+               SNMP                   OBJECT IDENTIFIER ::=  { SMART-COMMON-CONFIG 4 }
+                       SNMPPORT                OBJECT IDENTIFIER ::=  { SNMP 1 }
+                       SNMPV2                  OBJECT IDENTIFIER ::=  { SNMP 2 }
+                       SNMPV3                  OBJECT IDENTIFIER ::=  { SNMP 3 }
+                       TRAP                    OBJECT IDENTIFIER ::=  { SNMP 4 }
+               DNPV3                  OBJECT IDENTIFIER ::=  { SMART-COMMON-CONFIG 5 }
+               Modbus                 OBJECT IDENTIFIER ::=  { SMART-COMMON-CONFIG 6 }
+               System                 OBJECT IDENTIFIER ::=  { SMART-COMMON-CONFIG 7 }
+               
+                       
+       ------------------------------------------------------------------------------------------------------------
+       ------------        The below is for Smart-Output device.                    -------------------------------
+       ------------------------------------------------------------------------------------------------------------
+             device-name          OBJECT-TYPE
+                                   SYNTAX  DisplayString (SIZE (0..45))
+                                   MAX-ACCESS read-only
+                                   STATUS current
+                                   DESCRIPTION
+                                       "Device Name"
+                                   ::= { SMART-OUTPUT 1 }
+                           
+               Device-Version      OBJECT-TYPE
+                                   SYNTAX  DisplayString (SIZE (0..6))
+                                   MAX-ACCESS read-only
+                                   STATUS current
+                                   DESCRIPTION
+                                       "Device Version"
+                                   ::= { SMART-OUTPUT 2 }
+                                   
+               Device-Dev-Date     OBJECT-TYPE
+                                   SYNTAX  DisplayString (SIZE (0..10))
+                                   MAX-ACCESS read-only
+                                   STATUS current
+                                   DESCRIPTION
+                                       "Device Dev Date"
+                                   ::= { SMART-OUTPUT 3 }           
+              
+              
+              Output-Contact-Control       OBJECT IDENTIFIER ::=  { SMART-OUTPUT 4 }
+                      Output-Current-Status            OBJECT IDENTIFIER ::=  { Output-Contact-Control  1 }
+                      Output-Control                   OBJECT IDENTIFIER ::=  { Output-Contact-Control  2 }
+              Output-System-Link           OBJECT IDENTIFIER ::=  { SMART-OUTPUT 5 }
+                      Output-One-To-Many               OBJECT IDENTIFIER ::=  { Output-System-Link 3 }
+                      Output-Many-To-One               OBJECT IDENTIFIER ::=  { Output-System-Link 4 }
+                      Additional_System_Link           OBJECT IDENTIFIER ::=  { Output-System-Link 5 }
+                      
+                      
+
+
+              ----------------  System Configuration and management -------------------------------- 
+               
+                       MAC  OBJECT-TYPE
+                           SYNTAX  DisplayString 
+                           MAX-ACCESS read-only
+                           STATUS current
+                           DESCRIPTION
+                               "Physical Address, Format: XX-XX-XX-XX-XX-XX"
+                           ::= { Network 1 } 
+                           
+                       HostName  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..15))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "You can name the host"
+                           ::= { Network 2 }     
+                           
+                       EnableDHCP  OBJECT-TYPE
+                           SYNTAX INTEGER { Disable(0), Enable(1) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/Disable DHCP"
+                           ::= { Network 3 }
+                           
+                       
+                       IP-Address  OBJECT-TYPE
+                           SYNTAX  IpAddress
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "The host IP address"
+                           ::= { Network 4 }     
+                       
+                       
+                       Gateway  OBJECT-TYPE
+                           SYNTAX  IpAddress
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "The host Gateway"
+                           ::= { Network 5 }
+                           
+                       Subnet-Mask  OBJECT-TYPE
+                           SYNTAX  IpAddress
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "The host Subnet Mask"
+                           ::= { Network 6 }                       
+                       
+                       Primary-DNS  OBJECT-TYPE
+                           SYNTAX  IpAddress
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "The host Primary DNS IP Address"
+                           ::= { Network 7 }
+                       
+                       Secondary-DNS  OBJECT-TYPE
+                           SYNTAX  IpAddress
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "The host Secondary DNS IP Address"
+                           ::= { Network 8 }
+                       
+                       
+                       EMAIL-SERVER  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..49))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "SMTP server"
+                           ::= { SMTP-EMAIL 1 }   
+                       
+                       EMAIL-SMTP-PORT  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "SMTP Port"
+                           ::= { SMTP-EMAIL 2 }
+                       
+                       EMAIL-Encrypted-Connection  OBJECT-TYPE
+                           SYNTAX  INTEGER { NONE(0), SSL(1), TLS(2) }  
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Type of encrypted connection for smtp, 0:none; 1:SSL; 2:TLS."
+                           ::= { SMTP-EMAIL 3 }
+                       
+                       EMAIL-USENAME  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..49))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Usename in the SMTP server"
+                           ::= { SMTP-EMAIL 4 }
+                       
+                       
+                       EMAIL-PASSWORD  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..20))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Password in the SMTP server"
+                           ::= { SMTP-EMAIL 5 }
+                           
+                       EMAIL-FROM  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..100))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "From: "
+                           ::= { SMTP-EMAIL 6 } 
+                           
+                       EMAIL-TO  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..100))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "To: "
+                           ::= { SMTP-EMAIL 7 }  
+                           
+                       EMAIL-CC  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..100))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Cc: "
+                           ::= { SMTP-EMAIL 8 }  
+                       
+                       EMAIL-Enable-Test   OBJECT-TYPE
+                           SYNTAX  INTEGER { No(0), Yes(1) }  
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Send a Test Email to check the configuration."
+                           ::= { SMTP-EMAIL 9 }
+         
+                       Enable-NTP  OBJECT-TYPE  
+                           SYNTAX  INTEGER  { Yes(1), No(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Synchronize with Internet Time"
+                           ::= { Set-Date-Time 1 }
+                        
+                       --Set-Clock OBJECT-TYPE
+                       --    SYNTAX  DisplayString (SIZE (0..15))
+                       --    MAX-ACCESS read-write
+                       --    STATUS current
+                       --    DESCRIPTION
+                       --        " YY-MM-DD-HH-MM-SS"
+                       --    ::= { Set-Date-Time 2 } 
+                           
+                       NTP-Server  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..39))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "NTP server address(pool.ntp.org)"
+                           ::= { Set-Date-Time 3 }   
+                       
+                       NTP-Port  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "NTP Server Port(123)"
+                           ::= { Set-Date-Time 4 }      
+                           
+                         
+                       Set-Time-Zone OBJECT-TYPE
+                           SYNTAX  INTEGER
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Setup Time Zone, it is the order of the zone table
+                               0: Hawaii                    
+                               1: Alaska                           
+                               2: Pacific Time (US & Canada)       
+                               3: Tijuana, Baja California         
+                               4: Arizona                          
+                               5: Mountain Time (US & Canada)      
+                               6: Central America                  
+                               7: Central Time (US & Canada)       
+                               8: Mexico City                      
+                               9: Lima, Quito, Rio Branco          
+                              10: Eastern Time (US & Canada)       
+                              11: Atlantic Time (Canada)           
+                              12: Mid-Atlantic                     
+                              13: Casablanca, Monrovia             
+                              14: Dublin, Lisbon, London           
+                              15: Amsterdam, Berlin, Rome, Vienna  
+                              16: Brussels, Madrid, Paris          
+                              17: Cairo                            
+                              18: Jerusalem                        
+                              19: Moscow, St. Petersburg           
+                              20: Nairobi                          
+                              21: Bangkok, Hanoi, Jakarta          
+                              22: Beijing, Hong Kong, Urumqi       
+                              23: Singapore                        
+                              24: Taipei                           
+                              25: Tokyo                            
+                              26: Seoul                            
+                              27: Melbourne, Sydney                
+                              28: Guam, Port Moresby               
+                              29: Auckland, Wellington"             
+                           ::= { Set-Date-Time 5} 
+                               
+                       DST-Enable OBJECT-TYPE  
+                           SYNTAX  INTEGER  { Yes(1), No(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Automaticlly adjust clock for Daylight Saving Time in USA "
+                           ::= { Set-Date-Time 6 }  
+                           
+                       SNMPV2-SNMPV3-Port OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "SNMPV2-SNMPV3 Port(161)"
+                           ::= { SNMPPORT 1 }
+                       
+                       SNMPV2-Enable OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/disable SNMPV2. "
+                           ::= { SNMPV2 1 }
+                           
+                       Read-First-Community  OBJECT-TYPE
+                          SYNTAX  DisplayString (SIZE (0..7))
+                          MAX-ACCESS   read-write
+                          STATUS       current
+                          DESCRIPTION 
+                             "The first read community name"
+                          ::= { SNMPV2 2 }
+                          
+                       Read-Second-Community  OBJECT-TYPE
+                          SYNTAX  DisplayString (SIZE (0..7))
+                          MAX-ACCESS   read-write
+                          STATUS       current
+                          DESCRIPTION 
+                            "The second read community name"
+                          ::= { SNMPV2 3 }
+                          
+                       Write-Fist-Community  OBJECT-TYPE
+                          SYNTAX  DisplayString (SIZE (0..7))
+                          MAX-ACCESS   read-write
+                          STATUS       current
+                          DESCRIPTION "The first write community name"
+                          ::= { SNMPV2 4 }
+                          
+                       write-Second-Community  OBJECT-TYPE
+                          SYNTAX  DisplayString (SIZE (0..7))
+                          MAX-ACCESS   read-write
+                          STATUS       current
+                          DESCRIPTION "The second write community name"
+                          ::= { SNMPV2 5 }
+                       
+                       SNMPV3-Enable OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/disable SNMPV3. "
+                           ::= { SNMPV3 1 } 
+                           
+                       USM-SecurityName  OBJECT-TYPE
+                          SYNTAX  DisplayString (SIZE (0..15))
+                          MAX-ACCESS   read-write
+                          STATUS       current
+                          DESCRIPTION "A human readable string representing the user in
+                                       Security Model independent format.
+                         
+                                       The default transformation of the User-based Security
+                                       Model dependent security ID to the securityName and
+                                       vice versa is the identity function so that the
+                                       securityName is the same as the userName.
+                                      "
+                          ::= { SNMPV3 2 }
+                         
+                         
+                        USM-AuthProtocol OBJECT-TYPE
+                           SYNTAX  INTEGER  { MD5(0), SHA1(1), NO_AUTH(2)}
+                           MAX-ACCESS read-write
+                           STATUS       current
+                           DESCRIPTION  "Authentication support to the SNMPv3.
+                        		     If usmAuthProtocol == NoAuthProtocol, then SNMPv3 Stack does 
+                        		     not support/requires authentication.
+                        		     If usmAuthProtocol == HMACMD5Auth , supports MD5 auth
+                        		     If usmAuthProtocol == HMACSHAAuth, supports SHA Auth 	
+                                         "
+                            ::= { SNMPV3 3 }
+                            
+                        USM-AuthKey  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..20))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION  "This object in the MIB is associated to usmAuthProtocol.
+			                 A secret authentication key is required to establish a secure connection 
+			                 between snmp agent and manager."
+                           ::= { SNMPV3 4 }
+                        
+                        USM-PrivProtocol OBJECT-TYPE
+                            SYNTAX  INTEGER  { AES-CFB-128(0), NO_PRIV(1)}
+                            MAX-ACCESS   read-write
+                            STATUS       current
+                            DESCRIPTION " A privacy protocol to provide encryption and decryption
+                        			of SNMPv3 pdu." 
+                            ::= { SNMPV3 5 }
+                            
+                        USM-PrivKey  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..20))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION  "This object in the MIB is associated to usmPrivProtocol.
+			                 A secret privacy key is required to establish a secure connection 
+			                 between snmp agent and manager.
+		                        "	
+                           ::= { SNMPV3 6 }
+                        
+                            
+                       SNMPV3_ENGINE_ID OBJECT-TYPE
+                            SYNTAX  DisplayString (SIZE (0..15))
+                            MAX-ACCESS read-only
+                            STATUS       current
+                            DESCRIPTION " SNMPV3 Engine ID 
+                                        "
+                            ::= { SNMPV3  7 }
+                            
+                       ENGINE_BOOT OBJECT-TYPE
+                             SYNTAX  INTEGER 
+                             MAX-ACCESS read-only
+                             STATUS current
+                             DESCRIPTION " SNMPV3 Engine boot 
+                                        "
+                            ::= { SNMPV3  8 }
+                            
+                       ENGINE_TIME OBJECT-TYPE
+                             SYNTAX  INTEGER 
+                             MAX-ACCESS read-only
+                             STATUS current
+                             DESCRIPTION " SNMPV3 Engine time 
+                                        "
+                            ::= { SNMPV3  9 }
+                            
+                       ENGINE_MAX_MSG OBJECT-TYPE
+                             SYNTAX  INTEGER 
+                             MAX-ACCESS read-only
+                             STATUS current
+                             DESCRIPTION " SNMPV3 Engine max message 
+                                        "
+                            ::= { SNMPV3  10 }
+                            
+                       TRAP-Enable OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/disable SNMP TRAP. "
+                           ::= { TRAP 1 }
+                           
+                       TRAP-Port  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "SNMP TRAP Port(162)"
+                           ::= { TRAP 2 }
+                           
+                       TRAP-Receiver  OBJECT-TYPE
+                           SYNTAX  DisplayString (SIZE (0..39))
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Trap receiver address"
+                           ::= { TRAP 3 } 
+                             
+                       Trap-Community  OBJECT-TYPE
+                          SYNTAX  DisplayString (SIZE (0..7))
+                          MAX-ACCESS   read-write
+                          STATUS       current
+                          DESCRIPTION "The Trap community name"
+                          ::= { TRAP 4 } 
+                          
+                       --Trap-Target-Processing-Model  OBJECT-TYPE    
+                       --    SYNTAX  INTEGER  { SNMPV1V2(0), SNMPV3(1)}
+                       --    MAX-ACCESS read-write 
+                       --    STATUS       current
+                       --    DESCRIPTION "The Message Processing Model to be used when generating/processing
+                       --                 SNMP messages using this entry."
+                       --    ::= { TRAP 5 }      
+                               
+                       
+                       DNPv3-Enable  OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/Disable DNPv3. "
+                           ::= { DNPV3 1 }
+                            
+                       DNPv3-Unsolocited  OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/Disable unsolocited message. "
+                           ::= { DNPV3 2 } 
+                        
+                        --DNPv3-DO-MODEL  OBJECT-TYPE
+                        --   SYNTAX  INTEGER  { Activation(0), Complementary Latch(1) }
+                        --   MAX-ACCESS read-write
+                        --   STATUS current
+                        --   DESCRIPTION
+                        --       "Activation: This output type initiates an action. For example, Initiate Test, Acknowledge Alarm, and Trip Breaker.
+                        --        Complementary Latch: This output type remains latched in an active or non-active state depending on which command is received. 
+                        --        For example, Illumination On-Off, Enable-Disable, and Auto-Manual."
+                        --   ::= { DNPV3 3 }
+                           
+                        DNPv3-Syn-time  OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/Disable Syn time with master. "
+                           ::= { DNPV3 4 }
+                                       
+                       DNPv3-Object-Class60  OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/Disable DI and DO in Object Class 60. "
+                           ::= { DNPV3 5 }
+                       
+                       DNPv3-Source-address  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "DNPv3 link layer source address."
+                           ::= { DNPV3 6 }
+                       
+                       DNPv3-destination-address  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "DNPv3 link layer destination address."
+                           ::= { DNPV3 7 }
+                       
+                       DNPv3-port  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "DNPv3 TCP port."
+                           ::= { DNPV3 8}
+                           
+                       DNPv3-timeout  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "DNPv3 timeout setup."
+                           ::= { DNPV3 9}
+                       
+                       ModBus-Enable OBJECT-TYPE
+                           SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Enable/disable Modbus. "
+                           ::= { Modbus 1 }  
+                           
+                       ModBus-Port  OBJECT-TYPE
+                           SYNTAX  INTEGER 
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "ModBus Bus TCP Port(502)"
+                           ::= { Modbus 2 }  
+                                
+                                   
+                       Reset OBJECT-TYPE
+                           SYNTAX  INTEGER  { Yes(1), No(0) }
+                           MAX-ACCESS read-write
+                           STATUS current
+                           DESCRIPTION
+                               "Reset the device, you will lost the monitor result!  "
+                           ::= { System 1 }   
+         
+
+
+                -----------   End of System Configuration and Management  -----------
+
+
+
+                        
+                          
+                      --------The below is for Smart-OUTPUT device.------------------    
+                        Name    OBJECT-TYPE
+                           SYNTAX DisplayString
+                           MAX-ACCESS read-only
+                           STATUS current
+                           DESCRIPTION
+                              "The device official name."
+                           ::= { SMART-OUTPUT 1 }
+                           
+                        
+                        Version    OBJECT-TYPE
+                           SYNTAX DisplayString
+                           MAX-ACCESS read-only
+                           STATUS current
+                           DESCRIPTION
+                              "Firmware version."
+                           ::= { SMART-OUTPUT 2 }
+                           
+                        Date    OBJECT-TYPE
+                           SYNTAX DisplayString
+                           MAX-ACCESS read-only
+                           STATUS current
+                           DESCRIPTION
+                              "The date of the development."
+                           ::= { SMART-OUTPUT 3 }
+                        
+                        N01-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.1 Contact state"
+                            ::= { Output-Current-Status 1 }
+                        
+                        N02-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.2 Contact state"
+                            ::= { Output-Current-Status 2 }
+                            
+                        N03-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.3 Contact state"
+                            ::= { Output-Current-Status 3 }
+                            
+                        N04-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.4 Contact state"
+                            ::= { Output-Current-Status 4 }
+                            
+                        N05-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.5 Contact state"
+                            ::= { Output-Current-Status 5 }
+                            
+                        N06-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.6 Contact state"
+                            ::= { Output-Current-Status 6 }
+                            
+                        N07-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.7 Contact state"
+                            ::= { Output-Current-Status 7 }
+                        
+                        N08-Contact-Status OBJECT-TYPE  
+                            SYNTAX INTEGER { OFF(0), ON(1) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION 
+                                "No.8 Contact state"
+                            ::= { Output-Current-Status 8 }                            
+                                      
+                        
+                        N01-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 1 Control method"
+                            ::= { Output-Control 1 }
+                        
+                        N02-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 2 Control method"
+                            ::= { Output-Control 2 }
+                            
+                        N03-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 3 Control method"
+                            ::= { Output-Control 3 }
+                        
+                        N04-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 4 Control method"
+                            ::= { Output-Control 4 }
+                            
+                        N05-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 5 Control method"
+                            ::= { Output-Control 5 }
+                        
+                        N06-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 6 Control method"
+                            ::= { Output-Control 6 }        
+                        
+                        N07-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 7 Control method"
+                            ::= { Output-Control 7 }
+                        
+                        N08-Contact-Control OBJECT-TYPE
+                            SYNTAX INTEGER { Auto(0), Turn-Off(1), Turn-On(2) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Contact 8 Control method"
+                            ::= { Output-Control 8 }
+                        
+                        Control-Enable-Email OBJECT-TYPE
+                            SYNTAX INTEGER { Disable(0), Enable(1) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION 
+                                "Enable/Disable Contact Control Email"
+                            ::= { Output-Control 9 }
+                            
+                        Synchronize-Event-Output  OBJECT-TYPE
+                             SYNTAX  INTEGER { No(0), Yes(1) } 
+                             MAX-ACCESS read-write
+                             STATUS current
+                             DESCRIPTION
+                                 "Synchronize Event to Smart Input?"
+                             ::= {  Output-System-Link 1 }
+                         
+                        Transmission-method  OBJECT-TYPE
+                             SYNTAX  INTEGER { TCP(0), UDP-Multicast(1) } 
+                             MAX-ACCESS read-write
+                             STATUS current
+                             DESCRIPTION
+                                 "Transmission-method. "
+                             ::= {  Output-System-Link 2 } 
+                            
+                      
+                          
+                        Remote-Input-IP  OBJECT-TYPE
+                            SYNTAX  IpAddress
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION
+                                "The Input Specified IP address for TCP"
+                            ::= { Output-One-To-Many 1 }
+                            
+                        Remote-Input-Port  OBJECT-TYPE
+                            SYNTAX  INTEGER 
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION
+                                "The Listening Port"
+                            ::= { Output-One-To-Many 2 }  
+                            
+                        TCP-Connection-Status OBJECT-TYPE
+                            SYNTAX  INTEGER  { Yes(1), No(0) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION
+                                "The IP Is connected to Slave? "
+                            ::= { Output-One-To-Many 3 }         
+                             
+                        
+                        Multicast-IP  OBJECT-TYPE
+                            SYNTAX  IpAddress
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION
+                                "Multicast-IP address for UDP"
+                            ::= { Output-Many-To-One 1 }
+                            
+                        Multicast-Port  OBJECT-TYPE
+                            SYNTAX  INTEGER 
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION
+                                "Accepting Multicast UDP Port"
+                            ::= { Output-Many-To-One 2 }              
+                        
+                        UDP-Connection-Status OBJECT-TYPE
+                            SYNTAX  INTEGER  { Yes(1), No(0) }
+                            MAX-ACCESS read-only
+                            STATUS current
+                            DESCRIPTION
+                                "The IP Is connected to Input? "
+                            ::= { Output-Many-To-One 3 }
+                            
+                        Enable_Link_Alarm OBJECT-TYPE
+                            SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION
+                                "Enable System Alarm When Link is Down. "
+                            ::= { Additional_System_Link  1}
+                            
+                        Retain_Relay_State OBJECT-TYPE
+                            SYNTAX  INTEGER  { Enable(1), Disable(0) }
+                            MAX-ACCESS read-write
+                            STATUS current
+                            DESCRIPTION
+                                "Retain Relay State When System Link is Broken. "
+                            ::= { Additional_System_Link  2}
+
+                                                
+
+
+END   
+                                                
+                        

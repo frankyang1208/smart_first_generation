@@ -1,0 +1,129 @@
+~inc:header.inc~
+<div id="content">
+<h2>Relay Setup</h2>
+<hr>
+<div class="result ok" style="display:~status_ok~">Your settings have been saved.</div>
+<div class="result fail" style="display:~status_fail~">ERROR: A field was unparsable or too much data was posted. Check and try again!</div>
+
+<p>Asign a relay name and description for display on the monitor & control page. Relay description field length limit to 50 Characters. Email notification when relay is set to On, Off or Auto.</p>
+</div>
+
+<div id="content">
+
+<form method="post" action="/protect/relay.htm" name="config">
+
+<font size="3"><strong>Relay 1:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email0" ~ise(0)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name0" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(0)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des0" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(0)~</textarea>
+<br>
+<br>
+<font size="3"><strong>Relay 2:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email1" ~ise(1)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name1" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(1)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des1" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(1)~</textarea>
+<br>
+<br>
+<font size="3"><strong>Relay 3:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email2" ~ise(2)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name2" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(2)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des2" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(2)~</textarea>
+<br>
+<br>
+<font size="3"><strong>Relay 4:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email3" ~ise(3)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name3" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(3)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des3" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(3)~</textarea>
+<br>
+<br>
+<font size="3"><strong>Relay 5:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email4" ~ise(4)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name4" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(4)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des4" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(4)~</textarea>
+<br>
+<br>
+<font size="3"><strong>Relay 6:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email5" ~ise(5)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name5" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(5)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des5" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(5)~</textarea>
+<br>
+<br>
+<font size="3"><strong>Relay 7:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email6" ~ise(6)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name6" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(6)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des6" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(6)~</textarea>
+<br>
+<br>
+<font size="3"><strong>Relay 8:</strong></font>
+<hr class="small">
+<div><input type="checkbox" name="email7" ~ise(7)~ /> Enable Email Notifications</div>
+<br>
+<div>Name:</div>
+&nbsp;<input type="text" name="name7" style="width:200px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(7)~"/>
+<br>
+<br>
+<div>Description:</div>
+&nbsp;<textarea name="des7" rows="2" cols ="30" style="resize:none"  onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)">~des(7)~</textarea>
+<br>
+
+
+
+
+
+<div style="padding:5px 200px 0 200px"><input type="submit" class="sm" value="Save Settings" /></div>
+
+</form>
+
+<script type="text/JavaScript">
+function Lim(f,m)
+{
+     if (f.value.length > m)
+        f.value = f.value.substring(0,m);
+}
+</script>
+</div>
+
+
+~inc:footer.inc~

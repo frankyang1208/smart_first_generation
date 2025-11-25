@@ -1,0 +1,31 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Device Restart</h2>
+<hr></hr>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: Your password is NOT correct, please check the password and try again.
+</div>
+
+<p>Enter the administrator password and select Restart. <b>Restart clears the event log.</b></p> 
+
+<form method="post" action="/boot/rbtpsw.htm" name="config">
+<div class="examplebox">
+<b>Password:&nbsp;&nbsp;&nbsp;&nbsp;</b><input type="password" name="rpsw" style="width:100px" maxlength="20"/> 
+
+<br>
+<br>
+<input type="submit" class="sm" value="Restart"/>
+
+</div>
+</form>
+
+
+<h3>Select <a href="/boot/setfd.htm">Set to default</a> to restore the device to factory default settings.</p></h3>
+<h3>Select <a href="/boot/firmware.htm">Update device firmware</a> to update the device firmware.</p></h3>
+
+</div>
+
+~inc:footer.inc~
+

@@ -1,0 +1,33 @@
+~inc:header.inc~
+<div id="content">
+<div class="result ok" style="display:~status_ok~">
+Settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: The Device is BUSY, please wait a minute.
+</div>
+<h2>Enable/Disable Modbus TCP</h2>
+<hr></hr>
+
+<p>The device acts as a Modbus TCP slave and supports Modbus Function 1. Change the Modbus port or disable Modbus TCP below. The default port for Modbus TCP is 502.</p>
+<ul>
+<li><b>Function 1: Read Coil</b> -  Read the input status (On or Off). Value 1 is On, value 0 is Off. The maximum length of the Modbus query is 8.<br></li>
+</ul>
+<br>
+
+<form method="post" action="/protect/mb.htm" name="config">
+<div class="examplebox">
+Enable ModBus TCP &nbsp;&nbsp;<input type="checkbox" name="enable" ~mb~/> 
+&nbsp;&nbsp;Port: &nbsp;<input type="text" name="port" style="width:35px"  maxlength="4" value="~mbport~"/>
+<br>
+
+<input type="submit" value="Save Settings" style="margin-top:5px;">
+</div>
+</form>
+
+</div>
+
+
+~inc:footer.inc~
+

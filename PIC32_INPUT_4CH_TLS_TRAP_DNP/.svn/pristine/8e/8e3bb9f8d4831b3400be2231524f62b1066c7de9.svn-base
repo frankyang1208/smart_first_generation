@@ -1,0 +1,101 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Input Configuration</h1>
+<hr></hr>
+<div class="result ok" style="display:~status_ok~">
+Your settings have been saved.
+</div>
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was unparsable or too much data was posted. Check and try again. The text length must be less than 120!
+</div>
+
+
+~inc:ch.inc~
+
+
+</div>
+
+<table cellspacing=0 Cellpadding=0 align="center">
+   <tr height="15"></tr>
+   <tr>
+      <td>
+	     <a href="/contact/con1.htm" class="blue">IN 1</a>
+	  </td >
+	  <td width="2">
+	  </td>
+	  <td>
+	     <a href="/contact/con2.htm" class="blueactive">IN 2</a>	  
+	  </td>
+	  <td width="2">
+	  </td>
+	  <td>
+	     <a href="/contact/con3.htm" class="blue">IN 3</a>	  
+	  </td>
+	  <td width="2">
+	  </td>
+	  <td>
+	     <a href="/contact/con4.htm" class="blue">IN 4</a>	  
+	  </td>
+	  <td width="2">
+	  </td>
+	</tr>
+	<tr height="25"></tr>
+</table>
+<div id="content">
+
+<form method="post" action="/contact/con2.htm" name="config">
+
+<font size="3"><strong>Input 2:</strong></font>
+<hr class="small"></hr>
+
+<div><input type="checkbox" name="Email" ~IsEmail(1)~ /> Enable Email Notifications</div>
+
+</br>
+<div><strong>Subject:</strong></div>
+&nbsp;<input type="text" name="sub" style="width:230px" onKeyDown="LimitTextArea(this,80)"
+onKeyUp="LimitTextArea(this,80)" onKeyPress="LimitTextArea(this,80)" value="~sub(1)~"/>
+<div><input type="checkbox" name="rev" ~rev(1)~ /> Reverse Subject ON/OFF</div>
+<div><font class="notes">*When Checked: Input ON/OFF = Email Alarm OFF/ON</font></div>
+</br>
+
+<div><strong>Message:</strong></div>
+
+&nbsp;<textarea name="msg" rows="4" cols ="30" style="resize:none"  onKeyDown="LimitTextArea(this)"
+onKeyUp="LimitTextArea(this)" onKeyPress="LimitTextArea(this)">~smtp_msg(1)~</textarea>
+<div><font class="notes">*Comments entered are included in the email notifications<br><B>(120 Characters maximum)</b></font></div> 
+<br>
+
+
+<div style="padding:5px 200px 0 200px"><input type="submit" class="sm" value="Save Settings" /></div>
+
+</form>
+<br>
+<hr class="small"></hr>
+<br>
+
+<div class="dottedbox">
+<table align="center">
+<tr><td colspan="4"><b>Current Input Status</b></td></tr>
+<tr><td>Input 1 </td><td>Input 2</td><td>Input 3</td><td>Input 4</td></tr>
+<tr><td><b>~Statedis(0)~ </td><td><b>~Statedis(1)~ </td><td><b>~Statedis(2)~ </td><td><b>~Statedis(3)~ </td></tr>
+</table>
+</div>
+
+<script type="text/JavaScript">
+
+  function LimitTextArea(field)
+  {
+     maxlimit = 120;
+     if (field.value.length > maxlimit)
+        field.value = field.value.substring(0,maxlimit);
+  }
+
+</script>
+
+
+
+</div>
+
+
+~inc:footer.inc~

@@ -1,0 +1,55 @@
+~inc:header.inc~
+<div id="content">
+<div class="result ok" style="display:~status_ok~">
+Settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: The Device is BUSY, please wait a minute.
+</div>
+<h2>Modbus TCP Setup</h2>
+<hr></hr>
+
+<p>This device acts as a Modbus TCP slave and supports the following Modbus Functions:</p>
+<ul>
+<li><b>Function 1, 5, 15: Read/Write Coil(s)</b> -  Read/write the relay state. Value of 1 is On, while value of 0 is Off.<br></li>
+<li><b>Function 3: Holding Register</b> -  Read relay control method.  Turn-off: 0 | Turn-on:1 | Auto:2.<br></li>
+<li><b>Function 6: Write Single Register</b> -  Configure single relay control method/state.<br></li>
+<li><b>Function 16: Write Multiple Registers</b> -  Configure multiple relay control methods/states.<br><br></li>
+</ul>
+
+<form method="post" action="/protect/mb.htm" name="config">
+<div style="padding:10px 20px 0 30px; background:#ddd; border: 1px dotted #333;">
+<input type="checkbox" name="enable" value="0" onclick="Box()" ~mb~ /> <b>Enable Modbus TCP</b>
+<br>
+<br>
+<table>
+<tr><td colspan="4">TCP Port:&nbsp;<input type="text" name="port" style="width:45px"  maxlength="5" value="~mbport~"/></td></tr>
+<tr><td>Relay State: &nbsp;</td><td>Length: <input type="text" name="len" style="width:15px"  maxlength="1" value="~len~"/></td><td>&nbsp;&nbsp;</td><td>Base: <input type="text" name="base" style="width:45px"  maxlength="5" value="~base~"/></td></tr>
+<tr><td>Relay Control Method : &nbsp;</td><td>Length: <input type="text" name="len1" style="width:15px"  maxlength="1" value="~len1~"/></td><td>&nbsp;&nbsp;</td><td>Base: <input type="text" name="base1" style="width:45px"  maxlength="5" value="~base1~"/></td></tr>	
+<tr><td colspan="4">&nbsp;</td></tr>
+<tr><td colspan="4" align="center"><input type="submit" class="sm" value="Save Settings"/></td></tr>
+</table>
+</div>
+</form>
+<script type="text/JavaScript">
+function Box() 
+{
+e = document.config;
+var v = e.enable.checked;
+e.port.disabled =1-v;
+e.len.disabled =1-v;
+e.base.disabled =1-v;
+e.len1.disabled =1-v;
+e.base1.disabled =1-v;
+} 
+Box();
+</script>
+</div>
+
+
+
+
+
+~inc:footer.inc~
+

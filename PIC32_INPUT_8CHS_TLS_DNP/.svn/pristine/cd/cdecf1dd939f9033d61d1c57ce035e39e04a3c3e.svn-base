@@ -1,0 +1,102 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Date and Time Configuration</h2>
+<hr></hr>
+<div class="result ok" style="display:~status_ok~">
+The Clock and Calendar have been saved. Wait a minute, the date and time will be updated.
+</div>
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was not right. Check and try again.
+</div>
+
+<p>Set the device date and time to synchronize using NTP. Event reporting uses the date and time method selected below. </p>  
+
+<form method="post" action="/protect/date.htm" name="config">
+
+<table>
+<tr>
+<td colspan="7"><input type="checkbox" name="set" onclick=configBoxes() ~IsSync~><b>Synchronize with Internet Time</b></td>
+
+<tr>
+<td>&nbsp;<td>&nbsp;<td colspan="6"> NTP Server:
+<input type="text" name="ntp" style="width:185px" maxlength="30" onKeyDown="Lim(this,30)"
+onKeyUp="Lim(this,30)" onKeyPress="Lim(this,30)" value="~ntpserver~"/>
+&nbsp;Port:&nbsp;
+<input type="text" name="port" style="width:35px"  maxlength="4" value="~ntpport~"/>
+
+<tr>
+<td>&nbsp;<td>&nbsp;<td colspan="6"> Change Time Zone
+
+<tr>
+<td>&nbsp;<td>&nbsp;<td colspan="6">
+<select name="timez">
+         <option value="0"   ~zone(0)~>(GMT-10:00) Hawaii                               
+         <option value="1"   ~zone(1)~>(GMT-09:00) Alaska                               
+         <option value="2"   ~zone(2)~>(GMT-08:00) Pacific Time (US & Canada)           
+         <option value="3"   ~zone(3)~>(GMT-08:00) Tijuana, Baja California             
+         <option value="4"   ~zone(4)~>(GMT-07:00) Arizona                              
+         <option value="5"   ~zone(5)~>(GMT-07:00) Mountain Time (US & Canada)          
+         <option value="6"   ~zone(6)~>(GMT-06:00) Central America                      
+         <option value="7"   ~zone(7)~>(GMT-06:00) Central Time (US & Canada)           
+         <option value="8"   ~zone(8)~>(GMT-06:00) Mexico City                         
+         <option value="9"   ~zone(9)~>(GMT-05:00) Lima, Quito, Rio Branco             
+         <option value="10"  ~zone(10)~>(GMT-05:00) Eastern Time (US & Canada)          
+         <option value="11"  ~zone(11)~>(GMT-04:00) Atlantic Time (Canada)              
+         <option value="12"  ~zone(12)~>(GMT-02:00) Mid-Atlantic                        
+         <option value="13"  ~zone(13)~>(GMT+00:00) Casablanca, Monrovia                
+         <option value="14"  ~zone(14)~>(GMT+00:00) Dublin, Lisbon, London              
+         <option value="15"  ~zone(15)~>(GMT+01:00) Amsterdam, Berlin, Rome, Vienna     
+         <option value="16"  ~zone(16)~>(GMT+01:00) Brussels, Madrid, Paris             
+         <option value="17"  ~zone(17)~>(GMT+02:00) Cairo                               
+         <option value="18"  ~zone(18)~>(GMT+02:00) Jerusalem                           
+         <option value="19"  ~zone(19)~>(GMT+03:00) Moscow, St. Petersburg              
+         <option value="20"  ~zone(20)~>(GMT+03:00) Nairobi                             
+         <option value="21"  ~zone(21)~>(GMT+07:00) Bangkok, Hanoi, Jakarta             
+         <option value="22"  ~zone(22)~>(GMT+08:00) Beijing, Hong Kong, Urumqi   
+         <option value="23"  ~zone(23)~>(GMT+08:00) Singapore                           
+         <option value="24"  ~zone(24)~>(GMT+08:00) Taipei                              
+         <option value="25"  ~zone(25)~>(GMT+09:00) Tokyo                               
+         <option value="26"  ~zone(26)~>(GMT+09:00) Seoul                               
+         <option value="27"  ~zone(27)~>(GMT+10:00) Melbourne, Sydney                   
+         <option value="28"  ~zone(28)~>(GMT+10:00) Guam, Port Moresby                  
+         <option value="29"  ~zone(29)~>(GMT+12:00) Auckland, Wellington                
+</select>                                                                                                              
+
+<tr>
+<td>&nbsp;<td>&nbsp;<td><input type="checkbox" name="dst"  ~daylight~ /> Automaticlly adjust clock for Daylight Saving Time in USA.
+
+<tr>
+<td>&nbsp;<td>&nbsp;<td>Date and Time:~calendar~
+</table>								
+				
+<br>
+<table>
+<tr align="center"><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<td><input type="submit" class="sm" value="Save Settings"/>
+
+</table>
+
+</form>
+
+<script type="text/JavaScript">
+  function configBoxes() 
+  {
+	e = document.config;
+	var v = e.set.checked;
+	e.ntp.disabled = 1-v;
+	e.port.disabled = 1-v;
+	e.timez.disabled = 1-v;
+	e.dst.disabled = 1-v;
+  } 
+  configBoxes();
+
+function Lim(f,m)
+{
+     if (f.value.length > m)
+        f.value = f.value.substring(0,m);
+}
+</script>
+</div>
+
+~inc:footer.inc~

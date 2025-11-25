@@ -1,0 +1,90 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Input Configuration</h1>
+<hr></hr>
+<div class="result ok" style="display:~status_ok~">
+Your settings have been saved.
+</div>
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was unparsable or too much data was posted. Check and try again. The text length must be less than 90!
+</div>
+
+<p> 
+Disable or enable email notifications for each input. Set up customized alert messages for each input in the provided text boxes.
+
+</div>
+
+<table cellspacing=0 Cellpadding=0 align=center>
+   <tr height=15>
+   <tr>
+      <td>
+	     <a href=/input/con1.htm class=blueactive>INPUT 1</a>
+	  <td width=16>
+	  <td>
+	     <a href=/input/con2.htm class=blue>INPUT 2</a>	  
+	  <td width=16>
+	  <td>
+	     <a href=/input/con3.htm class=blue>INPUT 3</a>	  
+	  <td width=16>
+	  <td>
+	     <a href=/input/con4.htm class=blue>INPUT 4</a>	  
+	  <td width=16>
+	<tr height=25>
+</table>
+<div id="content">
+
+<form method="post" action="/input/con1.htm" name="config">
+
+<font size="3"><strong>Input 1:</strong></font>
+<hr class="small"></hr>
+
+<div><input type="checkbox" name="Email" ~IsEmail(0)~ /> Enable Email Notifications</div>
+</br>
+<div><strong>Name:</strong></div>
+&nbsp;<input type="text" name="sub" style="width:230px" onKeyDown="Lim(this,30)"
+onKeyUp="Lim(this,30)" onKeyPress="Lim(this,30)" value="~sub(0)~"/>
+<div><input type="checkbox" name="rev" ~rev(0)~ /> Reverse Subject ON/OFF</div>
+<div><font class="notes">*When Checked: Input ON/OFF = Email Alarm OFF/ON</font></div>
+</br>
+
+<div><strong>Description:</strong></div>
+&nbsp;<textarea name="msg" rows="4" cols ="30" style="resize:none"  onKeyDown="Lim(this,90)"
+onKeyUp="Lim(this,90)" onKeyPress="Lim(this,90)">~smtp_msg(0)~</textarea>
+<div><font class="notes">*Comments entered are included in the email notifications<br><B>(90 Characters maximum)</b></font></div> 
+<br>
+
+<div style="padding:5px 200px 0 200px"><input type="submit" class="sm" value="Save Settings" /></div>
+
+</form>
+
+<h6></h6>
+
+
+<h2>Input State</h2>
+<p>Below is each Inputs current state, you can refresh the page to get the most up to date state.</p>
+
+<div class=examplebox>
+
+Input 1: <b>~disi(0)~</b> &nbsp;&nbsp; 
+Input 2: <b>~disi(1)~</b> &nbsp;&nbsp; 
+Input 3: <b>~disi(2)~</b> &nbsp;&nbsp; 
+Input 4: <b>~disi(3)~</b> &nbsp;&nbsp; 
+
+</div>
+
+<script type="text/JavaScript">
+
+function Lim(f,m)
+{
+     if (f.value.length > m)
+        f.value = f.value.substring(0,m);
+}
+
+</script>
+
+
+</div>
+
+
+~inc:footer.inc~

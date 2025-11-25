@@ -1,0 +1,176 @@
+~inc:header.inc~
+<div id="content">
+<h2>Monitor & Control</h2>
+<hr>
+<br>
+<b>Device Name:</b> ~config_hostname~
+<br>
+
+<form method="get" action="control.htm">
+<div class="examplebox1">
+	<table border=0>
+		<tr>
+			<td>Relay 1:</td>
+			<td><input style="width: 180px;" value="~name(0)~" disable/></td>
+			<td>State:</td> 
+			<td class="tdtitle"><b>~Statedis(0)~</b></td> 
+			<td rowspan="2" Style="border-left: solid #000000;" Style="border-r: solid #000000;" style="Border-width: 2px;">
+					<table border=0>
+						<tr>
+							<td>
+									<input type="submit" value="   Set   ">
+							</td>
+						</tr>
+						<tr>
+							<td>
+									<select name="ly1"><option value="2" ~conctl(1,2)~>ON</option>    
+									<option value="1" ~conctl(1,1)~>OFF</option>   
+									<option value="0" ~conctl(1,0)~>AUTO</option>       
+									</select>
+							</td>
+						</tr>
+					</table>
+			</td>
+		</tr>
+		<tr>
+			<td>Description:</td>
+			<td colspan="4"> <input style="width: 335px;"value="~des(0)~" disable/></td>
+
+		</tr>
+	</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox1">
+	<table border=0>
+		<tr>
+			<td>Relay 2:</td>
+			<td><input style="width: 180px;" value="~name(1)~" disable/></td>
+			<td>State:</td> 
+			<td class="tdtitle"><b>~Statedis(1)~</b></td> 
+			<td rowspan="2" Style="border-left: solid #000000;" style="Border-width: 2px;">
+					<table border=0>
+						<tr>
+							<td>
+									<input type="submit" value="   Set   ">
+							</td>
+						</tr>
+						<tr>
+							<td>
+									<select name="ly2"><option value="2" ~conctl(2,2)~>ON</option>    
+									<option value="1" ~conctl(2,1)~>OFF</option>   
+									<option value="0" ~conctl(2,0)~>AUTO</option>       
+									</select>
+							</td>
+						</tr>
+					</table>
+			</td>
+		</tr>
+		<tr>
+			<td>Description:</td>
+			<td colspan="4"> <input style="width: 335px;"value="~des(1)~" disable/></td>
+
+		</tr>
+	</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox1">
+	<table border=0>
+		<tr>
+			<td>Relay 3:</td>
+			<td><input style="width: 180px;" value="~name(2)~" disable/></td>
+			<td>State:</td> 
+			<td class="tdtitle"><b>~Statedis(2)~</b></td> 
+			<td rowspan="2" Style="border-left: solid #000000;" style="Border-width: 2px;">
+					<table border=0>
+						<tr>
+							<td>
+									<input type="submit" value="   Set   ">
+							</td>
+						</tr>
+						<tr>
+							<td>
+									<select name="ly3"><option value="2" ~conctl(3,2)~>ON</option>    
+									<option value="1" ~conctl(3,1)~>OFF</option>   
+									<option value="0" ~conctl(3,0)~>AUTO</option>       
+									</select>
+							</td>
+						</tr>
+					</table>
+			</td>
+		</tr>
+		<tr>
+			<td>Description:</td>
+			<td colspan="4"> <input style="width: 335px;"value="~des(2)~" disable/></td>
+
+		</tr>
+	</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox1">
+	<table border=0>
+		<tr>
+			<td>Relay 4:</td>
+			<td><input style="width: 180px;" value="~name(3)~" disable/></td>
+			<td>State:</td> 
+			<td class="tdtitle"><b>~Statedis(3)~</b></td> 
+			<td rowspan="2" Style="border-left: solid #000000;" style="Border-width: 2px;">
+					<table border=0>
+						<tr>
+							<td>
+									<input type="submit" value="   Set   ">
+							</td>
+						</tr>
+						<tr>
+							<td>
+									<select name="ly4"><option value="2" ~conctl(4,2)~>ON</option>    
+									<option value="1" ~conctl(4,1)~>OFF</option>   
+									<option value="0" ~conctl(4,0)~>AUTO</option>       
+									</select>
+							</td>
+						</tr>
+					</table>
+			</td>
+		</tr>
+		<tr>
+			<td>Description:</td>
+			<td colspan="4"> <input style="width: 335px;"value="~des(3)~" disable/></td>
+
+		</tr>
+	</table>
+</div>
+</form>
+
+<script type="text/JavaScript">
+window.onbeforeunload = function(){
+    var scrollPos;    
+    if (typeof window.pageYOffset != 'undefined') {
+        scrollPos = window.pageYOffset;
+    }
+    else if (typeof document.compatMode != 'undefined' &&
+        document.compatMode != 'BackCompat') {
+        scrollPos = document.documentElement.scrollTop;
+    }
+    else if (typeof document.body != 'undefined') {
+        scrollPos = document.body.scrollTop;
+    }
+    document.cookie="scrollTop="+scrollPos; //存储滚动条位置到cookies中
+}
+
+window.onload = function()
+{ 
+    if(document.cookie.match(/scrollTop=([^;]+)(;|$)/)!=null){
+        var arr=document.cookie.match(/scrollTop=([^;]+)(;|$)/); //cookies中不为空，则读取滚动条位置
+        document.documentElement.scrollTop=parseInt(arr[1]);
+        document.body.scrollTop=parseInt(arr[1]);
+    }
+}
+</script>
+</div>
+
+~inc:footer.inc~

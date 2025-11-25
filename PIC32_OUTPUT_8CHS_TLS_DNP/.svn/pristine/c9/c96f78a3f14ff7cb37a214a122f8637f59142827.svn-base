@@ -1,0 +1,3 @@
+Obj-XC32-EX16_ENC624\CustomSSLCert.o: CustomSSLCert.c TCPIPConfig.h \
+ Configs/TCPIP\ ENC624.h ..\microchip\include/GenericTypeDefs.h \
+ ..\microchip\include/Compiler.h

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://www.netbeans.org/ns/project/1">
+    <type>com.microchip.mplab.nbide.embedded.makeproject</type>
+    <configuration>
+        <data xmlns="http://www.netbeans.org/ns/make-project/1">
+            <name>PIC32_SMART_IO_TLS_DNP</name>
+            <creation-uuid>822e5057-8d40-4cc5-a095-7f6d59484561</creation-uuid>
+            <make-project-type>0</make-project-type>
+            <c-extensions>c</c-extensions>
+            <cpp-extensions/>
+            <header-extensions>h</header-extensions>
+            <asminc-extensions/>
+            <sourceEncoding>ISO-8859-1</sourceEncoding>
+            <make-dep-projects/>
+            <sourceRootList>
+                <sourceRootElem>..\..\..\PIC32_SMART_IO\Microchip\TCPIP_Stack</sourceRootElem>
+                <sourceRootElem>..\..\..\PIC32_SMART_IO\Microchip\Include</sourceRootElem>
+                <sourceRootElem>..\..\..\PIC32_SMART_IO\linker_scripts</sourceRootElem>
+                <sourceRootElem>..\..\..\PIC32_SMART_IO\Microchip\Include\TCPIP_Stack</sourceRootElem>
+                <sourceRootElem>E:/Smart_product/PIC32_SMART_IO_TLS</sourceRootElem>
+                <sourceRootElem>E:/Smart_product/PIC32_OUTPUT_4CH_LATCH_TLS/linker_scripts</sourceRootElem>
+                <sourceRootElem>E:/Smart_product/PIC32_SMART_IO_TLS_DNP/Microchip/TCPIP_Stack</sourceRootElem>
+                <sourceRootElem>E:/Smart_product/PIC32_SMART_IO_TLS_DNP/Microchip/Include/TCPIP_Stack</sourceRootElem>
+                <sourceRootElem>E:/Smart_product/PIC32_SMART_IO_TLS_DNP/linker_scripts</sourceRootElem>
+                <sourceRootElem>../../Microchip/Include</sourceRootElem>
+                <sourceRootElem>../../Microchip/TCPIP_Stack</sourceRootElem>
+                <sourceRootElem>../../wolfssl-3.7.0/wolfcrypt/src</sourceRootElem>
+                <sourceRootElem>../../wolfssl-3.7.0/src</sourceRootElem>
+                <sourceRootElem>../../wolfssl-3.7.0/wolfssl</sourceRootElem>
+                <sourceRootElem>../../linker_scripts</sourceRootElem>
+            </sourceRootList>
+            <confList>
+                <confElem>
+                    <name>default</name>
+                    <type>2</type>
+                </confElem>
+            </confList>
+            <formatting>
+                <project-formatting-style>false</project-formatting-style>
+            </formatting>
+        </data>
+    </configuration>
+</project>

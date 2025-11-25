@@ -1,0 +1,9 @@
+#
+#Thu Jan 12 12:38:37 PST 2017
+default.languagetoolchain.dir=C\:\\Program Files (x86)\\Microchip\\mplabc32\\v2.00\\bin
+default.com-microchip-mplab-nbide-toolchainC32-C32LanguageToolchain.md5=08eed08e8ffe068e69fc1fb8bfb0e9a0
+configurations-xml=715a040f09c252dba5245a2930928786
+com-microchip-mplab-nbide-embedded-makeproject-MakeProject.md5=f034478aa60d3a123c4e097fb2922dfc
+default.languagetoolchain.version=2.00
+host.platform=windows
+conf.ids=default

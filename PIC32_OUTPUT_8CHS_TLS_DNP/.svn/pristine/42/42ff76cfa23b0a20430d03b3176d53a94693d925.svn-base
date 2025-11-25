@@ -1,0 +1,5 @@
+Obj-XC32-EX16_ENC624\RSA.o: \
+ E:\Smart_product\PIC32_OUTPUT_8CHS\Microchip\TCPIP_Stack\RSA.c \
+ TCPIPConfig.h Configs/TCPIP\ ENC624.h \
+ ..\microchip\include/GenericTypeDefs.h ..\microchip\include/Compiler.h \
+ HardwareProfile.h Configs/HWP\ EX16_ENC624\ XC32.h

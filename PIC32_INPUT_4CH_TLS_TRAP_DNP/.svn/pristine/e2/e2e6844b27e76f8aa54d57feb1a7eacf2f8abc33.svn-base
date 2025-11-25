@@ -1,0 +1,27 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Restart In Progress...</h2>
+
+<p>The device is now restarting, please wait a minute ...  </p>
+
+
+<h6></h6>
+
+<h3>Recommendations:</h3>
+
+<p>
+  If the hostname and/or IP address of the device have been changed, it is recommended that the management device's memory caches are cleared
+  prior to reconnection with the device.
+</p>
+
+
+</div>
+<script language="javascript">
+<!--
+function rebootDummy(x){}
+setTimeout("newAJAXCommand('/boot/reboot.cgi',rebootDummy,false);",500);
+//-->
+</script>
+
+~inc:footer.inc~

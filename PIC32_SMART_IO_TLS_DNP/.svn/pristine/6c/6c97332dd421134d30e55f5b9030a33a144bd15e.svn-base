@@ -1,0 +1,60 @@
+~inc:header.inc~
+<div id="content">
+<h2>Relay Setup</h2>
+<hr>
+<div class="result ok" style="display:~status_ok~">Your settings have been saved.</div>
+<div class="result fail" style="display:~status_fail~">ERROR: A field was unparsable or too much data was posted. Check and try again!</div>
+
+<p>Asign a relay name and description for display on the <b>Relay Control</b> page. When configured mail notifications will be sent when the relay changes state.</p>
+</div>
+
+<div id="content">
+
+<form method="post" action="/protect/relay.htm" name="config">
+
+<font size="3"><strong>Relay 1:</strong></font>
+<div  class="examplebox">
+	<table>
+   <tr><td>Name:</td><td><input type="text" name="name0" style="width:130px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(0)~"/></td><td><input type="checkbox" name="email0" ~ise(0)~ /> Enable Email Notifications</div></td></tr>
+   <tr><td>Description:</td><td colspan="2"> <input type="text" name="des0" style="width:350px" onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)"value="~des(0)~"/></td></tr>
+  </table> 
+</div>
+
+<font size="3"><strong>Relay 2:</strong></font>
+<div  class="examplebox">
+	<table>
+   <tr><td>Name:</td><td><input type="text" name="name1" style="width:130px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(1)~"/></td><td><input type="checkbox" name="email1" ~ise(1)~ /> Enable Email Notifications</div></td></tr>
+   <tr><td>Description:</td><td colspan="2"> <input type="text" name="des1" style="width:350px" onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)"value="~des(1)~"/></td></tr>
+  </table> 
+</div>
+
+<font size="3"><strong>Relay 3:</strong></font>
+<div  class="examplebox">
+	<table>
+   <tr><td>Name:</td><td><input type="text" name="name2" style="width:130px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(2)~"/></td><td><input type="checkbox" name="email2" ~ise(2)~ /> Enable Email Notifications</div></td></tr>
+   <tr><td>Description:</td><td colspan="2"> <input type="text" name="des2" style="width:350px" onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)"value="~des(2)~"/></td></tr>
+  </table> 
+</div>
+
+<font size="3"><strong>Relay 4:</strong></font>
+<div  class="examplebox">
+	<table>
+   <tr><td>Name:</td><td><input type="text" name="name3" style="width:130px" onKeyDown="Lim(this,25)"onKeyUp="Lim(this,25)" onKeyPress="Lim(this,25)" value="~name(3)~"/></td><td><input type="checkbox" name="email3" ~ise(3)~ /> Enable Email Notifications</div></td></tr>
+   <tr><td>Description:</td><td colspan="2"> <input type="text" name="des3" style="width:350px" onKeyDown="Lim(this,50)" onKeyUp="Lim(this,50)" onKeyPress="Lim(this,50)"value="~des(3)~"/></td></tr>
+  </table> 
+</div>
+<div style="padding:5px 200px 0 200px"><input type="submit" class="sm" value="Save Settings" /></div>
+
+</form>
+
+<script type="text/JavaScript">
+function Lim(f,m)
+{
+     if (f.value.length > m)
+        f.value = f.value.substring(0,m);
+}
+</script>
+</div>
+
+
+~inc:footer.inc~

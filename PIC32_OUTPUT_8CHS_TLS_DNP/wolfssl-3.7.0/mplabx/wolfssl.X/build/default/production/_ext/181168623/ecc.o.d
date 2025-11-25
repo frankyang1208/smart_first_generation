@@ -1,0 +1,27 @@
+build/default/production/_ext/181168623/ecc.o:  \
+../../wolfcrypt/src/ecc.c  \
+ ../../wolfssl/wolfcrypt/settings.h  \
+../../wolfssl/wolfcrypt/visibility.h  \
+ ../../wolfssl/wolfcrypt/ecc.h  \
+../../wolfssl/wolfcrypt/types.h  \
+ ../../wolfssl/wolfcrypt/wc_port.h  \
+../../wolfssl/wolfcrypt/memory.h  \
+ ../../wolfssl/wolfcrypt/integer.h  \
+../../wolfssl/wolfcrypt/tfm.h  \
+ ../../wolfssl/wolfcrypt/random.h  \
+../../wolfssl/wolfcrypt/sha256.h  \
+ ../../wolfssl/openssl/ec.h  \
+../../wolfssl/openssl/ssl.h  \
+ ../../wolfssl/ssl.h  \
+../../wolfssl/version.h  \
+../../wolfssl/openssl/bn.h  \
+ ../../wolfssl/wolfcrypt/asn.h  \
+../../wolfssl/wolfcrypt/rsa.h  \
+ ../../wolfssl/wolfcrypt/dh.h  \
+../../wolfssl/wolfcrypt/dsa.h  \
+ ../../wolfssl/wolfcrypt/sha.h  \
+../../wolfssl/wolfcrypt/md5.h  \
+ ../../wolfssl/wolfcrypt/asn_public.h  \
+ ../../wolfssl/wolfcrypt/error-crypt.h  \
+../../wolfcrypt/src/misc.c  \
+ ../../wolfssl/wolfcrypt/misc.h 

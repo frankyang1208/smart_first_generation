@@ -1,0 +1,33 @@
+~inc:header.inc~
+<div id=content>
+
+
+<h2>Overview</h2>
+<hr>
+
+<p>The below list provides a brief description of the options available in each section:
+
+<ul>
+<li><b>Network</b> - Configure DHCP, static IP, and device hostname settings.
+<li><b>Email</b> - Configure the SMTP server settings to be used for email notifications.
+<li><b>Inputs</b> - Configure input notifications and view current input status.
+<li><b>Relay Setup</b> - Congigure relay names and notifications.</li>
+<li><b>Relay Control</b> - Control relays and view current status.</li>
+<li><b>System Link</b> - Configure link to enable bi-directional contact closure over Ethernet.
+<li><b>Date/Time</b> - Configure date and time settings.
+<li><b>SNMP</b> - Configure SNMPv1/v2, SNMPv3 and SNMP traps.
+<li><b>Modbus TCP</b> - Modbus configuration.
+<li><b>DNPv3  TCP</b> - DNPv3 configuration.
+<li><b>Event Log</b> - View system link status, view input/output event history.
+<li><b>Passwords</b> - Change the administrator password.
+<li><b>Reset</b> - Reboot or restore the device to factory default settings.
+</ul>
+
+<p>For more in-depth information, please refer to the user manual.
+<h3>
+<p>Built Date: ~builddate~. 
+</h3>
+</div>
+
+
+~inc:footer.inc~

@@ -1,0 +1,26 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Configuring to Factory Defaults and Rebooting</h2>
+<hr></hr>
+<p>Please wait a minute ...  </p>
+
+
+<h6></h6>
+
+<h3>Reconnection Instructions</h3>
+
+<p>
+The device has been  reset to its factory default settings, to reconnect to this device use the default IP address. It may be necessary to clear your browser and DNS caches prior to successfully reconnecting.
+</p>
+
+</div>
+
+<script language="javascript">
+<!--
+function rebootDummy(x){}
+setTimeout("newAJAXCommand('/boot/donefd.cgi',rebootDummy,false);",500);
+//-->
+</script>
+
+~inc:footer.inc~

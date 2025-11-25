@@ -1,0 +1,205 @@
+~inc:header.inc~
+<div id="content">
+
+<div class="result ok" style="display:~status_ok~">
+Settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: The Device is BUSY, please wait a minute.
+</div>
+
+<h2>Monitor & Control</h2>
+<hr>
+<br>
+<b>Device:</b> ~config_hostname~
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 1:</td>
+	 <td style="width:100px;">~name(0)~</td>
+	 <td>
+	 	      <select name="ly1"><option value="2" ~conctl(1,2)~>Turn On</option>    
+                             <option value="1" ~conctl(1,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(1,0)~>Auto</option>       
+          </select>
+	 </td>
+	 <td><input type="submit" value="Change"></td>
+	 <td>Status:~Statedis(0)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(0)~</td></tr>
+</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 2:</td>
+	 <td style="width:100px;">~name(1)~</td>
+	 <td>
+	 	      <select name="ly2"><option value="2" ~conctl(2,2)~>Turn On</option>    
+                             <option value="1" ~conctl(2,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(2,0)~>Auto</option>       
+          </select>
+	 </td>
+	 <td><input type="submit" value="Change"></td>
+	 <td>Status:~Statedis(1)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(1)~</td></tr> 
+</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 3:</td>
+	 <td style="width:100px;">~name(2)~</td>
+	 <td>
+	 	      <select name="ly3"><option value="2" ~conctl(3,2)~>Turn On</option>    
+                             <option value="1" ~conctl(3,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(3,0)~>Auto</option>       
+          </select>
+	 </td>
+	 <td><input type="submit" value="Change"></td>
+	 <td>Status:~Statedis(2)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(2)~</td></tr> 
+</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 4:</td>
+	 <td style="width:100px;">~name(3)~</td>
+	 <td>
+	 	      <select name="ly4"><option value="2" ~conctl(4,2)~>Turn On</option>    
+                             <option value="1" ~conctl(4,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(4,0)~>Auto</option>       
+          </select>
+	 </td>
+	 <td><input type="submit" value="Change"></td>
+	 <td>Status:~Statedis(3)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(3)~</td></tr> 
+</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 5:</td>
+	 <td style="width:100px;">~name(4)~</td>
+	 <td>
+	 	      <select name="ly5"><option value="2" ~conctl(5,2)~>Turn On</option>    
+                             <option value="1" ~conctl(5,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(5,0)~>Auto</option>       
+          </select>
+	 </td>
+	 <td><input type="submit" value="Change"></td>
+	 <td>Status:~Statedis(4)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(4)~</td></tr> 
+</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 6:</td>
+	 <td style="width:100px;">~name(5)~</td>
+	 <td>
+	 	      <select name="ly6"><option value="2" ~conctl(6,2)~>Turn On</option>    
+                             <option value="1" ~conctl(6,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(6,0)~>Auto</option>       
+          </select>
+	 </td>
+	 <td><input type="submit" value="Change"></td>
+	 <td>Status:~Statedis(5)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(5)~</td></tr> 
+</table>
+</div>
+</form>
+
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 7:</td>
+	 <td style="width:100px;">~name(6)~</td>
+	 <td>
+	 	      <select name="ly7"><option value="2" ~conctl(7,2)~>Turn On</option>    
+                             <option value="1" ~conctl(7,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(7,0)~>Auto</option>       
+          </select>
+	 </td>
+	 <td><input type="submit" value="Change"></td>
+	 <td>Status:~Statedis(6)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(6)~</td></tr> 
+</table>
+</div>
+</form>
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+<table>
+<tr>
+	 <td>Relay 8:</td>
+	 <td style="width:100px;">~name(7)~</td>
+	 <td>
+	 	      <select name="ly8"><option value="2" ~conctl(8,2)~>Turn On</option>    
+                             <option value="1" ~conctl(8,1)~>Turn Off</option>   
+                             <option value="0" ~conctl(8,0)~>Auto</option>       
+          </select>
+	 </td>
+	<td><input type="submit" value="Change"></td>
+	<td>Status:~Statedis(7)~ </td>
+</tr>
+<tr><td>Description: </td><td colspan="4">~des(7)~</td></tr> 
+</table>
+</div>
+</form>
+
+<script type="text/JavaScript">
+window.onbeforeunload = function(){
+    var scrollPos;    
+    if (typeof window.pageYOffset != 'undefined') {
+        scrollPos = window.pageYOffset;
+    }
+    else if (typeof document.compatMode != 'undefined' &&
+        document.compatMode != 'BackCompat') {
+        scrollPos = document.documentElement.scrollTop;
+    }
+    else if (typeof document.body != 'undefined') {
+        scrollPos = document.body.scrollTop;
+    }
+    document.cookie="scrollTop="+scrollPos; //存储滚动条位置到cookies中
+}
+
+window.onload = function()
+{ 
+    if(document.cookie.match(/scrollTop=([^;]+)(;|$)/)!=null){
+        var arr=document.cookie.match(/scrollTop=([^;]+)(;|$)/); //cookies中不为空，则读取滚动条位置
+        document.documentElement.scrollTop=parseInt(arr[1]);
+        document.body.scrollTop=parseInt(arr[1]);
+    }
+}
+</script>
+</div>
+
+~inc:footer.inc~

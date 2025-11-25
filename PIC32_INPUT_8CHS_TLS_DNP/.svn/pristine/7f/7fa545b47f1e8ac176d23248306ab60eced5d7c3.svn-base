@@ -1,0 +1,266 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>System Link Configuration</h2>
+<hr></hr>
+<div class="result ok" style="display:~status_ok~">
+The settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was incorrect, Check and try again.
+</div>
+
+<div class="result fail" style="display:~status_incorrect~">
+ERROR: The Multicast IP address is reserved, Check and update multicast addressing.
+</div>
+
+
+<p>System link settings allow this input sensor to be linked up with output units to relay input status over Ethernet. One-to-One, Many-to-One, or One-to-Many configurations are supported depending on the selections below.
+
+</p>
+
+<form method="post" action="/protect/link.htm" name="config">
+<div style="padding:10px 20px 0 30px; background:#ddd; border: 1px dotted #333;">
+<table>
+<tr>
+<td colspan="4"><input type="checkbox" name="link" value="1" onclick="configBoxes()" class="sm" ~link~ /> <b>Enable System Link.</b></td>
+</tr>
+</table>
+
+<br>
+
+<table style="margin-left:20px;">
+<tr>
+<td colspan="4"><input type="radio" name="set" value="0" onclick="configBoxes()" ~ucast~><b>Many to One (TCP) - Status: </b><font color="#034aa0">~IsConnectRecv~</font></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><b> Output Unit IP:</b>
+<input type="text" name="ip1" style="width:130px" maxlength="15" onKeyDown="LimitTextArea(this,15)"
+onKeyUp="LimitTextArea(this,15)" onKeyPress="LimitTextArea(this,15)" value="~lip~"/>
+&nbsp;Port:&nbsp;
+<input type="text" name="port1" style="width:45px"  maxlength="5" value="~uport~"/>
+</td>
+</tr>
+
+<tr>
+<table style="margin-left:48px;">
+<tr>
+  <td><b>Sync Inputs:</b></td>
+  <td><input type="checkbox" name="all"  onclick="check()" class="sm" ~allcheck~/></td>
+  <td>&nbsp;</td>
+  <td>&nbsp;</td>
+  <td><input type="checkbox" name="in1"  onclick="check1()" class="sm" ~input(0)~/></td>
+  <td><input type="checkbox" name="in2"  onclick="check1()" class="sm" ~input(1)~/></td>
+  <td><input type="checkbox" name="in3"  onclick="check1()" class="sm" ~input(2)~/></td>
+  <td><input type="checkbox" name="in4"  onclick="check1()" class="sm" ~input(3)~/></td>
+  <td><input type="checkbox" name="in5"  onclick="check1()" class="sm" ~input(4)~/></td>
+  <td><input type="checkbox" name="in6"  onclick="check1()" class="sm" ~input(5)~/></td>
+  <td><input type="checkbox" name="in7"  onclick="check1()" class="sm" ~input(6)~/></td>
+  <td><input type="checkbox" name="in8"  onclick="check1()" class="sm" ~input(7)~/></td>
+</tr>
+<tr align="center">
+  <td>&nbsp;</td>
+  <td>All</td>
+  <td>&nbsp;</td>
+  <td>&nbsp;</td>
+  <td>1</td>
+  <td>2</td>
+  <td>3</td>
+  <td>4</td>
+  <td>5</td>
+  <td>6</td>
+  <td>7</td>
+  <td>8</td>  
+</tr>
+</table>
+</tr>
+
+</table>
+
+<br>
+
+<table style="margin-left:20px;">
+<tr><td colspan="4">
+<input type="radio" name="set" value="1" onclick="configBoxes()" ~mcast~><b>One to Many (UDP)</b>
+</td>
+</tr>
+
+<tr>
+<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td><b>Multicast Group IP:</b>
+<input type="text" name="ip2" style="width:130px" maxlength="15" onKeyDown="Lim(this,15)"
+onKeyUp="Lim(this,15)" onKeyPress="Lim(this,15)" value="~mip~"/>
+&nbsp;Port:&nbsp;
+<input type="text" name="mport" style="width:45px"  maxlength="5" value="~mport~"/>
+</td>
+</tr>
+
+<tr><td colspan="4">&nbsp;</td><tr>
+
+<table style="margin-left:20px;">
+<tr><td colspan="4">Additional System Link Settings.</td><tr>
+<tr>
+<td colspan="4"><input type="checkbox" name="alarm" value="0"  class="sm" ~linkalm~ />Enable System Alarm and Email When Link is Down.</td>
+</tr>
+</table>
+
+<tr><td colspan="4">&nbsp;</td><tr>
+
+<tr>
+<table align="center">
+<tr>
+<td align="center"><input type="submit" class="sm" value="Save Settings"/></td>
+</tr>
+<table>
+</tr>
+</table>
+</div>
+</form>
+
+<h6></h6>
+<h3>
+<p>
+ *Many-to-One: Up to 8 input devices can connect to one output device over TCP. <br><br>*One-to-Many: One input device connects to many outputs devices using Multicast UDP.
+</p>
+<p> 
+ *The IP Multicast Group address should be in the range:  224.0.0.0 to 239.255.255.255. Address assignments from within this range are specified in RFC 5771, 
+ and there is a list of notable well-known IPv4 addresses that are reserved for IP Multicasting and are registered with the <a href="http://www.iana.org">IANA</a>.
+Additional references are available from <a href="http://en.wikipedia.org/wiki/Multicast_address">IPv4 multicast address reserved</a>.
+ </p>
+</h3>
+
+
+
+<script type="text/JavaScript">
+	
+	function Lim(f,m)
+ {
+     if (f.value.length > m)
+        f.value = f.value.substring(0,m);
+ }
+  function configBoxes() 
+  {
+	e = document.config;
+
+        if (e.link.checked)
+        {
+	   if (e.set[0].checked)
+	   {
+	      e.mport.disabled = 1;
+	      e.ip2.disabled = 1;
+        e.all.disabled = 0;
+        e.in1.disabled = 0;
+        e.in2.disabled = 0;
+        e.in3.disabled = 0;
+        e.in4.disabled = 0;
+        e.in5.disabled = 0;
+        e.in6.disabled = 0;
+        e.in7.disabled = 0;
+        e.in8.disabled = 0;             
+        e.port1.disabled = 0;
+        e.ip1.disabled = 0;
+             
+	   }
+	   else if (e.set[1].checked)
+	   {
+   	    e.port1.disabled = 1;
+	      e.ip1.disabled = 1;
+	     
+        e.in1.disabled = 1;
+        e.in2.disabled = 1;
+        e.in3.disabled = 1;
+        e.in4.disabled = 1;
+        e.in5.disabled = 1;
+        e.in6.disabled = 1;
+        e.in7.disabled = 1;
+        e.in8.disabled = 1;             
+        e.all.disabled = 1;
+
+        e.mport.disabled = 0;
+	      e.ip2.disabled = 0;
+             
+	   }
+	   e.alarm.disabled = 0;
+        }
+        else 
+        {
+             e.set[1].checked = 0;
+             e.set[0].checked = 0;
+             e.port1.disabled = 1;
+	           e.ip1.disabled = 1;
+	           e.mport.disabled = 1;
+	           e.all.disabled = 1;
+	           e.ip2.disabled = 1;
+             e.in1.disabled = 1;
+             e.in2.disabled = 1;
+             e.in3.disabled = 1;
+             e.in4.disabled = 1;
+             e.in5.disabled = 1;
+             e.in6.disabled = 1;
+             e.in7.disabled = 1;
+             e.in8.disabled = 1;             
+             e.alarm.disabled = 1;
+        }
+  } 
+
+  function check() 
+  {
+      e = document.config;
+      if(e.all.checked)
+      {
+	      e.in1.checked = true;
+	      e.in2.checked = true;
+	      e.in3.checked = true;
+	      e.in4.checked = true;
+	      e.in5.checked = true;
+	      e.in6.checked = true;
+	      e.in7.checked = true;
+	      e.in8.checked = true;	  
+      }
+      else if (!e.all.checked)
+      {
+	      e.in1.checked = false;
+	      e.in2.checked = false;
+	      e.in3.checked = false;
+	      e.in4.checked = false;
+	      e.in5.checked = false;
+	      e.in6.checked = false;
+	      e.in7.checked = false;
+	      e.in8.checked = false;	  
+      }
+
+  } 
+
+  function check1() 
+  {
+      e = document.config;
+      if(e.in1.checked ||
+         e.in2.checked ||
+         e.in3.checked ||
+         e.in4.checked ||
+         e.in5.checked ||
+         e.in6.checked ||
+         e.in7.checked ||
+         e.in8.checked         
+         )
+
+      {
+	  e.all.checked = false;
+      }
+  }
+
+  configBoxes();
+ 
+
+</script>
+
+
+
+</div>
+
+
+
+
+
+~inc:footer.inc~

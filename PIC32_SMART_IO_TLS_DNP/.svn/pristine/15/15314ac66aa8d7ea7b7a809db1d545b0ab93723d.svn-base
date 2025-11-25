@@ -1,0 +1,511 @@
+* This is a MIB description for Microchip TCP/IP Stack.
+* Anyline starting without '$' is a comment.
+* Line starting with $ is a command and first word after $ must be
+* a valid command string.
+*
+* Use mib2bib to compile this file and generate binary BIB file.
+*
+* v1.0 supports following commands
+*       $DeclareVar(<oidName>, <dataType>, <oidType>, <access>,  <oidString>)
+*
+* Author                      Date                Comment
+* ==========================================================================
+* Frank K. Yang               1/7/13              
+*                             11.22.2016          updated, added DNPv3 part 
+*                             5.6.2017            updated, added Relay part 
+
+DeclareVar(<NodeName>, <NodeDataType>, <NodeType>, <NodeAccess>, <NodeOID>)
+
+
+****************************************************************************
+*    MIB-2 SYSTEM MIB
+****************************************************************************
+$DeclareVar(SYS_DESCR, ASCII_STRING, SINGLE, READONLY, 43.6.1.2.1.1.1)
+$DynamicVar(SYS_DESCR, 200)
+
+$DeclareVar(RLH, OID, SINGLE, READONLY,   43.6.1.2.1.1.2)
+$StaticVar(RLH, 43.6.1.4.1.38714.1)
+
+$DeclareVar(SYS_UP_TIME, TIME_TICKS, SINGLE, READONLY, 43.6.1.2.1.1.3)
+$DynamicVar(SYS_UP_TIME, 201)
+
+$DeclareVar(SYS_CONTACT, ASCII_STRING, SINGLE, READONLY, 43.6.1.2.1.1.4)
+$DynamicVar(SYS_CONTACT, 202)
+
+$DeclareVar(SYS_NAME, ASCII_STRING, SINGLE, READONLY, 43.6.1.2.1.1.5)
+$DynamicVar(SYS_NAME, 203)
+
+$DeclareVar(SYS_LOCATION, ASCII_STRING, SINGLE, READONLY, 43.6.1.2.1.1.6)
+$DynamicVar(SYS_LOCATION, 204)
+
+$DeclareVar(SYS_SERVICES, BYTE, SINGLE, READONLY, 43.6.1.2.1.1.7)
+$StaticVar(SYS_SERVICES, 207)
+
+
+
+$AgentID(RLH, 255)
+*Agent ID declaration is must if the agent is required to send trap notifications. 
+*Application should use this Agent ID while generating traps.
+
+****************************************************************************
+*    END OF MIB-2 SYSTEM MIB
+****************************************************************************
+
+    
+----------------------------------------------------------------------------
+-    RLH.SMART-MANAGEMENT.network   for configuration 43.6.1.4.1.38714.1.1
+----------------------------------------------------------------------------
+
+RLH.network.MAC
+$DeclareVar(MAC,  ASCII_STRING, SINGLE, READONLY, 43.6.1.4.1.38714.1.1.1)
+$DynamicVar(MAC, 1)
+
+RLH.network.My_HostName
+$DeclareVar(MY_HOSTNAME, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.1.2)
+$DynamicVar(MY_HOSTNAME, 2)
+
+RLH.network.EnableDHCP
+$DeclareVar(ENABLEDHCP, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.1.1.3)
+$DynamicVar(ENABLEDHCP, 3)
+
+RLH.network.My_IP_Address
+$DeclareVar(MY_IP_ADDRESS, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.1.1.4)
+$DynamicVar(MY_IP_ADDRESS, 4)
+
+RLH.network.My_Gateway
+$DeclareVar(MY_GATEWAY, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.1.1.5)
+$DynamicVar(MY_GATEWAY, 5)
+
+RLH.network.Subnet_Mask
+$DeclareVar(SUBNET_MASK, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.1.1.6)
+$DynamicVar(SUBNET_MASK, 6)
+
+RLH.network.Primary_DNS
+$DeclareVar(PRIMARY_DNS, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.1.1.7)
+$DynamicVar(PRIMARY_DNS, 7)
+
+RLH.network.Secondary_DNS
+$DeclareVar(SECONDARY_DNS, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.1.1.8)
+$DynamicVar(SECONDARY_DNS, 8)
+
+----------------------------------------------------------------------------
+-    RLH.SMART-MANAGEMENT.SMTP   for configuration 43.6.1.4.1.38714.1.2
+----------------------------------------------------------------------------
+
+RLH.email.server
+$DeclareVar(EMAIL_SERVER,  ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.1)
+$DynamicVar(EMAIL_SERVER, 10)
+
+RLH.email.smtp_port
+$DeclareVar(EMAIL_SMTP_PORT, DWORD, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.2)
+$DynamicVar(EMAIL_SMTP_PORT, 11)
+
+
+RLH.email.EnableSSL
+$DeclareVar(EMAIL_ENABLESSL, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.3)
+$DynamicVar(EMAIL_ENABLESSL, 12)
+
+
+RLH.email.Username
+$DeclareVar(EMAIL_USENAME, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.4)
+$DynamicVar(EMAIL_USENAME, 13)
+
+
+--RLH.email.Password
+--$DeclareVar(EMAIL_PASSWORD, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.5)
+--$DynamicVar(EMAIL_PASSWORD, 14)
+
+RLH.email.EMAIL_FROM
+$DeclareVar(EMAIL_FROM, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.6)
+$DynamicVar(EMAIL_FROM, 15)
+
+RLH.email.EMAIL_TO
+$DeclareVar(EMAIL_TO, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.7)
+$DynamicVar(EMAIL_TO, 16)
+
+RLH.email.EMAIL_CC
+$DeclareVar(EMAIL_CC, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.8)
+$DynamicVar(EMAIL_CC, 17)
+
+RLH.email.EMAIL_EnableTEST
+$DeclareVar(EMAIL_ENABLETEST, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.1.2.9)
+$DynamicVar(EMAIL_ENABLETEST, 18)
+
+
+----------------------------------------------------------------------------
+--RLH.SMART-MANAGEMENT.SET-TIME   for configuration 43.6.1.4.1.38714.1.3
+----------------------------------------------------------------------------
+RLH.DateTime.CALENDAR
+$DeclareVar(SYNC, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.1.3.1) 
+$DynamicVar(SYNC, 20) 
+
+$DeclareVar(CALENDAR, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.3.2)
+$DynamicVar(CALENDAR, 21) 
+
+$DeclareVar(NTP_SERVER,  ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.3.3)
+$DynamicVar(NTP_SERVER, 22)
+
+$DeclareVar(NTP_PORT, DWORD, SINGLE, READWRITE, 43.6.1.4.1.38714.1.3.4)
+$DynamicVar(NTP_PORT, 23) 
+
+$DeclareVar(TIMEZONE, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.1.3.5) 
+$DynamicVar(TIMEZONE, 24)  
+
+$DeclareVar(DAYLIGHT, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.1.3.6) 
+$DynamicVar(DAYLIGHT, 25)
+
+
+----------------------------------------------------------------------------
+--RLH.SMART-MANAGEMENT.SYSTEM   for configuration 43.6.1.4.1.38714.1.4
+----------------------------------------------------------------------------
+$DeclareVar(SNMPPORT, DWORD, SINGLE, READWRITE,            43.6.1.4.1.38714.1.4.1.1)
+$DynamicVar(SNMPPORT, 26) 
+
+RLH.SNMPV2ENABLE
+$DeclareVar(SNMPV2ENABLE, BYTE, SINGLE, READWRITE,        43.6.1.4.1.38714.1.4.2.1)
+$DynamicVar(SNMPV2ENABLE, 27) 
+
+RLH.SNMPV2.READCOMM1
+$DeclareVar(READCOMM1, ASCII_STRING, SINGLE, READWRITE,   43.6.1.4.1.38714.1.4.2.2)
+$DynamicVar(READCOMM1, 28) 
+
+RLH.SNMPV2.READCOMM2
+$DeclareVar(READCOMM2, ASCII_STRING, SINGLE, READWRITE,   43.6.1.4.1.38714.1.4.2.3)
+$DynamicVar(READCOMM2, 29)
+
+RLH.SNMPV2.WRITECOMM1
+$DeclareVar(WRITECOMM1, ASCII_STRING, SINGLE, READWRITE,  43.6.1.4.1.38714.1.4.2.4)
+$DynamicVar(WRITECOMM1, 30) 
+
+RLH.SNMPV2.WRITECOMM2
+$DeclareVar(WRITECOMM2, ASCII_STRING, SINGLE, READWRITE,  43.6.1.4.1.38714.1.4.2.5)
+$DynamicVar(WRITECOMM2, 31)
+
+RLH.SNMPV3ENABLE
+$DeclareVar(SNMPV3ENABLE, BYTE, SINGLE, READWRITE,        43.6.1.4.1.38714.1.4.3.1)
+$DynamicVar(SNMPV3ENABLE, 32)
+
+RLH.SNMPV3.USMUSER
+$DeclareVar(USMUSER, ASCII_STRING, SINGLE, READWRITE,     43.6.1.4.1.38714.1.4.3.2)
+$DynamicVar(USMUSER, 33)
+
+RLH.SNMPV3.AUTH
+$DeclareVar(SNMPV3AUTH, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.1.4.3.3)
+$DynamicVar(SNMPV3AUTH, 34)
+
+RLH.SNMPV3.AUTHKEY
+$DeclareVar(AUTHKEY, ASCII_STRING, SINGLE, READWRITE,     43.6.1.4.1.38714.1.4.3.4)
+$DynamicVar(AUTHKEY, 35)
+
+RLH.SNMPV3.PRIV
+$DeclareVar(SNMPV3PRIV, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.1.4.3.5)
+$DynamicVar(SNMPV3PRIV, 36)
+
+
+RLH.SNMPV3.PRIVKEY
+$DeclareVar(PRIVKEY, ASCII_STRING, SINGLE, READWRITE,     43.6.1.4.1.38714.1.4.3.6)
+$DynamicVar(PRIVKEY, 37)
+
+****************************************************************************
+*    snmpFrameworkMIBObjects
+****************************************************************************
+$DeclareVar(ENGINE_ID, ASCII_STRING, SINGLE, READONLY, 43.6.1.4.1.38714.1.4.3.7)
+$DynamicVar(ENGINE_ID, 38)
+
+$DeclareVar(ENGINE_BOOT, DWORD, SINGLE, READONLY, 43.6.1.4.1.38714.1.4.3.8)
+$DynamicVar(ENGINE_BOOT, 39)
+
+$DeclareVar(ENGINE_TIME, DWORD, SINGLE, READONLY, 43.6.1.4.1.38714.1.4.3.9)
+$DynamicVar(ENGINE_TIME, 40)
+
+$DeclareVar(ENGINE_MAX_MSG, WORD, SINGLE, READONLY,          43.6.1.4.1.38714.1.4.3.10)
+$DynamicVar(ENGINE_MAX_MSG, 41) 
+
+$DeclareVar(TRAP_RECEIVER_ENABLED, BYTE, SINGLE, READWRITE,  43.6.1.4.1.38714.1.4.4.1)
+$DynamicVar(TRAP_RECEIVER_ENABLED, 42)
+
+$DeclareVar(TRAPPORT,              DWORD, SINGLE, READWRITE,  43.6.1.4.1.38714.1.4.4.2)
+$DynamicVar(TRAPPORT, 43) 
+
+$DeclareVar(TRAP_RECEIVER_IP, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.1.4.4.3)
+$DynamicVar(TRAP_RECEIVER_IP, 44)
+
+$DeclareVar(TRAP_COMMUNITY, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.4.4.4)
+$DynamicVar(TRAP_COMMUNITY, 45)
+
+$DeclareVar(TRAPPORT2,              DWORD, SINGLE, READWRITE,  43.6.1.4.1.38714.1.4.4.5)
+$DynamicVar(TRAPPORT2, 46) 
+
+$DeclareVar(TRAP_RECEIVER2_IP, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.1.4.4.6)
+$DynamicVar(TRAP_RECEIVER2_IP, 47)
+
+$DeclareVar(TRAP_COMMUNITY2, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.1.4.4.7)
+$DynamicVar(TRAP_COMMUNITY2, 48)
+
+$DeclareVar(DNP_ENABLE,BYTE, SINGLE, READWRITE,  43.6.1.4.1.38714.1.5.1)
+$DynamicVar(DNP_ENABLE, 50) 
+
+$DeclareVar(DNP_UNSOL, BYTE, SINGLE, READWRITE,  43.6.1.4.1.38714.1.5.2)
+$DynamicVar(DNP_UNSOL, 51)
+
+-$DeclareVar(DNP_DO,   BYTE, SINGLE, READWRITE,   43.6.1.4.1.38714.1.5.3)
+-$DynamicVar(DNP_DO, 52)
+
+$DeclareVar(DNP_SYN, BYTE, SINGLE, READWRITE,  43.6.1.4.1.38714.1.5.4)
+$DynamicVar(DNP_SYN, 53)
+
+$DeclareVar(DNP_CLA,   BYTE, SINGLE, READWRITE,  43.6.1.4.1.38714.1.5.5)
+$DynamicVar(DNP_CLA, 54)
+
+$DeclareVar(DNP_SADR, WORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.5.6)
+$DynamicVar(DNP_SADR, 55)
+
+$DeclareVar(DNP_DADR, WORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.5.7)
+$DynamicVar(DNP_DADR, 56)
+
+$DeclareVar(DNP_PORT, DWORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.5.8)
+$DynamicVar(DNP_PORT, 57)
+
+$DeclareVar(DNP_TO, WORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.5.9)
+$DynamicVar(DNP_TO, 58)
+
+----------------------------------------------------------------------------
+--RLH.SMART-MANAGEMENT.SYSTEM   for configuration 43.6.1.4.1.38714.1.6
+----------------------------------------------------------------------------
+$DeclareVar(MODBUS, BYTE, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.1)
+$DynamicVar(MODBUS, 59) 
+
+$DeclareVar(MBPORT, DWORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.2)
+$DynamicVar(MBPORT, 60)  
+
+$DeclareVar(MBLEN,  BYTE, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.3)
+$DynamicVar(MBLEN, 61)
+
+$DeclareVar(MBADDR,  WORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.4)
+$DynamicVar(MBADDR, 120)
+
+$DeclareVar(MBLEN1,  BYTE, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.5)
+$DynamicVar(MBLEN1, 121)
+
+$DeclareVar(MBADDR1,  WORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.6)
+$DynamicVar(MBADDR1, 122)
+
+$DeclareVar(MBLEN2,  BYTE, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.7)
+$DynamicVar(MBLEN2, 123)
+
+$DeclareVar(MBADDR2,  WORD, SINGLE, READWRITE,   43.6.1.4.1.38714.1.6.8)
+$DynamicVar(MBADDR2, 124)
+
+RLH.SYSTEM.RESET
+$DeclareVar(SYSRESET, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.1.7.1)
+$DynamicVar(SYSRESET, 62) 
+
+----------------------------------------------------------------------------
+-    RLH.SMART-IO 43.6.1.4.1.38714.5
+----------------------------------------------------------------------------
+$DeclareVar(PRODUCT_NAME, ASCII_STRING, SINGLE, READONLY,    43.6.1.4.1.38714.5.1)
+$DynamicVar(PRODUCT_NAME, 63)
+
+$DeclareVar(PRODUCT_VERSION, ASCII_STRING, SINGLE, READONLY, 43.6.1.4.1.38714.5.2)
+$DynamicVar(PRODUCT_VERSION, 64)
+
+$DeclareVar(VERSION_DATE, ASCII_STRING, SINGLE, READONLY,    43.6.1.4.1.38714.5.3)
+$DynamicVar(VERSION_DATE, 65)
+
+
+----------------------------------------------------------------------------
+-    RLH.SMART-IO.Relay                        43.6.1.4.1.38714.5.4
+-    RLH.SMART-IO.Relay.No1                    43.6.1.4.1.38714.5.4.1
+-    RLH.SMART-IO.Relay.No2                    43.6.1.4.1.38714.5.4.2
+-    RLH.SMART-IO.Relay.No3                    43.6.1.4.1.38714.5.4.3
+-    RLH.SMART-IO.Relay.No4                    43.6.1.4.1.38714.5.4.4
+----------------------------------------------------------------------------
+RLH.contact.Relay1
+$DeclareVar(R1S, BYTE, SINGLE, READONLY,             43.6.1.4.1.38714.5.4.1.1)
+$DynamicVar(R1S, 66) 
+
+$DeclareVar(R1CTR, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.1.2)
+$DynamicVar(R1CTR, 67)  
+
+$DeclareVar(R1EMI, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.1.3)
+$DynamicVar(R1EMI, 68) 
+
+$DeclareVar(R1NAME, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.4.1.4)
+$DynamicVar(R1NAME, 69)   
+
+$DeclareVar(R1DES, ASCII_STRING, SINGLE, READWRITE,  43.6.1.4.1.38714.5.4.1.5)
+$DynamicVar(R1DES, 70)                                         
+                                                                            
+RLH.contact.Relay2
+$DeclareVar(R2S, BYTE, SINGLE, READONLY,             43.6.1.4.1.38714.5.4.2.1)
+$DynamicVar(R2S, 71)                                                          
+                                                                              
+$DeclareVar(R2CTR, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.2.2)
+$DynamicVar(R2CTR, 72)                                                        
+                                                                              
+$DeclareVar(R2EMI, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.2.3)
+$DynamicVar(R2EMI, 73)                                                        
+                                                                              
+$DeclareVar(R2NAME, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.4.2.4)
+$DynamicVar(R2NAME, 74)                                                       
+                                                                              
+$DeclareVar(R2DES, ASCII_STRING, SINGLE, READWRITE,  43.6.1.4.1.38714.5.4.2.5)
+$DynamicVar(R2DES, 75)
+
+RLH.contact.Relay3
+$DeclareVar(R3S, BYTE, SINGLE, READONLY,             43.6.1.4.1.38714.5.4.3.1) 
+$DynamicVar(R3S, 76)                                                           
+                                                                               
+$DeclareVar(R3CTR, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.3.2) 
+$DynamicVar(R3CTR, 77)                                                         
+                                                                               
+$DeclareVar(R3EMI, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.3.3) 
+$DynamicVar(R3EMI, 78)                                                         
+                                                                               
+$DeclareVar(R3NAME, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.4.3.4) 
+$DynamicVar(R3NAME,79)                                                         
+                                                                               
+$DeclareVar(R3DES, ASCII_STRING, SINGLE, READWRITE,  43.6.1.4.1.38714.5.4.3.5) 
+$DynamicVar(R3DES, 80)
+
+RLH.contact.Relay4
+$DeclareVar(R4S, BYTE, SINGLE, READONLY,             43.6.1.4.1.38714.5.4.4.1) 
+$DynamicVar(R4S, 81)                                                           
+                                                                               
+$DeclareVar(R4CTR, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.4.2) 
+$DynamicVar(R4CTR, 82)                                                         
+                                                                               
+$DeclareVar(R4EMI, BYTE, SINGLE, READWRITE,          43.6.1.4.1.38714.5.4.4.3) 
+$DynamicVar(R4EMI, 83)                                                         
+                                                                               
+$DeclareVar(R4NAME, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.4.4.4) 
+$DynamicVar(R4NAME, 84)                                                        
+                                                                               
+$DeclareVar(R4DES, ASCII_STRING, SINGLE, READWRITE,  43.6.1.4.1.38714.5.4.4.5) 
+$DynamicVar(R4DES, 85)
+
+----------------------------------------------------------------------------
+-- RLH.UNION.InputState   for configuration 43.6.1.4.1.38714.5.5
+----------------------------------------------------------------------------
+
+$DeclareVar(INPUT1S, BYTE, SINGLE, READONLY, 43.6.1.4.1.38714.5.5.1)
+$DynamicVar(INPUT1S, 89)
+
+
+$DeclareVar(INPUT2S, BYTE, SINGLE, READONLY, 43.6.1.4.1.38714.5.5.2)
+$DynamicVar(INPUT2S, 90)
+
+
+$DeclareVar(INPUT3S, BYTE, SINGLE, READONLY, 43.6.1.4.1.38714.5.5.3)
+$DynamicVar(INPUT3S, 91)
+
+
+$DeclareVar(INPUT4S, BYTE, SINGLE, READONLY, 43.6.1.4.1.38714.5.5.4)
+$DynamicVar(INPUT4S, 92)
+
+
+----------------------------------------------------------------------------
+-    RLH.UNION.Input-Config.No1  for configuration  43.6.1.4.1.38714.5.6.1
+----------------------------------------------------------------------------
+
+$DeclareVar(NO1EMAIL, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.1.1)
+$DynamicVar(NO1EMAIL, 93)
+
+$DeclareVar(NO1SUB,   ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.1.2)
+$DynamicVar(NO1SUB, 94)
+
+$DeclareVar(NO1REV,   BYTE,  SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.1.3)
+$DynamicVar(NO1REV, 95)
+
+$DeclareVar(NO1COMMENT, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.1.4)
+$DynamicVar(NO1COMMENT, 96)
+
+
+----------------------------------------------------------------------------
+-    RLH.UNION.Input-Config.No2  for configuration  43.6.1.4.1.38714.5.6.2
+----------------------------------------------------------------------------
+
+$DeclareVar(NO2EMAIL, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.2.1)
+$DynamicVar(NO2EMAIL, 97)
+
+$DeclareVar(NO2SUB,   ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.2.2)
+$DynamicVar(NO2SUB, 98)
+
+$DeclareVar(NO2REV,   BYTE,  SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.2.3)
+$DynamicVar(NO2REV, 99)
+
+$DeclareVar(NO2COMMENT, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.2.4)
+$DynamicVar(NO2COMMENT, 100)
+
+
+----------------------------------------------------------------------------
+-    RLH.UNION.Input-Config.No3  for configuration  43.6.1.4.1.38714.5.6.3
+----------------------------------------------------------------------------
+
+
+$DeclareVar(NO3EMAIL, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.3.1)
+$DynamicVar(NO3EMAIL, 101)
+
+$DeclareVar(NO3SUB,   ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.3.2)
+$DynamicVar(NO3SUB, 102)
+
+$DeclareVar(NO3REV,   BYTE,  SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.3.3)
+$DynamicVar(NO3REV, 103)
+
+$DeclareVar(NO3COMMENT, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.3.4)
+$DynamicVar(NO3COMMENT, 104)
+
+
+----------------------------------------------------------------------------
+-    RLH.UNION.Input-Config.No4  for configuration  43.6.1.4.1.38714.5.6.4
+----------------------------------------------------------------------------
+
+
+$DeclareVar(NO4EMAIL, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.4.1)
+$DynamicVar(NO4EMAIL, 105)
+
+$DeclareVar(NO4SUB,   ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.4.2)
+$DynamicVar(NO4SUB, 106)
+
+$DeclareVar(NO4REV,   BYTE,  SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.4.3)
+$DynamicVar(NO4REV, 107)
+
+$DeclareVar(NO4COMMENT, ASCII_STRING, SINGLE, READWRITE, 43.6.1.4.1.38714.5.6.4.4)
+$DynamicVar(NO4COMMENT, 108)
+
+
+----------------------------------------------------------------------------
+-  RLH.SMART-IO.Output-System-Link                       43.6.1.4.1.38714.5.7
+-  RLH.SMART-IO.Output-System-Link.Output-One-To-One     43.6.1.4.1.38714.5.7.2
+-  RLH.SMART-IO.Output-System-Link.Output-One-To-Many    43.6.1.4.1.38714.5.7.3
+----------------------------------------------------------------------------
+
+---$DeclareVar(MULTICAST, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.5.7.1) 
+---$DynamicVar(MULTICAST, 101)
+
+$DeclareVar(UNI_IP1, IP_ADDRESS, SINGLE, READWRITE, 43.6.1.4.1.38714.5.7.1)
+$DynamicVar(UNI_IP1, 109) 
+
+$DeclareVar(UNIPORT1, DWORD, SINGLE, READWRITE, 43.6.1.4.1.38714.5.7.2)
+$DynamicVar(UNIPORT1, 110) 
+
+$DeclareVar(OUTPUTCONN, BYTE, SINGLE, READONLY, 43.6.1.4.1.38714.5.7.3) 
+$DynamicVar(OUTPUTCONN, 111)
+
+$DeclareVar(ENABLE_LINKALARM, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.5.7.4) 
+$DynamicVar(ENABLE_LINKALARM, 112)
+
+$DeclareVar(RETAN_RELAY, BYTE, SINGLE, READWRITE, 43.6.1.4.1.38714.5.7.5)  
+$DynamicVar(RETAN_RELAY, 113)
+
+
+
+
+
+
+
+
+
+
+
+

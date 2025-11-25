@@ -1,0 +1,6 @@
+Obj-XC32-EX16_ENC624\wolfcrypt_last.o: \
+ E:\Smart_product\PIC32_INPUT_4CH_TLS\wolfssl-3.7.0\ctaocrypt\src\wolfcrypt_last.c \
+ ..\wolfssl-3.7.0/cyassl/ctaocrypt/settings.h \
+ ..\wolfssl-3.7.0/cyassl/ctaocrypt/settings_comp.h \
+ ..\wolfssl-3.7.0/cyassl/ctaocrypt/visibility.h \
+ ..\wolfssl-3.7.0/wolfssl/wolfcrypt/visibility.h

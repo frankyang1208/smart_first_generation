@@ -1,0 +1,176 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>System Link Configuration</h2>
+<hr></hr>
+
+<div class="result ok" style="display:~status_ok~">
+The settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was uncorrect or too much data was POSTed. Check and try again.
+</div>
+
+<div class="result fail" style="display:~status_incorrect~">
+ERROR: The Multicast IP address is reserved, Check and try another again.
+</div>
+
+<p>System link settings allow this output device to be linked up with Input Sensors. One-to-One, Many-to-One, or One-to-Many configurations are supported.</p>
+
+<form method="post" action="/protect/link.htm" name="config">
+<div style="padding:10px 20px 0 10px; background:#ddd; border: 1px dotted #333;">
+<table>
+<tr>
+<td colspan="6"><input type="checkbox" name="link" value="1" onclick="configBoxes()" class="sm" ~link~ /> <b>Enable System Link</b></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td colspan="3">&nbsp;</td><td colspan="3"><input type="radio" name="set" value="0" onclick="check()" ~ucast~><b>One to Many (TCP) - Status: </b><font color="#034aa0">~IsConnectRecv~</font></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td colspan="2"><b>&nbsp;&nbsp;Input Sensor IP:</b>
+<input type="text" name="ip1" style="width:130px" maxlength="15" onKeyDown="LimitTextArea(this,15)"
+onKeyUp="LimitTextArea(this,15)" onKeyPress="LimitTextArea(this,15)" value="~lip~"/>
+&nbsp;<b>Port:</b>&nbsp;
+<input type="text" name="port1" style="width:35px"  maxlength="4" value="~uport~"/>
+</td>
+</tr>
+
+<tr>
+<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td colspan="2"><h3>&nbsp;&nbsp;*Enter 0.0.0.0 for up to 4 input sensors to connect.</h3></td>
+</tr>
+
+</table>
+
+<br>
+
+<table>
+<tr>
+<td colspan="3">&nbsp;</td><td colspan="3"><input type="radio" name="set" value="1" onclick="check()" ~mcast~><b>Many to One (UDP)</b></td>
+</tr>
+
+<tr>
+<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td colspan="2"><b>&nbsp;&nbsp;Multicast Group IP:</b>
+<input type="text" name="ip2" style="width:130px" maxlength="15" onKeyDown="LimitTextArea(this,15)"
+onKeyUp="LimitTextArea(this,15)" onKeyPress="LimitTextArea(this,15)" value="~mip~"/>
+&nbsp;<b>Port:</b>&nbsp;
+<input type="text" name="mport" style="width:35px"  maxlength="4" value="~mport~"/>
+</td>
+</tr>
+
+
+<tr><td colspan="6">&nbsp;</td><tr>
+
+<tr><td colspan="3">&nbsp;</td><td colspan="3"><b>Additional System Link Settings:</b></td><tr>
+
+<tr>
+<td colspan="3">&nbsp;</td><td colspan="3"><input type="checkbox" name="alarm" value="0"  class="sm" ~linkalm~ /> Enable System Alarm When Link is Down.</td>
+</tr>
+<tr>
+<td colspan="3">&nbsp;</td><td colspan="3"><input type="checkbox" name="retain" value="0"  class="sm" ~retain~ /> Retain Relay State When System Link is Broken.</td>
+</tr>
+
+<tr><td colspan="6">&nbsp;</td><tr>
+<tr>
+<td>&nbsp;</td><td>&nbsp;</td><td colspan="4" align="center"><input type="submit" class="sm" value="Save Settings"/></td>
+</tr>
+</table>
+</div>
+</form>
+
+<h6></h6>
+<h3>
+<p>
+*One-to-Many: Up to 8 input sensors can be connected to this output device over TCP. To use more than one input sensor the <b>Input Sensor IP</b> field must be set to: 0.0.0.0
+<br><br>*Many-to-One: Many output devices can sync with one input sensor outputs devices using Multicast UDP. 
+
+
+</p>
+<p>
+ *The IP Multicast Group address should be in the range:  224.0.0.0 to 239.255.255.255. Address assignments from within this range are specified in RFC 5771, 
+ and there is a list of notable well-known IPv4 addresses that are reserved for IP Multicasting and are registered with the <a href="http://www.iana.org">IANA</a>.
+Additional references are available from <a href="http://en.wikipedia.org/wiki/Multicast_address">IPv4 multicast address reserved</a>.
+ </p>
+</h3>
+
+
+
+<script type="text/JavaScript">
+
+  function LimitTextArea(field,maxlimit)
+  {
+     if (field.value.length > maxlimit)
+        field.value = field.value.substring(0,maxlimit);
+  }
+  
+  function configBoxes() 
+  {
+	e = document.config;
+
+        if (e.link.checked)
+        {
+	   if (e.set[0].checked)
+	   {
+	     e.mport.disabled = 1;
+	     e.ip2.disabled = 1;
+             e.ip1.disabled = 0;
+             e.port1.disabled = 0;
+	   }
+	   else if (e.set[1].checked)
+	   {
+   	     e.port1.disabled = 1;
+	     e.ip1.disabled = 1;
+	     
+             e.mport.disabled = 0;
+	     e.ip2.disabled = 0;
+             
+	   }
+	   e.alarm.disabled = 0;
+	   e.retain.disabled = 0;
+        }
+        else 
+        {
+             e.port1.disabled = 1;
+	     e.ip1.disabled = 1;
+	     e.mport.disabled = 1;
+	     e.ip2.disabled = 1;
+             e.alarm.disabled = 1;
+             e.retain.disabled = 1;
+        }
+  } 
+  
+  
+  function check() 
+  {
+	e = document.config;
+	if (e.set[0].checked)
+	{
+	  e.mport.disabled = 1;
+	  e.ip2.disabled = 1;
+	  e.port1.disabled = 0;
+	  e.ip1.disabled = 0;
+
+	}
+	else if (e.set[1].checked)
+	{
+   	  e.port1.disabled = 1;
+	  e.ip1.disabled = 1;
+	  e.mport.disabled = 0;
+	  e.ip2.disabled = 0;
+	}
+  } 
+  check();
+  configBoxes();
+
+</script>
+
+
+
+</div>
+
+
+~inc:footer.inc~

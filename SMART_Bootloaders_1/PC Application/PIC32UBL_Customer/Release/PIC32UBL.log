@@ -1,0 +1,36 @@
+﻿Build started 7/29/2015 4:28:48 PM.
+     1>Project "E:\Smart_product\SMART_Bootloaders_1\PC Application\PIC32UBL_Customer\PIC32UBL.vcxproj" on node 2 (Rebuild target(s)).
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oy- /D WIN32 /D _WINDOWS /D NDEBUG /D _MBCS /Gm- /EHsc /MT /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yc"stdafx.h" /Fp"Release\PIC32UBL.pch" /Fo"Release\\" /Fd"Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt stdafx.cpp
+         stdafx.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oy- /D WIN32 /D _WINDOWS /D NDEBUG /D _MBCS /Gm- /EHsc /MT /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"stdafx.h" /Fp"Release\PIC32UBL.pch" /Fo"Release\\" /Fd"Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt PIC32UBL.cpp PIC32UBLDlg.cpp BootLoader.cpp Ethernet.cpp Hex.cpp
+         PIC32UBL.cpp
+         PIC32UBLDlg.cpp
+         BootLoader.cpp
+         Ethernet.cpp
+         Hex.cpp
+     1>Hex.cpp(59): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include\stdio.h(218) : see declaration of 'fopen'
+     1>Hex.cpp(168): warning C4996: 'sscanf': This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+                 C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include\stdio.h(311) : see declaration of 'sscanf'
+         Generating Code...
+     1>e:\smart_product\smart_bootloaders_1\pc application\pic32ubl_customer\pic32ubldlg.cpp(319): warning C4700: uninitialized local variable 'pid' used
+     1>e:\smart_product\smart_bootloaders_1\pc application\pic32ubl_customer\pic32ubldlg.cpp(319): warning C4700: uninitialized local variable 'vid' used
+     1>e:\smart_product\smart_bootloaders_1\pc application\pic32ubl_customer\pic32ubldlg.cpp(319): warning C4700: uninitialized local variable 'baud' used
+     1>e:\smart_product\smart_bootloaders_1\pc application\pic32ubl_customer\pic32ubldlg.cpp(319): warning C4700: uninitialized local variable 'comport' used
+       ResourceCompile:
+         C:\Program Files (x86)\Windows Kits\8.0\bin\x86\rc.exe /D NDEBUG /l"0x0409" /IRelease\ /nologo /fo"Release\PIC32UBL.res" PIC32UBL.rc 
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"Release\PIC32UBL.exe" /INCREMENTAL:NO /NOLOGO setupapi.lib kernel32.lib user32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /manifestinput:res\PIC32UBL.manifest /manifestinput:"C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\Include\Manifest\dpiaware.manifest" /DEBUG /PDB:"Release\PIC32UBL.pdb" /SUBSYSTEM:WINDOWS /OPT:REF /OPT:ICF /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"Release\PIC32UBL.lib" /MACHINE:X86 /SAFESEH Release\PIC32UBL.res
+         Release\PIC32UBL.obj
+         Release\PIC32UBLDlg.obj
+         Release\stdafx.obj
+         Release\BootLoader.obj
+         Release\Ethernet.obj
+         Release\Hex.obj
+         PIC32UBL.vcxproj -> E:\Smart_product\SMART_Bootloaders_1\PC Application\PIC32UBL_Customer\Release\PIC32UBL.exe
+     1>Done Building Project "E:\Smart_product\SMART_Bootloaders_1\PC Application\PIC32UBL_Customer\PIC32UBL.vcxproj" (Rebuild target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:05.47

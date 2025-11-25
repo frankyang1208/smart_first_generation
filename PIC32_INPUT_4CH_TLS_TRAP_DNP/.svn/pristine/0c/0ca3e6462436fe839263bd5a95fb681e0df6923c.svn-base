@@ -1,0 +1,75 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Email Configuration</h2>
+<hr></hr>
+
+<div class="result ok" style="display:~status_ok~">
+Your settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was incorrect. Please check and try again.
+</div>
+
+<p>Configure the SMTP settings below to enable email notifications. When using multiple addresses separate them with a comma (example: name1@domain.com, name2@domain.com).</p>  
+
+
+<p>Individual input email settings may be configured in the <b>Inputs</b> section.</p>
+
+<form method="post" action="/email/index.htm" name="config">
+<fieldset>
+<div><label>SMTP Server:</label>
+<input type="text" name="server" style="width:185px" maxlength="100" onKeyDown="LimitTextArea(this,50)"
+onKeyUp="LimitTextArea(this,50)" onKeyPress="LimitTextArea(this,50)" value="~smtp_server~"/>
+&nbsp;<b>Port:</b>&nbsp;
+<input type="text" name="port" style="width:25px"  maxlength="4" value="~smtp_port~"/></div>
+
+<div><label>Encryption:</label>
+<input type="radio" name="set" value="0" class="sm" ~smtps_no~/> None <input type="radio" name="set" value="1" class="sm" ~smtps_ssl~/> SSLv2 <input type="radio" name="set" value="2" class="sm" ~smtps_tls~/> TLSv1.1 </div>
+<div>&nbsp;</div>
+
+<div><label>User Name:&nbsp;&nbsp;</label>
+<input type="text" name="user" onKeyDown="LimitTextArea(this,50)"
+onKeyUp="LimitTextArea(this,50)" onKeyPress="LimitTextArea(this,50)" value="~smtp_user~"/></div>
+
+<div><label>Password:  &nbsp;&nbsp;</label>
+<input type="password" name="pass" style="width:100px" onKeyDown="LimitTextArea(this,20)"
+onKeyUp="LimitTextArea(this,20)" onKeyPress="LimitTextArea(this,20)"  value="~smtp_pass~"/></div>
+<div>&nbsp;</div>
+
+<div><label>From: &nbsp; </label>
+<input type="text" name="from"  onKeyDown="LimitTextArea(this,100)"
+onKeyUp="LimitTextArea(this,100)" onKeyPress="LimitTextArea(this,100)" value="~smtp_from~"/></div>
+
+<div>&nbsp;</div>
+<div><label>To: &nbsp; </label>
+<input type="text" name="to"  onKeyDown="LimitTextArea(this,100)"
+onKeyUp="LimitTextArea(this,100)" onKeyPress="LimitTextArea(this,100)" value="~smtp_to~"/></div>
+<div><label>CC:&nbsp;</label>
+<input type="text" name="cc"  onKeyDown="LimitTextArea(this,100)"
+onKeyUp="LimitTextArea(this,100)" onKeyPress="LimitTextArea(this,100)" value="~smtp_cc~"/></div>
+
+
+<div><input type="checkbox" name="tmail" value="1" class="sm" ~temail~ /> Send test email on save.</div>
+
+
+
+<div>&nbsp;</div>
+<div><input type="submit" class="sm" value="Save Settings"/></div>
+</fieldset>
+</form>
+
+<script type="text/JavaScript">
+
+  function LimitTextArea(field,maxlimit)
+  {
+     if (field.value.length > maxlimit)
+        field.value = field.value.substring(0,maxlimit);
+  }
+
+</script>
+
+</div>
+
+~inc:footer.inc~

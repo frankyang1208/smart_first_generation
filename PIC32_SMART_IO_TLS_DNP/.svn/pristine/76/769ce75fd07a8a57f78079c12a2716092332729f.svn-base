@@ -1,0 +1,23 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Restore to Factory Defaults</h2>
+<hr></hr>
+
+<p>When restoring to factory defaults all configuration information entered will be lost and the device will reboot. If you are sure that you want to restore to factory defaults, please click the below "Restore" button.</p>
+
+<form method="post" action="/boot/setfd.htm" name="config">
+<fieldset>
+
+<div><input type="submit" class="sm" value="Restore"/></div>
+
+
+
+</fieldset>
+</form>
+<h3>Default access information can be found in the user manual or the web at www.fiberopticlink.com</h3>
+</div>
+
+
+~inc:footer.inc~
+

@@ -1,0 +1,54 @@
+~inc:header.inc~
+<div id="content">
+<h2>DNPv3 Configuration</h2>
+<hr></hr>
+<div class="result ok" style="display:~status_ok~">
+Your settings have been saved.
+</div>
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was incorrect or too much data was submitted.
+</div>
+<p>DNPv3 TCP server is supported by this device, See the configuration options below.</p>
+<form method="post" action="/protect/dnp.htm" name="config">
+<div style="padding:10px 20px 0 30px; background:#ddd; border: 1px dotted #333;">
+<input type="checkbox" name="dnp" value="0" onclick="Box()" ~dnp~ /> <b>Enable DNPv3 TCP server.</b>
+<br>
+<br>
+<table>
+<tr><td colspan="4">
+TCP Port:&nbsp;<input type="text" name="dport" style="width:45px"  maxlength="5" value="~dport~"/>
+</td></tr>
+<tr>
+<td colspan="2">Data Link Layer Address &nbsp;&nbsp;</td>
+<td>Source: <input type="text" name="sadr" style="width:45px"  maxlength="5" value="~sadr~"/></td>
+<td>Destination:<input type="text" name="dadr" style="width:45px"  maxlength="5" value="~dadr~"/></td>
+</tr>
+<tr><td colspan="4">&nbsp;</td><tr>
+<tr><td colspan="4"><input type="checkbox" name="cls" value="0"~cls~/> DI in Object Class 60.</td></tr>
+<tr><td colspan="4"><input type="checkbox" name="usol" value="0"~usol~/> Send Unsolocited Messages.</td></tr>
+<tr><td colspan="4"><input type="checkbox" name="time" value="0"~time~/> Syn time with Master station.</td></tr>
+<tr><td colspan="4">&nbsp;</td><tr>
+<tr><td colspan="4">Timeout(ms):&nbsp;<input type="text" name="to" style="width:45px"  maxlength="6" value="~to~"/></td></tr>
+<tr><td colspan="4">&nbsp;</td><tr>
+<tr><td colspan="4" align="center"><input type="submit" class="sm" value="Save Settings"/></td></tr>
+</table>
+</div>
+</form>
+<script type="text/JavaScript">
+function Box() 
+{
+e = document.config;
+var v = e.dnp.checked;
+e.dport.disabled =1-v;
+e.sadr.disabled =1-v;
+e.dadr.disabled =1-v;
+e.cls.disabled =1-v;
+e.usol.disabled =1-v;
+e.do.disabled =1-v;
+e.to.disabled =1-v;
+e.time.disabled =1-v;
+} 
+Box();
+</script>
+</div>
+~inc:footer.inc~

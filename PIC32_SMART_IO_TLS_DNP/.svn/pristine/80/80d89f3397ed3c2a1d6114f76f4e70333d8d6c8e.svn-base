@@ -1,0 +1,63 @@
+~inc:header.inc~
+<div id=content>
+
+<div class=result ok style=display:~status_ok~>
+Settings have been saved.
+</div>
+
+<div class=result fail style=display:~status_fail~>
+ERROR: The device is currently processing, please wait a minute and try again.
+</div>
+
+<h2>Output Control</h2>
+<hr></hr>
+<p>
+    The output contact can be set to Auto (controlled by the Linked device) or controlled manually. For manual control you have ON and OFF, which will energize or de-energize the relay.
+</p>
+
+<form method=get action=output.htm>
+<div class=examplebox>
+
+<b>1:</b> <select name=led1><option value=2 ~conctl(1,2)~>Turn On    
+                              <option value=1 ~conctl(1,1)~>Turn Off   
+                              <option value=0 ~conctl(1,0)~>Auto       
+                              </select>&nbsp; 
+<b>2:</b> <select name=led2><option value=2 ~conctl(2,2)~>Turn On
+                              <option value=1 ~conctl(2,1)~>Turn Off
+                              <option value=0 ~conctl(2,0)~>Auto
+                              </select>&nbsp; 
+<b>3:</b> <select name=led3><option value=2 ~conctl(3,2)~>Turn On
+                              <option value=1 ~conctl(3,1)~>Turn Off
+                              <option value=0 ~conctl(3,0)~>Auto
+                              </select>&nbsp; 
+<b>4:</b> <select name=led4><option value=2 ~conctl(4,2)~>Turn On
+                              <option value=1 ~conctl(4,1)~>Turn Off
+                              <option value=0 ~conctl(4,0)~>Auto
+                              </select>&nbsp;
+                                    
+<br>
+<input type=checkbox name=mail ~memail~ /> Enable email notifications when contact is set to on or off.
+<br>
+<input type=submit value=Submit style=margin-top:5px;>
+</div>
+</form>
+<h6></h6>
+
+
+<br>
+
+<h2>Output State</h2>
+<p>Below is the current state of each output, you can refresh the page to get the most up to date state.
+
+<div class=examplebox>
+
+Output 1: <b>~diso(4)~</b> &nbsp;&nbsp; 
+Output 2: <b>~diso(5)~</b> &nbsp;&nbsp; 
+Output 3: <b>~diso(6)~</b> &nbsp;&nbsp; 
+Output 4: <b>~diso(7)~</b> &nbsp;&nbsp; 
+
+</div>
+
+</div>
+
+~inc:footer.inc~

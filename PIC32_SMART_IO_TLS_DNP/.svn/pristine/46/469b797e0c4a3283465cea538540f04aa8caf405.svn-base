@@ -1,0 +1,40 @@
+~inc:header.inc~
+<div id=content>
+<div class=result ok style=display:~status_ok~>
+Settings have been saved.
+</div>
+
+<div class=result fail style=display:~status_fail~>
+ERROR: The processing, please wait a minute and then try again.
+</div>
+<h2>Enable/Disable Modbus TCP</h2>
+<hr>
+
+<p>The device acts as a Modbus TCP slave and supports Modbus Functions 1, 2, 3, 6, and 16. The maximum read/write length is 4.
+<ul>
+<li><b>Function 1: Read Coil</b> -  Read the output contacts state. Value 1 means contact is On, value 0 is Off. <br>
+<li><b>Function 2: Input Status</b> - Read the input state, Value 1 means contact is On, value 0 is Off.<br>
+<li><b>Function 3: Holding Register</b> -  Read configuration of output contact control method. Auto:0 | Manually Off:1 | Manually On: 2.<br>
+<li><b>Function 6: Write Single Register</b> -  Configure single Output. Auto:0 | Off:1 | On: 2<br>
+<li><b>Function 16: Write Multiple Register</b> -  Configure multiple Outputs. Auto:0 | Off:1 | On: 2<br><br>
+</ul>
+
+
+
+
+<form method=post action=/protect/mb.htm name=config>
+<div class=examplebox>
+Enable ModBus TCP &nbsp;&nbsp;<input type=checkbox name=enable ~mb~>
+
+<br>
+ModBus TCP Port: &nbsp;<input type=text name=port style=width:35px  maxlength=4 value=~mbport~>
+<br>
+<input type=submit value=Save Settings style=margin-top:5px;>
+</div>
+</form>
+
+</div>
+
+
+~inc:footer.inc~
+

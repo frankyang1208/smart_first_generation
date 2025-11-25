@@ -1,0 +1,47 @@
+~inc:header.inc~
+<div id="content">
+<div class="result ok" style="display:~status_ok~">
+Settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: The Device is BUSY, please wait a minute.
+</div>
+<h2>Enable/Disable Modbus TCP</h2>
+<hr></hr>
+
+<p>The device acts as a Modbus TCP slave and supports Modbus Function 1.</p>
+<ul>
+<li><b>Function 1: Read Coil</b> - Read the input status. Value 1 is On, value 0 is Off. The maximum length of the Modbus query is 4.<br></li>
+</ul>
+<br>
+
+<form method="post" action="/protect/mb.htm" name="config">
+<div style="padding:10px 20px 0 30px; background:#ddd; border: 1px dotted #333;">
+<input type="checkbox" name="enable" value="0" onclick="Box()" ~mb~ /> <b>Enable ModBus TCP</b>
+<br>
+<br>
+<table>
+<tr><td colspan="4">TCP Port:&nbsp;<input type="text" name="port" style="width:45px"  maxlength="5" value="~mbport~"/></td></tr>
+<tr><td>Input Status: &nbsp;</td><td>Length: <input type="text" name="len" style="width:15px"  maxlength="1" value="~len~"/></td><td>&nbsp;&nbsp;</td><td>Base:<input type="text" name="base" style="width:45px"  maxlength="5" value="~base~"/></td>
+<tr><td colspan="4">&nbsp;</td></tr>
+<tr><td colspan="4" align="center"><input type="submit" class="sm" value="Save Settings"/></td></tr>
+</table>
+</div>
+</form>
+<script type="text/JavaScript">
+function Box() 
+{
+e = document.config;
+var v = e.enable.checked;
+e.port.disabled =1-v;
+e.len.disabled =1-v;
+e.base.disabled =1-v;
+} 
+Box();
+</script>
+</div>
+
+
+~inc:footer.inc~
+

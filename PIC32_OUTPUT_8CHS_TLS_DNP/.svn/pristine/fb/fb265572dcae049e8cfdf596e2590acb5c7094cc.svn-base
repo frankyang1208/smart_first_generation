@@ -1,0 +1,89 @@
+~inc:header.inc~
+<div id="content">
+
+<div class="result ok" style="display:~status_ok~">
+Settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: The Device is BUSY, please wait a minute.
+</div>
+
+<h2>Contact Control</h2>
+<hr></hr>
+<p>
+    The relay states can be set to Auto (controlled by linked input device) or controlled manually. For manual control you have ON and OFF, which will energize the relay to change it from it's normal state.
+</p>
+
+<form method="get" action="control.htm">
+<div class="examplebox">
+
+<b>1:</b> <select name="led1"><option value="2" ~conctl(1,2)~>Turn On</option>    
+                              <option value="1" ~conctl(1,1)~>Turn Off</option>   
+                              <option value="0" ~conctl(1,0)~>Auto</option>       
+                              </select>&nbsp; 
+<b>2:</b> <select name="led2"><option value="2" ~conctl(2,2)~>Turn On</option>
+                              <option value="1" ~conctl(2,1)~>Turn Off</option>
+                              <option value="0" ~conctl(2,0)~>Auto</option>
+                              </select>&nbsp; 
+<b>3:</b> <select name="led3"><option value="2" ~conctl(3,2)~>Turn On</option>
+                              <option value="1" ~conctl(3,1)~>Turn Off</option>
+                              <option value="0" ~conctl(3,0)~>Auto</option>
+                              </select>&nbsp; 
+<b>4:</b> <select name="led4"><option value="2" ~conctl(4,2)~>Turn On</option>
+                              <option value="1" ~conctl(4,1)~>Turn Off</option>
+                              <option value="0" ~conctl(4,0)~>Auto</option>
+                              </select>&nbsp;
+
+                                    
+<br/>
+<br/>
+<b>5:</b> <select name="led5"><option value="2" ~conctl(5,2)~>Turn On</option>
+                              <option value="1" ~conctl(5,1)~>Turn Off</option>
+                              <option value="0" ~conctl(5,0)~>Auto</option> 
+                              </select>&nbsp;
+<b>6:</b> <select name="led6"><option value="2" ~conctl(6,2)~>Turn On</option>
+                              <option value="1" ~conctl(6,1)~>Turn Off</option>
+                              <option value="0" ~conctl(6,0)~>Auto</option> 
+                              </select>&nbsp;
+<b>7:</b> <select name="led7"><option value="2" ~conctl(7,2)~>Turn On</option>
+                              <option value="1" ~conctl(7,1)~>Turn Off</option>
+                              <option value="0" ~conctl(7,0)~>Auto</option>  
+                              </select>&nbsp;  
+<b>8:</b> <select name="led8"><option value="2" ~conctl(8,2)~>Turn On</option>
+                              <option value="1" ~conctl(8,1)~>Turn Off</option>
+                              <option value="0" ~conctl(8,0)~>Auto</option>
+                              </select>&nbsp; 
+
+
+
+<br>
+<input type="checkbox" name="mail" ~memail~ /> Enable email notifications when contact is set to on or off.
+<br>
+<input type="submit" value="Submit" style="margin-top:5px;">
+</div>
+</form>
+<h6></h6>
+
+<h2>Contact Output State</h2>
+<p>Below is each contacts current state, you can refresh the page to get the most up to date state.</p>
+
+<div class="examplebox">
+
+Contact 1: <b>~Statedis(0)~</b> &nbsp;&nbsp; 
+Contact 2: <b>~Statedis(1)~</b> &nbsp;&nbsp; 
+Contact 3: <b>~Statedis(2)~</b> &nbsp;&nbsp; 
+Contact 4: <b>~Statedis(3)~</b> &nbsp;&nbsp; 
+<br/><br/>
+Contact 5: <b>~Statedis(4)~</b> &nbsp;&nbsp; 
+Contact 6: <b>~Statedis(5)~</b> &nbsp;&nbsp; 
+Contact 7: <b>~Statedis(6)~</b> &nbsp;&nbsp; 
+Contact 8: <b>~Statedis(7)~</b> &nbsp;&nbsp; 
+</div>
+
+
+
+
+</div>
+
+~inc:footer.inc~

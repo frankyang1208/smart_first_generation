@@ -1,0 +1,28 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Reboot In Progress...</h2>
+
+<p>The device is now rebooting, please wait a minute ...  </p>
+
+
+<h6></h6>
+
+<h3>Reconnection Instructions</h3>
+
+<p>
+  If you have changed the hostname or IP it is necessary to clear the address caches in your web browser and OS.
+	From the command prompt in Windows, enter "nbtstat&nbsp;-R" to clear the hostname cache, 
+	close your current web browser, open a new web browser, and then try to access the device with the new IP or hostname information.
+</p>
+
+
+</div>
+<script language="javascript">
+<!--
+function rebootDummy(x){}
+setTimeout("newAJAXCommand('/boot/reboot.cgi',rebootDummy,false);",500);
+//-->
+</script>
+
+~inc:footer.inc~

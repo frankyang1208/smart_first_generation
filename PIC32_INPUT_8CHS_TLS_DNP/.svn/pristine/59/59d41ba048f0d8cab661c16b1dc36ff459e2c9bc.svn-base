@@ -1,0 +1,112 @@
+~inc:header.inc~
+<div id="content">
+<div class="result ok" style="display:~status_ok~">
+Your settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: Settings were not saved, please check the settings and try again.
+</div>
+
+<h2>SNMP Configuration</h1>
+<hr></hr>
+
+<p>SNMP Traps and SNMP versions 1, 2, & 3 are supported by this device. See the configuration options below:</p>
+
+<form method="post" action="/snmp/snmpconfig.htm" name="config" onsubmit="return Submitkey()">
+
+<input type="checkbox" name="snmpv2" onclick="configBoxes()" ~env2~ /> Enable SNMPv1/v2c
+<br>
+<input type="checkbox" name="snmpv3" onclick="configBoxes()" ~env3~ /> Enable SNMPv3
+<br>
+<input type="checkbox" name="trap" onclick="configBoxes()" ~entrap~ /> Enable SNMP Traps (SNMPv1/v2c)
+<br>
+
+<div class="examplebox">
+<table  align="center" border=0 cellspacing=0 Cellpadding=0>
+
+<tr style="height:5px"></tr>
+<tr><td><u>SNMP Polling Settings:</u></td></tr>
+<tr><td>SNMP Port:<br></td><td><input type="text" name="port" style="width:60px"onKeyDown="Lim(this,7)" onKeyUp="Lim(this,7)" onKeyPress="Lim(this,7)"value="~snmp_port~" /><br></td></tr>
+<tr><td>&nbsp;</td></tr>
+<tr><td>Read Community 1:<br></td><td><input type="text" name="rcm0" style="width:250px"onKeyDown="Lim(this,8)" onKeyUp="Lim(this,8)" onKeyPress="Lim(this,8)" value="~read_comm(0)~" /><br></td></tr>
+<tr><td>Read Community 2:<br></td><td><input type="text" name="rcm1" style="width:250px"onKeyDown="Lim(this,8)" onKeyUp="Lim(this,8)" onKeyPress="Lim(this,8)" value="~read_comm(1)~" /><br></td></tr>
+
+<tr><td>Write Community 1:<br></td><td><input type="text" name="wcm0" style="width:250px"onKeyDown="Lim(this,8)" onKeyUp="Lim(this,8)" onKeyPress="Lim(this,8)"value="~write_comm(0)~" /><br></td></tr>
+<tr><td>Write Community 2:<br></td><td><input type="text" name="wcm1" style="width:250px"onKeyDown="Lim(this,8)" onKeyUp="Lim(this,8)" onKeyPress="Lim(this,8)"value="~write_comm(1)~" /><br></td></tr>
+<tr><td>&nbsp;</td></tr>
+<tr><td>USM User:<br></td><td><input type="text" name="user" style="width:250px"onKeyDown="Lim(this,16)" onKeyUp="Lim(this,16)" onKeyPress="Lim(this,16)"value="~usm_user~" /><br></td></tr>
+
+<tr><td>Auth Algorithm:<br></td><td><select name="auth" style="width:255px"><option value="0" ~auth(0)~>MD5</option>    
+                                                                            <option value="1" ~auth(1)~>SHA1</option> 
+                                                                            <option value="2" ~auth(2)~>NO_AUTH</option>  
+                                </select><br></td></tr>
+
+<tr><td>Auth Password:<br></td><td><input type="password" name="akey" style="width:250px"onKeyDown="Lim(this,20)" onKeyUp="Lim(this,20)" onKeyPress="Lim(this,20)"  value="~auth_key~"/><br></td></tr>
+
+<tr><td>Privacy Algorithm:<br></td><td><select name="priv" style="width:255px"><option value="0" ~priv(0)~>AES-CFB-128</option>    
+                                                                               <option value="1" ~priv(1)~>NO_PRIV</option>  
+                                   </select><br></td></tr>
+
+<tr><td>Privacy Password:<br></td><td><input type="password" name="pkey" style="width:250px"onKeyDown="Lim(this,20)" onKeyUp="Lim(this,20)" onKeyPress="Lim(this,20)"  value="~priv_key~"/><br></td></tr>
+
+<tr><td>&nbsp;</td></tr>
+<tr><td><u>SNMP Trap Host Settings:</u></td></tr>
+<tr><td>Host Port:<br></td><td><input type="text" name="trapport" style="width:60px"onKeyDown="Lim(this,7)" onKeyUp="Lim(this,7)" onKeyPress="Lim(this,7)"value="~trap_port~" /><br></td></tr>
+<tr><td>Host IP:<br></td><td><input type="text" name="trapip" style="width:250px"onKeyDown="Lim(this,15)" onKeyUp="Lim(this,15)" onKeyPress="Lim(this,15)"value="~trap_ip~" /><br></td></tr>
+<tr><td>Trap Community:<br></td><td><input type="text" name="trapcm" style="width:250px"onKeyDown="Lim(this,8)" onKeyUp="Lim(this,8)" onKeyPress="Lim(this,8)"value="~trap_cm~" /><br></td></tr>
+</table>
+</div>
+
+
+<div style="padding:5px 200px 0 170px"><input type="submit" class="sm" value="Save Settings" /></div>
+
+</form>
+
+<script type="text/JavaScript">
+  function Submitkey()
+  {
+     if (e.snmpv3.checked && (e.user.value==''||e.akey.value==''||e.pkey.value==''))
+     {
+        alert("Can't leave SNMPv3 USM blank!");
+        return false;
+     }
+     else 
+        return true;
+  }
+  
+  function configBoxes() 
+  {
+	e = document.config;
+	var v2 = e.snmpv2.checked;
+	  e.rcm0.disabled = 1 - v2;
+	  e.rcm1.disabled = 1 - v2;
+	  e.wcm0.disabled = 1 - v2;
+	  e.wcm1.disabled = 1 - v2;
+
+	var st = e.snmpv3.checked;
+
+	  e.user.disabled = 1 - st;
+	  e.auth.disabled = 1 - st;
+	  e.akey.disabled = 1 - st;
+	  e.priv.disabled = 1 - st;
+	  e.pkey.disabled = 1 - st;
+	  
+	if (v2 == 0 && st == 0)
+	    e.port.disabled = 1;
+	else 
+	    e.port.disabled = 0;
+	  
+	var t1 = e.trap.checked;
+          e.trapport.disabled = 1 - t1;
+	  e.trapip.disabled = 1 - t1;
+	  e.trapcm.disabled = 1 - t1;
+  } 
+  configBoxes();
+  
+
+</script>
+
+
+</div>
+~inc:footer.inc~

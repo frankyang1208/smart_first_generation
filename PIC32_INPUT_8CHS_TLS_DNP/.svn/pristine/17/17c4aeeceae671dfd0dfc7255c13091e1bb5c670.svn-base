@@ -1,0 +1,29 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Update Device Firmware</h2>
+<hr></hr>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: Your password is NOT correct, please check the password and try again.
+</div>
+
+<p>Enter the firmware upgrade password and select <b>Update Firmware</b>. The device will then restart and enter it's update mode.</p> 
+
+<form method="post" action="/boot/firmware.htm" name="config">
+<div class="examplebox">
+<b>Password:&nbsp;&nbsp;&nbsp;&nbsp;</b><input type="password" name="rpsw" style="width:100px" maxlength="20"/> 
+
+<br>
+<br>
+<input type="submit" class="sm" value="Update Firmware"/>
+
+</div>
+</form>
+
+
+<h3>The user manual can be found on the web at www.fiberopticlink.com</h3>
+
+</div>
+
+~inc:footer.inc~

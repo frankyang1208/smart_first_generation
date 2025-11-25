@@ -1,0 +1,48 @@
+~inc:header.inc~
+<div id=content>
+
+<h2>Change Password</h1>
+<hr>
+<div class=result ok style=display:~status_ok~>
+Your new Password has been saved.
+</div>
+
+<div class=result fail style=display:~status_fail~>
+ERROR: Your new password has NOT been saved, please check the passwords you have inputed.
+</div>
+
+<p> This page allows you change the administration password.
+
+<form method=post action=/password/index.htm name=config>
+<fieldset>
+<div><label>Current Password:</label> </b>
+<input type=password name=cpsw style=width:100px maxlength=20> </div>
+
+
+<div class=spacer>&nbsp;</div>
+
+
+<div><label>New Password:</label> </b>
+<input type=password name=npsw style=width:100px maxlength=20> </div>
+
+
+<div class=spacer>&nbsp;</div>
+
+
+
+<div><label>Confirm New Password:</label> </b>
+<input type=password name=fpsw style=width:100px maxlength=20></div>
+
+
+<div class=spacer>&nbsp;</div>
+
+<div>&nbsp;</div>
+<div><input type=submit class=sm value=Change Password></div>
+
+</fieldset>
+</form>
+</div>
+
+
+~inc:footer.inc~
+

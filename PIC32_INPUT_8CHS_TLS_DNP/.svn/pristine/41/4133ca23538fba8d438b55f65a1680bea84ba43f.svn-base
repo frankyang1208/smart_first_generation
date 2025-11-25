@@ -1,0 +1,164 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Input Log</h2>
+<hr></hr>
+<P>An event is only logged when an input changes state for over 2 seconds. The last 10 events are logged below.</P>
+<p>To clear the event log please click: <a href="/log/clear.htm">Clear Log</a>.</p>
+<div style="display:~Valid~" >
+<table align="center" class="small"  width="80%">
+<caption> System Link </caption>
+<tr class="small"><th>Date & Time</th><th>Protocol</th><th>System Link State</th></tr>
+<tr class="small"><td>~connect(0)~ </td></tr>
+<tr class="small"><td>~connect(1)~ </td></tr>
+<tr class="small"><td>~connect(2)~ </td></tr>
+<tr class="small"><td>~connect(3)~ </td></tr>
+<tr class="small"><td>~connect(4)~ </td></tr>
+<tr class="small"><td>~connect(5)~ </td></tr>
+<tr class="small"><td>~connect(6)~ </td></tr>
+<tr class="small"><td>~connect(7)~ </td></tr>
+<tr class="small"><td>~connect(8)~ </td></tr>
+<tr class="small"><td>~connect(9)~ </td></tr>
+</table>
+</div>
+
+<div style="display:~vrec(0)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 1 </caption>
+<tr class="small"><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small"><td>~alarmresult(0,0)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,1)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,2)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,3)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,4)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,5)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,6)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,7)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,8)~ </td></tr>
+<tr class="small"><td>~alarmresult(0,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(0)~</td></tr> 
+</table>
+</div>
+<div style="display:~vrec(1)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 2 </caption>
+<tr class="small"><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small"><td>~alarmresult(1,0)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,1)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,2)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,3)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,4)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,5)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,6)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,7)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,8)~ </td></tr>
+<tr class="small"><td>~alarmresult(1,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(1)~</td></tr> 
+</table>
+</div>
+<div style="display:~vrec(2)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 3 </caption>
+<tr class="small""><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small""><td>~alarmresult(2,0)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,1)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,2)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,3)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,4)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,5)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,6)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,7)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,8)~ </td></tr>
+<tr class="small""><td>~alarmresult(2,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(2)~</td></tr> 
+</table>
+</div>
+<div style="display:~vrec(3)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 4 </caption>
+<tr class="small"><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small"><td>~alarmresult(3,0)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,1)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,2)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,3)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,4)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,5)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,6)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,7)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,8)~ </td></tr>
+<tr class="small"><td>~alarmresult(3,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(3)~</td></tr> 
+</table>
+</div>
+<div style="display:~vrec(4)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 5 </caption>
+<tr class="small"><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small"><td>~alarmresult(4,0)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,1)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,2)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,3)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,4)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,5)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,6)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,7)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,8)~ </td></tr>
+<tr class="small"><td>~alarmresult(4,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(4)~</td></tr> 
+</table>
+</div>
+<div style="display:~vrec(5)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 6 </caption>
+<tr class="small"><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small"><td>~alarmresult(5,0)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,1)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,2)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,3)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,4)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,5)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,6)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,7)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,8)~ </td></tr>
+<tr class="small"><td>~alarmresult(5,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(5)~</td></tr> 
+</table>
+</div>
+<div style="display:~vrec(6)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 7 </caption>
+<tr class="small"><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small"><td>~alarmresult(6,0)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,1)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,2)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,3)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,4)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,5)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,6)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,7)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,8)~ </td></tr>
+<tr class="small"><td>~alarmresult(6,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(6)~</td></tr> 
+</table>
+</div>
+<div style="display:~vrec(7)~" >
+<table align="center"  class="small" width="80%">
+<caption> Input 8 </caption>
+<tr class="small"><th>Date & Time</th><th>Current Status</th></tr>
+<tr class="small"><td>~alarmresult(7,0)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,1)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,2)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,3)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,4)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,5)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,6)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,7)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,8)~ </td></tr>
+<tr class="small"><td>~alarmresult(7,9)~ </td></tr>
+<tr align="left"><td colspan="2">Description: ~smtp_msg(7)~</td></tr> 
+</table>
+</div>
+</div>
+
+
+~inc:footer.inc~

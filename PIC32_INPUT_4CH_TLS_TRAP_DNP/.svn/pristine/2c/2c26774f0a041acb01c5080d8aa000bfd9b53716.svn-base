@@ -1,0 +1,4 @@
+Obj-XC32-EX16_ENC624\ETH97J60.o: \
+ E:\Smart_product\PIC32_INPUT_4CH_TLS\Microchip\TCPIP_Stack\ETH97J60.c \
+ HardwareProfile.h Configs/HWP\ EX16_ENC624\ XC32.h \
+ ..\microchip\include/Compiler.h

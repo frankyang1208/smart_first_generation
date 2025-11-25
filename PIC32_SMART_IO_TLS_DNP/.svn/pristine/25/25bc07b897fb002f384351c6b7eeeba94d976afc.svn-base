@@ -1,0 +1,122 @@
+~inc:header.inc~
+<div id=content>
+
+<h2>Event Log</h2>
+<hr>
+<p>Events are logged only when an input/output state remains changed for 2 or more seconds. The 5 most recent log entries are available. 
+<br><br>
+To clear the event log please click:<a href=/log/clear.htm">Clear Log</a>.
+
+<table align=center class=small  width=80%>
+<caption> System Link Record </caption>
+<tr class=small><th>Date & Time<th>System Link
+<tr class=small><td>~connect(0)~ 
+<tr class=small><td>~connect(1)~ 
+<tr class=small><td>~connect(2)~ 
+<tr class=small><td>~connect(3)~ 
+<tr class=small><td>~connect(4)~ 
+</table>
+
+<div style=display:~vrec(0)~ >
+<table align=center  class=small width=80%>
+<caption> Input 1 ~sub1(0)~ </caption>
+<tr class=small><th>Date & Time<th>Status
+<tr class=small><td>~result(0,0)~ 
+<tr class=small><td>~result(0,1)~ 
+<tr class=small><td>~result(0,2)~ 
+<tr class=small><td>~result(0,3)~ 
+<tr class=small><td>~result(0,4)~
+<tr align=left><td colspan=2>Description: ~smtp_msg(0)~ 
+</table>
+</div>
+
+<div style=display:~vrec(1)~ >
+<table align=center  class=small width=80%>
+<caption> Input 2 ~sub1(1)~  </caption>
+<tr class=small><th>Date & Time<th>Status
+<tr class=small><td>~result(1,0)~
+<tr class=small><td>~result(1,1)~
+<tr class=small><td>~result(1,2)~
+<tr class=small><td>~result(1,3)~
+<tr class=small><td>~result(1,4)~
+<tr align=left><td colspan=2>Description: ~smtp_msg(1)~ 
+</table>
+</div>
+
+<div style=display:~vrec(2)~ >
+<table align=center  class=small width=80%>
+<caption> Input 3 ~sub1(2)~  </caption>
+<tr class=small><th>Date & Time<th>Status
+<tr class=small><td>~result(2,0)~
+<tr class=small><td>~result(2,1)~
+<tr class=small><td>~result(2,2)~
+<tr class=small><td>~result(2,3)~
+<tr class=small><td>~result(2,4)~
+<tr align=left><td colspan=2>Description: ~smtp_msg(2)~ 
+</table>
+</div>
+
+<div style=display:~vrec(3)~ >
+<table align=center  class=small width=80%>
+<caption> Input 4 ~sub1(3)~ </caption>
+<tr class=small><th>Date & Time<th>Status
+<tr class=small><td>~result(3,0)~
+<tr class=small><td>~result(3,1)~
+<tr class=small><td>~result(3,2)~
+<tr class=small><td>~result(3,3)~
+<tr class=small><td>~result(3,4)~
+<tr align=left><td colspan=2>Description: ~smtp_msg(3)~ 
+</table>
+</div>
+
+<div style=display:~vrec(4)~ >
+<table align=center  class=small width=80%>
+<caption> Relay 1 ~name1(0)~ </caption>
+<tr class=small><th>Date & Time<th>Status<th>Source
+<tr class=small><td>~result(4,0)~ 
+<tr class=small><td>~result(4,1)~ 
+<tr class=small><td>~result(4,2)~ 
+<tr class=small><td>~result(4,3)~ 
+<tr class=small><td>~result(4,4)~ 
+</table>
+</div>
+
+<div style=display:~vrec(5)~ >
+<table align=center  class=small width=80%>
+<caption> Relay 2 ~name1(1)~ </caption>
+<tr class=small><th>Date & Time<th>Status<th>Source
+<tr class=small><td>~result(5,0)~ 
+<tr class=small><td>~result(5,1)~ 
+<tr class=small><td>~result(5,2)~ 
+<tr class=small><td>~result(5,3)~ 
+<tr class=small><td>~result(5,4)~ 
+</table>
+</div>
+
+<div style=display:~vrec(6)~ >
+<table align=center  class=small width=80%>
+<caption> Relay 3 ~name1(2)~ </caption>
+<tr class=small><th>Date & Time<th>Status<th>Source
+<tr class=small><td>~result(6,0)~
+<tr class=small><td>~result(6,1)~
+<tr class=small><td>~result(6,2)~
+<tr class=small><td>~result(6,3)~
+<tr class=small><td>~result(6,4)~
+</table>
+</div>
+
+<div style=display:~vrec(7)~ >
+<table align=center  class=small width=80%>
+<caption> Relay 4 ~name1(3)~ </caption>
+<tr class=small><th>Date & Time<th>Status<th>Source
+<tr class=small><td>~result(7,0)~
+<tr class=small><td>~result(7,1)~
+<tr class=small><td>~result(7,2)~
+<tr class=small><td>~result(7,3)~
+<tr class=small><td>~result(7,4)~
+</table>
+</div>
+</div>
+
+
+~inc:footer.inc~

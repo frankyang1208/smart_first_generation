@@ -1,0 +1,61 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>System Link Configuration</h2>
+<hr>
+
+<div class="result ok" style="display:~status_ok~">
+Your settings have been saved.
+</div>
+
+<div class="result fail" style="display:~status_fail~">
+ERROR: A field was incorrect or too much data was submitted. Please check your settings and try again.
+</div>
+
+<p>System link settings allow this device to pair up with an additional unit so the inputs of each unit are paired with the outputs of the other. When using the system link feature ensure the Outputs on each unit are set to <b>Auto</b>.
+
+
+<form method="post" action="/protect/link.htm" name="config">
+
+<div style="padding:10px 20px 0 30px; background:#ddd; border: 1px dotted #333;">
+<table>
+<tr><td colspan="4">
+<b>Remote Device Address:&nbsp;&nbsp;</b><input type="text" name="ip1" style="width:120px" onKeyDown="Lim(this,15)"
+onKeyUp="Lim(this,15)" onKeyPress="Lim(this,15)" value="~uip(0)~"/>
+&nbsp;&nbsp;&nbsp;&nbsp;<b>TCP Port:</b>&nbsp;
+<input type="text" name="port1" style="width:35px"  maxlength="4" value="~uport(0)~"/>
+
+
+<tr><td colspan="4">&nbsp;
+
+<tr>
+<td colspan="4">
+<input type="checkbox" name="alarm" value="0" ~linkalm~ /> Enable System Alarm When Link is Down.
+
+
+
+<tr>
+<td colspan="4">
+<input type="checkbox" name="retain" value="0" ~retain~ /> Retain Relay State When System Link is Broken.
+
+
+<tr><td colspan="4">&nbsp;
+<tr>
+<td>&nbsp;<td align="center"><input type="submit" class="sm" value="Save Settings"/><td>&nbsp;<td>&nbsp;
+</table>
+</div>
+
+</form>
+
+
+<h6></h6>
+<h2>System Link Status</h2> 
+<p>The Remote System is currently:<b>  <font face="Verdana" color="#034aa0">~outlink~</font></b>
+
+<p>For the most up to date status refresh this page. 
+<br>
+
+</div>
+
+
+~inc:footer.inc~

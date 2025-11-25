@@ -1,0 +1,27 @@
+~inc:header.inc~
+<div id="content">
+
+<h2>Configuring to Factory Defaults and Rebooting</h2>
+<hr></hr>
+<p>Please wait a minute ...  </p>
+
+
+<h6></h6>
+
+<h3>Reconnection Instructions</h3>
+
+<p>
+    Because you have reset the device to factory defaults, It is necessary to clear the address caches in your web browser and OS.
+	Close your current web browser, open a new web browser, and then try to access the web address with default IP address(192.168.2.16) or hostname(http://rlh-input).
+</p>
+
+</div>
+
+<script language="javascript">
+<!--
+function rebootDummy(x){}
+setTimeout("newAJAXCommand('/boot/donefd.cgi',rebootDummy,false);",500);
+//-->
+</script>
+
+~inc:footer.inc~
